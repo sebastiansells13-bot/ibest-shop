@@ -92,7 +92,7 @@ Everything else is still unconfirmed.
 - Write links as root-relative (`/about/`); the build adds the GitHub Pages path prefix
   when the site has no custom domain.
 - Images: `<img src="{{ src }}" alt="…" {% imageSize src %}>` so the browser reserves
-  space. Add `loading="lazy" decoding="async"` below the fold.
+  space. Set `sizes` to its width in the layout, so phones get a smaller copy. Add `loading="lazy" decoding="async"` below the fold.
 - Don't hardcode content that a non-technical client might want to change — put it in
   `src/_data/` or a Pages CMS collection instead.
 

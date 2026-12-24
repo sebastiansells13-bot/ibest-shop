@@ -58,6 +58,8 @@ function clock(value) {
   return `${hour % 12 || 12}${minute ? `:${String(minute).padStart(2, "0")}` : ""} ${suffix}`;
 }
 
+const schemaPhone = (phone) => `+1-${String(phone).replace(/\D/g, "").slice(-10).replace(/(\d{3})(\d{3})(\d{4})/, "$1-$2-$3")}`;
+
 // JSON for an inline data block: escaped so CMS text can't close the tag.
 const jsonScript = (value) =>
   JSON.stringify(value).replace(/</g, "\\u003c").replace(/>/g, "\\u003e").replace(/&/g, "\\u0026");
@@ -97,7 +99,12 @@ module.exports = function (eleventyConfig) {
       description: business.tagline,
       url: `${siteUrl}/`,
       image: `${siteUrl}/img/store/social-card.jpg`,
-      telephone: `+1-${business.phone.replace(/\D/g, "").replace(/(\d{3})(\d{3})(\d{4})/, "$1-$2-$3")}`,
+      telephone: schemaPhone(business.phone),
+      ...(business.phone2 && {
+        contactPoint: [business.phone, business.phone2].map((phone) => ({
+          "@type": "ContactPoint", contactType: "customer service", telephone: schemaPhone(phone),
+        })),
+      }),
       ...(business.email && { email: business.email }),
       address: { "@type": "PostalAddress", streetAddress, addressLocality, addressRegion, postalCode, addressCountry: "US" },
       geo: { "@type": "GeoCoordinates", latitude: 39.9213521, longitude: -75.3222 },
@@ -111,6 +118,16 @@ module.exports = function (eleventyConfig) {
       sameAs: Object.values(business.social || {}).filter(Boolean),
     };
   });
+
+  // Tells Google what to call the site in results. Only read from the home page.
+  eleventyConfig.addFilter("siteSchema", (business) => ({
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${siteUrl}/#website`,
+    name: business.name,
+    url: `${siteUrl}/`,
+    publisher: { "@id": `${siteUrl}/#store` },
+  }));
 
   eleventyConfig.addLayoutAlias("page", "layouts/page.njk");
 

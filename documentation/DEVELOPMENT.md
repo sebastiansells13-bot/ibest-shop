@@ -87,6 +87,9 @@ production build it:
   used by icon links or `og:image`/`twitter:image` tags, which keep their format
   (iOS home-screen icons must be PNG, and several link-preview crawlers don't render
   WebP);
+- makes 480 and 800 pixel wide copies of photos in `<img>` tags and adds a `srcset`, so
+  phones download a smaller file. Give each `<img>` a `sizes` value that matches its
+  width in the layout;
 - transcodes referenced MP4, MOV, M4V and WebM files to VP9/Opus WebM with FFmpeg,
   which the workflow installs only when the site has video;
 - writes every referenced file under `/assets/img/` with a content hash in its name,
@@ -95,7 +98,8 @@ production build it:
 
 Media nothing references is dropped from the published site. Originals in `src/` are
 never modified. Tunables: `MEDIA_IMAGE_QUALITY` (80), `MEDIA_IMAGE_MAX_DIMENSION`
-(1600 pixels), `MEDIA_VIDEO_CRF` (40), `MEDIA_VIDEO_MAX_DIMENSION` (1280 pixels).
+(1600 pixels), `MEDIA_IMAGE_WIDTHS` (480,800),
+`MEDIA_IMAGE_COPY_QUALITY` (68, for those smaller copies), `MEDIA_VIDEO_CRF` (40), `MEDIA_VIDEO_MAX_DIMENSION` (1280 pixels).
 
 ## Deployment
 

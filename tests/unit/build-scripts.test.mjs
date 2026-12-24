@@ -103,9 +103,32 @@ test("a full-size phone photo passes the build and is published small", async ()
     const after = await runScript("check-publish.mjs", root, { EXPECT_FINGERPRINTED_MEDIA: "true" });
     assert.equal(after.code, 0, after.output);
 
-    const [name] = await readdir(path.join(root, "docs/assets/img"));
-    const { width, height } = await sharp(path.join(root, "docs/assets/img", name)).metadata();
+    const html = await readFile(path.join(root, "docs/index.html"), "utf8");
+    const { width, height } = await sharp(path.join(root, "docs", html.match(/ src="([^"]*)"/)[1])).metadata();
     assert.deepEqual([width, height], [1200, 1600]);
+
+    // Phones get narrower copies, each really as wide as the srcset says.
+    const candidates = html.match(/ srcset="([^"]*)"/)[1].split(", ").map((item) => item.split(" "));
+    assert.deepEqual(candidates.map(([, label]) => label), ["480w", "800w", "1200w"]);
+    for (const [url, label] of candidates) {
+      const copy = await sharp(path.join(root, "docs", url)).metadata();
+      assert.equal(`${copy.width}w`, label);
+    }
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
+test("check-publish reports a missing file in a srcset", async () => {
+  const root = await fakeSite({
+    "docs/index.html": page('<h1>x</h1><img src="/a.png" srcset="/a.png 800w, /gone.png 480w">'),
+    "docs/a.png": "x",
+  });
+  try {
+    const result = await runScript("check-publish.mjs", root);
+    assert.notEqual(result.code, 0);
+    assert.match(result.output, /broken local link or asset \/gone\.png/);
+    assert.doesNotMatch(result.output, /asset \/a\.png/);
   } finally {
     await rm(root, { recursive: true, force: true });
   }

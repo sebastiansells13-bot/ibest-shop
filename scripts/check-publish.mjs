@@ -77,6 +77,9 @@ async function checkLocalReferences(file, html) {
   const page = path.relative(OUTPUT_DIR, file);
   // Root-relative href/src values only; protocol-relative (//cdn...) are external.
   const refs = [...html.matchAll(/\s(?:href|src)="(\/(?!\/)[^"]*)"/gi)].map((m) => m[1]);
+  for (const [, srcset] of html.matchAll(/\ssrcset="([^"]*)"/gi)) {
+    refs.push(...srcset.split(",").map((item) => item.trim().split(/\s+/)[0]).filter((url) => /^\/(?!\/)/.test(url)));
+  }
   for (const ref of new Set(refs)) {
     if (!(await resolveLocal(ref))) fail(`${page}: broken local link or asset ${ref}`);
     if (EXPECT_FINGERPRINTED_MEDIA && ref.startsWith(`${PATH_PREFIX}img/`)) {
