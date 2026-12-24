@@ -318,6 +318,17 @@
     margin-bottom: 0.375rem;
   }
 
+  &__links {
+    display: grid;
+    gap: 0.75rem;
+    text-align: center;
+
+    a:not(.button) {
+      color: inherit;
+      font-weight: 700;
+    }
+  }
+
   @media (min-width: 48rem) {
     grid-template-columns: 1fr auto;
   }

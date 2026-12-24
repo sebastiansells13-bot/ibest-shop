@@ -25,8 +25,10 @@
   ],
   "inventory": {
     "title": "See all current inventory",
-    "text": "Everything for sale right now, with photos and prices, on our Facebook Marketplace page.",
-    "linkText": "Browse on Facebook"
+    "text": "Everything for sale right now, with photos and prices, on Facebook Marketplace. You need to be logged in to Facebook to see it.",
+    "linkText": "Browse on Facebook",
+    "url": "https://www.facebook.com/marketplace/profile/100000585160035/",
+    "pageLinkText": "Not logged in? See our Facebook page"
   },
   "review": {
     "quote": "the whole process was quick and easy.",
