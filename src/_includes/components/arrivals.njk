@@ -10,7 +10,7 @@
       <img src="{{ item.image }}" alt="{{ item.alt or item.title }}" {% imageSize item.image %} sizes="{% if items.length == 1 %}(min-width: 40rem) 50vw, 100vw{% else %}(min-width: 60rem) 25vw, 50vw{% endif %}"{% if firstPhotoNow and loop.first %} fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}>
       <div>
         <h3>{{ item.title }}</h3>
-        {% if item.sold %}<p>Sold</p>{% elif item.price %}<p>{{ item.price | price }}</p>{% endif %}
+        {% if item.price %}<p>{{ item.price | price }}</p>{% endif %}
       </div>
     </li>
     {% endfor %}

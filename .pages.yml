@@ -23,7 +23,7 @@ content:
       - name: list
         label: Items
         type: object
-        description: "The newest four still for sale show on the Home page, and all of them at the top of the Shop page. Add new items at the end of this list; they show first on the site. Remove them all to hide the section."
+        description: "The newest eight still for sale show on the Home and Shop pages. They are updated from the shop's Facebook Marketplace listings three times a week. Add new items at the end of this list; they show first on the site. Remove them all to hide the section."
         list:
           collapsible:
             summary: "{fields.title}"
@@ -37,6 +37,7 @@ content:
             options:
               path: arrivals
           - { name: alt, label: Photo Description, type: string, description: What the photo shows, for people who can't see it. }
+          - { name: listing, label: Marketplace Listing, type: string, description: "Used to match this item with its Facebook listing. Leave it blank for items you add yourself." }
           - { name: sold, label: Sold, type: boolean, default: false }
 
   - name: business

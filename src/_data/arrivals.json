@@ -1,59 +1,67 @@
 {
   "list": [
     {
-      "title": "Stihl MS 261C Chainsaw",
-      "price": "449",
-      "image": "/img/img-4201.jpg",
-      "alt": "Stihl MS 261C Chainsaw",
+      "title": "Lenovo Legion Go handheld",
+      "price": "700",
+      "image": "/img/arrivals/lenovo-legion-go.jpg",
+      "alt": "A black Lenovo Legion Go gaming handheld switched on in its open carrying case",
+      "listing": "https://www.facebook.com/marketplace/item/1115520308180761/",
       "sold": false
     },
     {
-      "title": "Vox Pathfinder 10 guitar amp",
-      "price": "",
-      "image": "/img/arrivals/vox-pathfinder-10.jpg",
-      "alt": "A Vox Pathfinder 10 guitar amp with a diamond-pattern grille on a display case",
+      "title": "JBL Stage GT50011 car amp",
+      "price": "180",
+      "image": "/img/arrivals/jbl-stage-gt50011.jpg",
+      "alt": "A boxed JBL Stage GT50011 car amplifier",
+      "listing": "https://www.facebook.com/marketplace/item/1451340843749507/",
       "sold": false
     },
     {
       "title": "Nintendo Wii console",
-      "price": "",
+      "price": "120",
       "image": "/img/arrivals/nintendo-wii.jpg",
       "alt": "A white Nintendo Wii with two remotes, two nunchuks, a sensor bar and a fishing game",
-      "sold": false
-    },
-    {
-      "title": "Paslode cordless nailer",
-      "price": "",
-      "image": "/img/arrivals/paslode-nailer.jpg",
-      "alt": "An orange Paslode cordless nailer in its open case with a battery charger",
-      "sold": false
-    },
-    {
-      "title": "HTC Vive Focus Vision VR headset",
-      "price": "",
-      "image": "/img/arrivals/htc-vive-focus-vision.jpg",
-      "alt": "A black HTC Vive headset and two controllers in their open box",
-      "sold": false
-    },
-    {
-      "title": "Squier Stratocaster guitar",
-      "price": "",
-      "image": "/img/arrivals/squier-stratocaster.jpg",
-      "alt": "A black Squier Stratocaster electric guitar in an open hard case",
+      "listing": "https://www.facebook.com/marketplace/item/1015802197811376/",
       "sold": false
     },
     {
       "title": "Graco 490 XT paint sprayer",
-      "price": "",
+      "price": "1,600",
       "image": "/img/arrivals/graco-490-xt.jpg",
       "alt": "A blue Graco 490 XT paint sprayer on a metal stand with its hose coiled behind it",
+      "listing": "https://www.facebook.com/marketplace/item/1155893617434492/",
       "sold": false
     },
     {
-      "title": "Xbox Series S, 512 GB",
-      "price": "",
-      "image": "/img/arrivals/xbox-series-s.jpg",
-      "alt": "A white Xbox Series S standing on a counter with a black controller and cables",
+      "title": "DeWalt 20V rotary hammer, tool only",
+      "price": "170",
+      "image": "/img/arrivals/dewalt-rotary-hammer.jpg",
+      "alt": "A boxed DeWalt Atomic 20V SDS rotary hammer",
+      "listing": "https://www.facebook.com/marketplace/item/1502248158530691/",
+      "sold": false
+    },
+    {
+      "title": "DeWalt 20V battery and charger kit",
+      "price": "150",
+      "image": "/img/arrivals/dewalt-20v-battery-kit.jpg",
+      "alt": "A boxed DeWalt 20V kit with a 4 Ah battery, a 6 Ah battery and a charger",
+      "listing": "https://www.facebook.com/marketplace/item/2454056805340480/",
+      "sold": false
+    },
+    {
+      "title": "Stihl MS 261 C chainsaw, 16-inch bar",
+      "price": "450",
+      "image": "/img/img-4201.jpg",
+      "alt": "An orange and white Stihl MS 261 C chainsaw on a glass display case",
+      "listing": "https://www.facebook.com/marketplace/item/3151904445013587/",
+      "sold": false
+    },
+    {
+      "title": "Stihl MS 170 chainsaw",
+      "price": "150",
+      "image": "/img/arrivals/stihl-ms-170.jpg",
+      "alt": "An orange and white Stihl MS 170 chainsaw on a glass display case",
+      "listing": "https://www.facebook.com/marketplace/item/1733807708129015/",
       "sold": false
     }
   ]

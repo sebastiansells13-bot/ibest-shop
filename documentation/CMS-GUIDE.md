@@ -9,10 +9,11 @@ You can change the website without touching any code.
 
 ## 2. What you can edit
 
-- **Just In**: new items with a photo and price. The newest four show on the Home page, and all of
-  them at the top of the Shop page. Add new ones at the end of the list; they show first on
-  the site. Tick **Sold** when one sells, and it leaves the Home page. With no items, the
-  section disappears.
+- **Just In**: new items with a photo and price. The newest eight still for sale show on the Home
+  and Shop pages. The list is matched to the shop's Facebook Marketplace listings on Tuesdays,
+  Thursdays and Saturdays. To add an item yourself, put it at the end of the list; it shows first
+  on the site. Tick **Sold** when something sells between updates, and it leaves both pages. With
+  no items, the section disappears.
 - **Hours & Contact Info**: main and second phone, email, address, hours, holidays and social links.
 - **Home Page**: headline, intro, main photo, yellow posters, the "See all current inventory"
   banner (also on the Shop page) and the Google review.
