@@ -1,3 +1,11 @@
 {
-  "list": []
+  "list": [
+    {
+      "title": "Stihl MS 261C Chainsaw",
+      "price": "449",
+      "image": "/img/img-4201.jpg",
+      "alt": "Stihl MS 261C Chainsaw",
+      "sold": false
+    }
+  ]
 }
