@@ -1,7 +1,7 @@
 {
-  "name": "client-site-starter",
+  "name": "ibest-shop",
   "version": "1.0.0",
-  "description": "Reusable Eleventy (11ty) + Nunjucks starter for client marketing sites, with Pages CMS content editing and GitHub Actions deploy to GitHub Pages.",
+  "description": "Website for iBest Shop, 418 Baltimore Pike, Springfield, PA.",
   "private": true,
   "type": "module",
   "scripts": {
@@ -22,10 +22,8 @@
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-navigation": "^1.0.5",
-    "@11ty/eleventy-plugin-rss": "^3.1.0",
     "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.66.0",
-    "@quasibit/eleventy-plugin-sitemap": "^2.2.0",
     "cross-env": "^10.1.0",
     "luxon": "^3.5.0",
     "markdown-it": "^15.1.0",

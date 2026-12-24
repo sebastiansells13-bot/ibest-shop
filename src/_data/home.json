@@ -1,0 +1,40 @@
+{
+  "headline": "Buy, sell, trade. Open till 10 every night.",
+  "intro": "iBest Shop buys, sells, trades and repairs electronics, tools, games and more on Baltimore Pike in Springfield, Delaware County. Walk in any day, Sundays too.",
+  "heroImage": "/img/store/storefront.jpg",
+  "heroImageAlt": "The iBest Shop storefront at 418 Baltimore Pike, with a navy and yellow sign on the roof and posters in the window that say We Buy Tools, Fast Cash",
+  "posters": [
+    {
+      "title": "We buy",
+      "text": "Used electronics, tools or anything of value. Call first and describe it to save yourself a trip.",
+      "linkText": "What we buy",
+      "url": "/sell/"
+    },
+    {
+      "title": "We sell",
+      "text": "Laptops, consoles, power tools, watches and guitars, priced and on the shelf.",
+      "linkText": "See the store",
+      "url": "/shop/"
+    },
+    {
+      "title": "We trade",
+      "text": "Put the value of what you bring in toward something on the shelf.",
+      "linkText": "How it works",
+      "url": "/sell/#how-it-works"
+    },
+    {
+      "title": "We repair",
+      "text": "Phone or computer acting up? Tell us the model and what’s wrong.",
+      "linkText": "Repairs and phones",
+      "url": "/repairs/"
+    }
+  ],
+  "review": {
+    "quote": "the whole process was quick and easy.",
+    "author": "Vaz B., Google review",
+    "rating": "4.6",
+    "count": "284",
+    "asOf": "December 2026",
+    "url": "https://www.google.com/maps/search/?api=1&query=iBest+Shop+418+Baltimore+Pike+Springfield+PA+19064"
+  }
+}

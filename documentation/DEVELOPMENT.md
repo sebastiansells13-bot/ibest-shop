@@ -38,27 +38,27 @@ output directories are ignored by Git.
 ## Architecture
 
 - **Static site generator:** Eleventy 3, configured in
-  [eleventy.config.cjs](../eleventy.config.cjs). Nunjucks layouts and pages, Markdown
-  posts. No server runtime.
+  [eleventy.config.cjs](../eleventy.config.cjs). Nunjucks layouts and pages. No server runtime.
 - **Styling:** Sass from [index.scss](../src/_includes/css/index.scss), compiled to
   `index.<hash>.css` under `/assets/css/` (see `assetPaths` in the config).
 - **CMS:** Pages CMS, configured in [.pages.yml](../.pages.yml).
 - **Site data:** [business.json](../src/_data/business.json) (name, contact, social),
-  [metadata.json](../src/_data/metadata.json) (title, description, language),
-  [navigation.json](../src/_data/navigation.json), plus `services.json` and `team.json`
-  edited through the CMS.
+  [metadata.json](../src/_data/metadata.json) (title, description, language, `origin` for absolute URLs),
+  [navigation.json](../src/_data/navigation.json), plus the page content
+  files the CMS edits (`home`, `sell`, `repairs`, `categories`, `arrivals`).
 - **Images:** the `imageSize` shortcode ([lib/image-size.cjs](../lib/image-size.cjs))
   reads width/height from the original file so pages don't shift while images load.
 
 | Location | Purpose |
 |---|---|
 | `src/_data/` | Site, business, navigation, and CMS-edited data |
-| `src/_includes/layouts/` | Base, page, and post layouts |
-| `src/_includes/components/` | Header and footer |
+| `src/_includes/layouts/` | Base and page layouts |
+| `src/_includes/components/` | Header, footer, hours table, open sign |
 | `src/_includes/css/` | Sass source (compiled `index.css` is ignored) |
 | `src/_includes/img/` | Original media, organized by CMS upload folder |
 | `src/_includes/favicons/` | Favicons |
-| `src/posts/` | Blog posts in Markdown |
+| `src/_includes/js/site.js` | The live open/closed sign |
+| `src/_includes/fonts/` | Archivo, self-hosted |
 | `scripts/` | Dev runner, media optimizer, publish guard, deploy verification, Cloudflare sync |
 | `tests/unit/` | Offline tests for the build scripts |
 | `tests/*.spec.js` | Playwright browser checks |

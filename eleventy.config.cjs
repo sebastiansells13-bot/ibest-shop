@@ -1,11 +1,9 @@
 const { DateTime } = require("luxon");
 const { createHash } = require("node:crypto");
 const { readFileSync, existsSync } = require("node:fs");
-const pluginRss = require("@11ty/eleventy-plugin-rss").default;
 const pluginNavigation = require("@11ty/eleventy-navigation");
 const markdownIt = require("markdown-it");
 const markdownItAnchor = require("markdown-it-anchor");
-const sitemap = require("@quasibit/eleventy-plugin-sitemap");
 const { HtmlBasePlugin } = require("@11ty/eleventy");
 const { imageSize } = require("./lib/image-size.cjs");
 
@@ -16,7 +14,12 @@ const outputDirectory = isProduction ? "docs" : "dev";
 // Pages project sites without one are served from "/<repo>/"; the workflow
 // sets ELEVENTY_PATH_PREFIX for that case and HtmlBasePlugin rewrites
 // root-relative URLs in the HTML, so templates can keep using "/about/".
-const pathPrefix = process.env.ELEVENTY_PATH_PREFIX || "/";
+const pathPrefix = `/${(process.env.ELEVENTY_PATH_PREFIX || "/").replace(/^\/+|\/+$/g, "")}/`.replace("//", "/");
+
+// Absolute address of the site, without a trailing slash. On a custom domain,
+// change `origin` in src/_data/metadata.json and fill in CNAME.
+const { origin } = require("./src/_data/metadata.json");
+const siteUrl = `${origin}${pathPrefix}`.replace(/\/$/, "");
 
 // Content-address an asset so production caching can be immutable and
 // far-future without ever serving a stale file after a deploy.
@@ -27,30 +30,84 @@ function contentHash(filePath) {
 
 const assetFiles = {
   stylesheet: "src/_includes/css/index.css",
+  script: "src/_includes/js/site.js",
 };
 const assetPaths = {
   stylesheet: `/assets/css/index.${contentHash(assetFiles.stylesheet)}.css`,
+  script: `/assets/js/site.${contentHash(assetFiles.script)}.js`,
 };
+
+// GitHub Pages can't send headers, so production pages carry the policy as a
+// <meta> tag. Everything is served from this site; there are no third parties.
+const contentSecurityPolicy = [
+  "default-src 'none'",
+  "script-src 'self'",
+  "style-src 'self'",
+  "font-src 'self'",
+  "img-src 'self' data:",
+  "base-uri 'self'",
+  "form-action 'none'",
+  "upgrade-insecure-requests",
+].join("; ");
+
+// "22:00" → "10 PM", "09:30" → "9:30 AM"
+function clock(value) {
+  const [hour, minute] = String(value).split(":").map(Number);
+  const suffix = hour < 12 ? "AM" : "PM";
+  return `${hour % 12 || 12}${minute ? `:${String(minute).padStart(2, "0")}` : ""} ${suffix}`;
+}
+
+// JSON for an inline data block: escaped so CMS text can't close the tag.
+const jsonScript = (value) =>
+  JSON.stringify(value).replace(/</g, "\\u003c").replace(/>/g, "\\u003e").replace(/&/g, "\\u0026");
 
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
-  eleventyConfig.addPlugin(pluginRss);
   eleventyConfig.addPlugin(pluginNavigation);
-  eleventyConfig.addPlugin(sitemap, {
-    sitemap: {
-      // Set this to the client's real production domain before launch.
-      hostname: "https://example.com",
-    },
-  });
 
   eleventyConfig.setUseGitIgnore(false);
   eleventyConfig.ignores.add("**/.DS_Store");
   eleventyConfig.watchIgnores.add("**/.DS_Store");
   eleventyConfig.setDataDeepMerge(true);
   eleventyConfig.addGlobalData("assetPaths", assetPaths);
+  eleventyConfig.addGlobalData("siteUrl", siteUrl);
+  eleventyConfig.addGlobalData("isProduction", isProduction);
+  eleventyConfig.addGlobalData("contentSecurityPolicy", contentSecurityPolicy);
+
+  eleventyConfig.addFilter("clock", clock);
+  eleventyConfig.addFilter("jsonScript", jsonScript);
+  eleventyConfig.addFilter("telHref", (phone) => `tel:+1${String(phone).replace(/\D/g, "").slice(-10)}`);
+  eleventyConfig.addFilter("mapsHref", (business) =>
+    `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${business.name}, ${business.address}`)}`
+  );
+  // Only web, mail, phone and same-site links from the CMS reach an href.
+  eleventyConfig.addFilter("safeUrl", (url) => (/^(https?:|mailto:|tel:|\/|#)/i.test(String(url || "").trim()) ? url : "#"));
+
+  // schema.org data for local search, built from the same file the CMS edits.
+  eleventyConfig.addFilter("storeSchema", (business) => {
+    const [streetAddress, addressLocality, regionZip = ""] = business.address.split(",").map((part) => part.trim());
+    const [addressRegion, postalCode] = regionZip.split(/\s+/);
+    return {
+      "@context": "https://schema.org",
+      "@type": "ElectronicsStore",
+      "@id": `${siteUrl}/#store`,
+      name: business.name,
+      description: business.tagline,
+      url: `${siteUrl}/`,
+      image: `${siteUrl}/img/store/social-card.jpg`,
+      telephone: `+1-${business.phone.replace(/\D/g, "").replace(/(\d{3})(\d{3})(\d{4})/, "$1-$2-$3")}`,
+      ...(business.email && { email: business.email }),
+      address: { "@type": "PostalAddress", streetAddress, addressLocality, addressRegion, postalCode, addressCountry: "US" },
+      geo: { "@type": "GeoCoordinates", latitude: 39.9213521, longitude: -75.3222 },
+      areaServed: { "@type": "AdministrativeArea", name: "Delaware County, PA" },
+      openingHoursSpecification: business.hours
+        .filter((entry) => entry.open && entry.close)
+        .map((entry) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: entry.day, opens: entry.open, closes: entry.close })),
+      sameAs: Object.values(business.social || {}).filter(Boolean),
+    };
+  });
 
   eleventyConfig.addLayoutAlias("page", "layouts/page.njk");
-  eleventyConfig.addLayoutAlias("post", "layouts/post.njk");
 
   eleventyConfig.addFilter("readableDate", (dateObj) =>
     DateTime.fromJSDate(dateObj, { zone: "utc" }).toFormat("dd LLL yyyy")
@@ -82,6 +139,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/_includes/img": "img" });
   eleventyConfig.addPassthroughCopy({
     [assetFiles.stylesheet]: assetPaths.stylesheet.slice(1),
+    [assetFiles.script]: assetPaths.script.slice(1),
+    "src/_includes/fonts": "assets/fonts",
   });
   eleventyConfig.addPassthroughCopy({ "src/_includes/favicons": "favicons" });
   eleventyConfig.addPassthroughCopy("CNAME");

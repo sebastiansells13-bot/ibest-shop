@@ -1,0 +1,38 @@
+---
+layout: layouts/page.njk
+title: Visit
+seoTitle: "Hours & Directions, Open Late & Sundays | iBest Shop"
+description: "iBest Shop is at 418 Baltimore Pike, Springfield, PA 19064. Open 9 AM to 10 PM, seven days a week, with parking out front and behind the building."
+permalink: /visit/
+---
+<header class="page-head">
+  <div class="wrapper page-head__inner">
+    <div>
+    {% include "components/open-status.njk" %}
+    <h1>418 Baltimore Pike, Springfield, PA</h1>
+    <p class="lead">Look for the navy and yellow sign on the roof. {{ business.parking }}</p>
+    <div class="button-row">
+      <a class="button" href="{{ business | mapsHref }}">Get directions</a>
+      <a class="button button--outline" href="{{ business.phone | telHref }}">Call {{ business.phone }}</a>
+    </div>
+    </div>
+    <img class="page-head__photo" src="/img/store/parking-lot.jpg" alt="The front of iBest Shop from the parking lot, with its navy and yellow sign on the roof" {% imageSize "/img/store/parking-lot.jpg" %}>
+  </div>
+</header>
+
+<section class="wrapper section split">
+  <img src="/img/store/interior.jpg" alt="Inside iBest Shop: long glass display cases full of electronics on both sides of an open floor" {% imageSize "/img/store/interior.jpg" %}>
+  <div>
+    <h2>Hours</h2>
+    {% include "components/hours.njk" %}
+  </div>
+</section>
+
+<section class="wrapper section">
+  <h2>Good to know</h2>
+  <dl class="buy-list">
+    <div><dt>Payment</dt><dd>{{ business.payments }}</dd></div>
+    <div><dt>Accessibility</dt><dd>{{ business.accessibility }}</dd></div>
+    {% if business.email %}<div><dt>Email</dt><dd><a href="mailto:{{ business.email }}">{{ business.email }}</a></dd></div>{% endif %}
+  </dl>
+</section>

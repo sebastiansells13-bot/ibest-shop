@@ -3,16 +3,38 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if title %}{{ title }} · {% endif %}{{ business.name or metadata.title }}</title>
-  <meta name="description" content="{{ description or business.tagline or metadata.description }}">
+  {% if isProduction %}<meta http-equiv="Content-Security-Policy" content="{{ contentSecurityPolicy }}">{% endif %}
+  {% set pageTitle = seoTitle or (title + " | " + business.name) %}
+  {% set pageDescription = description or metadata.description %}
+  <title>{{ pageTitle }}</title>
+  <meta name="description" content="{{ pageDescription }}">
+  {% if noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ siteUrl }}{{ page.url }}">{% endif %}
+  <meta name="theme-color" content="#171a3c">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ business.name }}">
+  <meta property="og:title" content="{{ pageTitle }}">
+  <meta property="og:description" content="{{ pageDescription }}">
+  <meta property="og:url" content="{{ siteUrl }}{{ page.url }}">
+  <meta property="og:image" content="{{ siteUrl }}/img/store/social-card.jpg">
+  <meta property="og:image:alt" content="{{ home.heroImageAlt }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/favicons/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ assetPaths.stylesheet }}">
-  {% if collections %}<link rel="alternate" href="/feed.xml" type="application/atom+xml" title="{{ business.name }}">{% endif %}
+  <script src="{{ assetPaths.script }}" defer></script>
+  <script type="application/ld+json">{{ business | storeSchema | jsonScript | safe }}</script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   {% include "components/header.njk" %}
-  <main>
+  <main id="main" tabindex="-1">
     {{ content | safe }}
   </main>
   {% include "components/footer.njk" %}
+  <nav class="call-bar" aria-label="Call or visit">
+    <a class="button" href="{{ business.phone | telHref }}">Call the shop</a>
+    <a class="button button--outline" href="{{ business | mapsHref }}">Directions</a>
+  </nav>
 </body>
 </html>

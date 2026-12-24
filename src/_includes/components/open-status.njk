@@ -1,0 +1,6 @@
+{# Works without JavaScript as plain hours; site.js turns it into a live open/closed sign. #}
+<p class="open-sign" data-open-status>
+  <span class="open-sign__light" aria-hidden="true"></span>
+  <span data-open-text>Open {{ business.hours[0].open | clock }} to {{ business.hours[0].close | clock }}, see all hours below</span>
+</p>
+<script type="application/json" id="store-hours">{{ { hours: business.hours, holidays: business.holidays } | jsonScript | safe }}</script>
