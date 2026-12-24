@@ -1,12 +1,16 @@
-{# Yellow band linking to the shop's Facebook listings. Hidden when there's no Facebook link. #}
-{% if business.social.facebook and home.inventory.title %}
+{# Yellow band linking to the shop's Marketplace listings. Facebook shows an error there to anyone
+   who isn't logged in, so a second link goes to the shop's public Facebook page. #}
+{% if home.inventory.url and home.inventory.title %}
 <section class="wrapper">
   <div class="inventory">
     <div>
       <h2>{{ home.inventory.title }}</h2>
       <p>{{ home.inventory.text }}</p>
     </div>
-    <a class="button button--navy" href="{{ business.social.facebook | safeUrl }}">{{ home.inventory.linkText }}</a>
+    <div class="inventory__links">
+      <a class="button button--navy" href="{{ home.inventory.url | safeUrl }}">{{ home.inventory.linkText }}</a>
+      {% if business.social.facebook and home.inventory.pageLinkText %}<a href="{{ business.social.facebook | safeUrl }}">{{ home.inventory.pageLinkText }}</a>{% endif %}
+    </div>
   </div>
 </section>
 {% endif %}

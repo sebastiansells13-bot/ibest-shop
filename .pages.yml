@@ -89,7 +89,7 @@ content:
         type: object
         fields:
           - { name: instagram, label: Instagram URL, type: string }
-          - { name: facebook, label: Facebook URL, type: string, description: "The page that lists everything for sale. The inventory banner and the footer link to it." }
+          - { name: facebook, label: Facebook URL, type: string, description: "The shop's public Facebook page, not the Marketplace listings." }
 
   - name: home
     label: Home Page
@@ -120,11 +120,13 @@ content:
       - name: inventory
         label: All Inventory Banner
         type: object
-        description: The yellow banner on the Home and Shop pages. Its button opens the Facebook link in Hours & Contact Info. Clear the title to hide the banner.
+        description: The yellow banner on the Home and Shop pages. Clear the title to hide the banner.
         fields:
           - { name: title, label: Title, type: string }
           - { name: text, label: Text, type: string }
           - { name: linkText, label: Button Text, type: string }
+          - { name: url, label: Button Link, type: string, description: "The Facebook Marketplace listings. Facebook only shows them to people who are logged in." }
+          - { name: pageLinkText, label: Second Link Text, type: string, description: "Opens the Facebook URL in Hours & Contact Info, which works without logging in." }
       - name: review
         label: Google Review
         type: object
