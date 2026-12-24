@@ -1,9 +1,18 @@
 <footer class="site-footer">
-  <div class="wrapper">
-    <span>&copy; {% year %} {{ business.name or metadata.title }}</span>
-    <span>
-      {% if business.email %}<a href="mailto:{{ business.email }}">{{ business.email }}</a>{% endif %}
-      {% if business.phone %} · {{ business.phone }}{% endif %}
-    </span>
+  <div class="wrapper site-footer__inner">
+    <div>
+      <p class="wordmark"><span class="wordmark__i">i</span>Best Shop</p>
+      <p>Buy, sell, trade, repair</p>
+    </div>
+    <address>
+      <a href="{{ business | mapsHref }}">{{ business.address }}</a><br>
+      <a href="{{ business.phone | telHref }}">{{ business.phone }}</a>
+      {% if business.email %}<br><a href="mailto:{{ business.email }}">{{ business.email }}</a>{% endif %}
+    </address>
+    <ul>
+      {% if business.social.instagram %}<li><a href="{{ business.social.instagram | safeUrl }}">Instagram</a></li>{% endif %}
+      {% if business.social.facebook %}<li><a href="{{ business.social.facebook | safeUrl }}">Facebook</a></li>{% endif %}
+    </ul>
+    <p class="site-footer__legal">&copy; {% year %} {{ business.name }}. An independent store. Brand names belong to their owners.</p>
   </div>
 </footer>

@@ -1,20 +1,70 @@
 ---
 layout: layouts/page.njk
 title: Home
-eleventyNavigation:
-  key: Home
-  order: 1
+seoTitle: "iBest Shop | Buy, Sell & Trade in Springfield, PA"
 ---
-<div class="hero wrapper">
-  <h1>{{ business.name }}</h1>
-  <p>{{ business.tagline }}</p>
-</div>
+<section class="hero">
+  <div class="wrapper hero__inner">
+    <div class="hero__copy">
+      {% include "components/open-status.njk" %}
+      <h1>{{ home.headline }}</h1>
+      <p class="lead">{{ home.intro }}</p>
+      <div class="button-row">
+        <a class="button" href="{{ business.phone | telHref }}">Call {{ business.phone }}</a>
+        <a class="button button--outline" href="{{ business | mapsHref }}">Get directions</a>
+      </div>
+    </div>
+    <img class="hero__photo" src="{{ home.heroImage }}" alt="{{ home.heroImageAlt }}" {% imageSize home.heroImage %} fetchpriority="high">
+  </div>
+</section>
 
-<section class="services-grid wrapper">
-  {% for service in services.list %}
-  <div class="service-card">
-    <h3>{{ service.title }}</h3>
-    <p>{{ service.description }}</p>
+<section class="posters wrapper" aria-label="What we do">
+  {% for poster in home.posters %}
+  <div class="poster">
+    <h2>{{ poster.title }}</h2>
+    <p>{{ poster.text }}</p>
+    <a href="{{ poster.url | safeUrl }}">{{ poster.linkText }}</a>
   </div>
   {% endfor %}
+</section>
+
+<section class="wrapper section">
+  <div class="section__head">
+    <h2>On the shelves</h2>
+    <p>Photos from inside the store. Call to check on something specific.</p>
+  </div>
+  <ul class="shelf" role="list">
+    {% for item in categories.list %}{% if item.featured and item.image %}
+    <li>
+      <a href="/shop/#{{ item.title | slugify }}">
+        <img src="{{ item.image }}" alt="{{ item.alt }}" {% imageSize item.image %} loading="lazy" decoding="async">
+        <h3>{{ item.title }}</h3>
+      </a>
+    </li>
+    {% endif %}{% endfor %}
+  </ul>
+  <p><a class="text-link" href="/shop/">Everything we carry</a></p>
+</section>
+
+{% if home.review.quote %}
+<section class="review">
+  <div class="wrapper review__inner">
+    <p class="review__score"><strong>{{ home.review.rating }}</strong> out of 5</p>
+    <figure>
+      <blockquote><p>“…{{ home.review.quote }}”</p></blockquote>
+      <figcaption>{{ home.review.author }}</figcaption>
+    </figure>
+    <p class="review__source">From {{ home.review.count }} Google reviews, {{ home.review.asOf }}. <a href="{{ home.review.url | safeUrl }}">Read them on Google</a></p>
+  </div>
+</section>
+{% endif %}
+
+<section class="wrapper section split">
+  <img src="/img/store/parking-lot.jpg" alt="The front of iBest Shop from the parking lot, with bikes and a carpet cleaner for sale by the door" {% imageSize "/img/store/parking-lot.jpg" %} loading="lazy" decoding="async">
+  <div>
+    <h2>Find us on Baltimore Pike</h2>
+    <p>{{ business.address }}<br>{{ business.parking }}</p>
+    {% include "components/hours.njk" %}
+    <a class="button button--navy" href="{{ business | mapsHref }}">Get directions</a>
+  </div>
 </section>

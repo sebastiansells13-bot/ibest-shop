@@ -1,12 +1,13 @@
 <header class="site-header">
-  <div class="wrapper">
-    <a class="site-header__brand" href="/">{{ business.name or metadata.title }}</a>
-    <nav>
+  <div class="wrapper site-header__inner">
+    <a class="wordmark" href="/" aria-label="{{ business.name }} home"><span class="wordmark__i">i</span>Best Shop</a>
+    <nav aria-label="Main">
       <ul>
         {% for item in navigation %}
-        <li><a href="{{ item.url }}"{% if page.url == item.url %} class="is-active" aria-current="page"{% endif %}>{{ item.text }}</a></li>
+        <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.text }}</a></li>
         {% endfor %}
       </ul>
     </nav>
+    <a class="site-header__phone" href="{{ business.phone | telHref }}">{{ business.phone }}</a>
   </div>
 </header>

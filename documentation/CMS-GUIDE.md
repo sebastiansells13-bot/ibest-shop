@@ -1,40 +1,44 @@
-# Editing your website's content
+# Editing the iBest Shop website
 
-You can update your site's content without touching any code.
+You can change the website without touching any code.
 
 ## 1. Log in
 
-1. Go to `https://app.pagescms.org/edit/<your-github-org>/<your-repo-name>`
-   (your web developer will give you the exact link)
+1. Go to <https://app.pagescms.org/sebastiansells13-bot/ibest-shop>
 2. Sign in with the GitHub account your developer set up for you
 
 ## 2. What you can edit
 
-- **Blog Posts** — add, edit, or remove posts. Each post has a title, short
-  description, date, tags, an optional cover image, and the body text.
-- **Services** — the list of services shown on the Home and Services pages.
-- **Team Members** — names, roles, photos, and short bios shown on the About page.
+- **Just In**: new items with a photo and price. They show at the top of the Shop page. Tick
+  **Sold** when one sells, or delete it. With no items, the section disappears.
+- **Hours & Contact Info**: phone, email, address, hours, holidays and social links.
+- **Home Page**: headline, intro, main photo, yellow posters and the Google review.
+- **What We Buy & Sell**: the categories, their photos, and what sellers should bring.
+- **Sell Page**: the steps and the questions.
+- **Repairs & Phones Page**: the repair checklist and phone service brands.
 
 ## 3. Making a change
 
-1. Click into the content type you want to edit (e.g. "Blog Posts")
-2. Click an existing item to edit it, or "Add" to create a new one
-3. Fill in the fields — required fields are marked
-4. Click **Save**
+1. Click what you want to edit
+2. Change the fields
+3. Click **Save**
 
-Saving creates a new version of the site automatically. It typically takes 1–3
-minutes for changes to appear live — refresh the page after a few minutes if you
-don't see it right away.
+The site updates by itself in about 5 minutes. Refresh the page to see it.
 
-## 4. Images
+## 4. Hours and holidays
 
-- Use the **Image** field's upload button rather than pasting a URL
-- Keep photos under ~500KB where possible — the site automatically compresses
-  images further at publish time, but smaller originals publish faster
-- Landscape (wider than tall) photos work best for cover/hero images
+- Type times on a 24-hour clock: `09:00` is 9 AM and `22:00` is 10 PM.
+- For a day you're closed, leave both times blank.
+- For a holiday, add the date and a message such as "Closed for Thanksgiving". The open sign
+  shows your message that day.
+- If your closing time changes, update the headline on the Home Page too.
 
-## 5. Getting help
+## 5. Photos
 
-If something looks wrong after publishing, or you're not sure how to add a new
-type of content, contact your developer rather than editing files directly on
-GitHub.
+- Use the photo field's upload button.
+- Take photos sideways (wider than tall), with the lights on and the item filling the frame.
+- Add a short description of what the photo shows, for people who can't see it.
+
+## 6. Getting help
+
+If something looks wrong after you save, contact your developer.

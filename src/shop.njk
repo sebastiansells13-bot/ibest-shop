@@ -1,0 +1,44 @@
+---
+layout: layouts/page.njk
+title: Shop
+seoTitle: "Used Laptops, Consoles & Tools, Springfield PA | iBest"
+description: "Shop used laptops, game consoles, power tools, watches, guitars and sneakers at iBest Shop on Baltimore Pike in Springfield, PA. Open until 10 PM."
+permalink: /shop/
+---
+<header class="page-head">
+  <div class="wrapper page-head__inner">
+    <div>
+    <h1>Used laptops, consoles, tools and more</h1>
+    <p class="lead">Come in and look around, or call to check on something specific. Ask about testing and returns before you pay.</p>
+    <a class="button" href="{{ business.phone | telHref }}">Call {{ business.phone }}</a>
+    </div>
+    <img class="page-head__photo" src="/img/store/interior.jpg" alt="Inside iBest Shop: long glass display cases full of electronics on both sides of an open floor" {% imageSize "/img/store/interior.jpg" %}>
+  </div>
+</header>
+
+{% if arrivals.list.length %}
+<section class="wrapper section">
+  <h2>Just in</h2>
+  <ul class="arrivals" role="list">
+    {% for item in arrivals.list %}
+    <li>
+      <img src="{{ item.image }}" alt="{{ item.alt or item.title }}" {% imageSize item.image %} loading="lazy" decoding="async">
+      <h3>{{ item.title }}</h3>
+      <p>{% if item.sold %}Sold{% else %}{{ item.price }}{% endif %}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<section class="wrapper section">
+  <h2 class="visually-hidden">Departments</h2>
+  <ul class="departments" role="list">
+    {% for item in categories.list %}
+    <li id="{{ item.title | slugify }}"{% if not item.image %} class="is-plain"{% endif %}>
+      {% if item.image %}<img src="{{ item.image }}" alt="{{ item.alt }}" {% imageSize item.image %}{% if loop.index > 2 %} loading="lazy" decoding="async"{% endif %}>{% endif %}
+      <div><h3>{{ item.title }}</h3><p>{{ item.description }}</p></div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

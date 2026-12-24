@@ -1,0 +1,68 @@
+{
+  "list": [
+    {
+      "title": "Power tools",
+      "description": "Drills, saws, impact drivers and combo kits, boxed and loose.",
+      "image": "/img/categories/tools.jpg",
+      "alt": "Shelves stacked with boxed power tools from Milwaukee, DeWalt, Ridgid and Ryobi",
+      "sellTip": "Bring the batteries and charger.",
+      "featured": true
+    },
+    {
+      "title": "Games and consoles",
+      "description": "Xbox, PlayStation and Nintendo systems, controllers and games.",
+      "image": "/img/categories/games.jpg",
+      "alt": "Four handheld Nintendo Switch consoles in a glass case above white Xbox controllers",
+      "sellTip": "Bring the controller and cables, and sign out of your account.",
+      "featured": true
+    },
+    {
+      "title": "Laptops and computers",
+      "description": "Windows laptops, MacBooks, monitors and PC parts.",
+      "image": "/img/categories/laptops.jpg",
+      "alt": "Open laptops lined up on lit glass shelves",
+      "sellTip": "Back up your files, sign out, and bring the charger.",
+      "featured": true
+    },
+    {
+      "title": "Watches",
+      "description": "Dress watches and everyday watches.",
+      "image": "/img/categories/watches.jpg",
+      "alt": "Two glass shelves full of gold, silver and leather-strap watches",
+      "sellTip": "Bring the box and papers if you still have them.",
+      "featured": true
+    },
+    {
+      "title": "Guitars and music gear",
+      "description": "Acoustic and electric guitars, keyboards and audio gear.",
+      "image": "/img/categories/instruments.jpg",
+      "alt": "Acoustic guitars, a cream electric bass and a red guitar hanging on the store wall",
+      "sellTip": "Bring the case, power supply and cables.",
+      "featured": true
+    },
+    {
+      "title": "Sneakers",
+      "description": "Nikes, Jordans and other pairs.",
+      "image": "/img/categories/sneakers.jpg",
+      "alt": "Four shelves of sneakers in red, white, gold, green and black",
+      "sellTip": "Wipe them down, and bring the box if you have it.",
+      "featured": true
+    },
+    {
+      "title": "Phones and smartwatches",
+      "description": "iPhones, Samsung phones, Apple Watches and accessories.",
+      "image": "/img/categories/smartwatches.jpg",
+      "alt": "Eight Apple Watches with different bands laid out in a display case",
+      "sellTip": "Sign out of iCloud or Google first. We can’t test a locked phone.",
+      "featured": false
+    },
+    {
+      "title": "Cameras and lenses",
+      "description": "Digital cameras, lenses and camera accessories.",
+      "image": "",
+      "alt": "",
+      "sellTip": "Bring the battery and charger so we can test it.",
+      "featured": false
+    }
+  ]
+}

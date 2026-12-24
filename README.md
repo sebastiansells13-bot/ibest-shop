@@ -1,14 +1,13 @@
-# client-site-starter
+# iBest Shop
 
-A reusable starting point for client marketing sites: Eleventy 3 + Nunjucks, Pages CMS
-for non-technical content editing, and GitHub Actions that test the site, optimize
-media, deploy to GitHub Pages, and confirm the live site changed.
+Website for [iBest Shop](https://www.instagram.com/ibestshopinc/), a store that buys, sells,
+trades and repairs electronics, tools and more at 418 Baltimore Pike, Springfield, PA. Eleventy 3 + Nunjucks, content editing in Pages
+CMS, deployed to GitHub Pages by GitHub Actions. Built from
+[client-site-starter](https://github.com/sebastiansells13-bot/client-site-starter).
 
-Modeled on [aindaco1/fronteras-website](https://github.com/aindaco1/fronteras-website),
-generalized for repeat client work rather than one specific site.
-
-- [Live demo of the starter](https://sebastiansells13-bot.github.io/client-site-starter/)
-- [Builds and deployments](https://github.com/sebastiansells13-bot/client-site-starter/actions)
+- [Live site](https://sebastiansells13-bot.github.io/ibest-shop/)
+- [Edit content in Pages CMS](https://app.pagescms.org/sebastiansells13-bot/ibest-shop)
+- [Builds and deployments](https://github.com/sebastiansells13-bot/ibest-shop/actions)
 
 ## Start here
 
@@ -43,5 +42,5 @@ npm run check
 
 ## License
 
-No license is granted yet. The repository is public so client repos can be generated
-from it and the demo can be served by GitHub Pages.
+No license is granted. The Archivo font is under the SIL Open Font License
+(`src/_includes/fonts/OFL.txt`).

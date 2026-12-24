@@ -1,0 +1,45 @@
+---
+layout: layouts/page.njk
+title: Sell Your Stuff
+seoTitle: "Sell Tools & Electronics for Cash, Springfield PA | iBest"
+description: "Sell used electronics, tools, game consoles, watches and more for cash or trade at iBest Shop, 418 Baltimore Pike, Springfield, PA. No appointment needed."
+permalink: /sell/
+---
+<header class="page-head">
+  <div class="wrapper page-head__inner">
+    <div>
+    <h1>{{ sell.headline }}</h1>
+    <p class="lead">{{ sell.intro }}</p>
+    <a class="button" href="{{ business.phone | telHref }}">Call {{ business.phone }}</a>
+    </div>
+    <img class="page-head__photo" src="/img/store/storefront.jpg" alt="iBest Shop’s front windows, with posters that say We Buy Used Electronics and We Buy Tools" {% imageSize "/img/store/storefront.jpg" %}>
+  </div>
+</header>
+
+<section class="wrapper section" id="how-it-works">
+  <h2>How it works</h2>
+  <ol class="steps" role="list">
+    {% for step in sell.steps %}
+    <li><h3>{{ step.title }}</h3><p>{{ step.text }}</p></li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="wrapper section">
+  <div class="section__head">
+    <h2>What we buy, and what to bring</h2>
+    <p>Don’t see it here? We look at anything of value. Call and ask.</p>
+  </div>
+  <dl class="buy-list">
+    {% for item in categories.list %}
+    <div><dt>{{ item.title }}</dt><dd>{{ item.sellTip }}</dd></div>
+    {% endfor %}
+  </dl>
+</section>
+
+<section class="wrapper section faq">
+  <h2>Questions sellers ask</h2>
+  {% for item in sell.faq %}
+  <details><summary>{{ item.question }}</summary><p>{{ item.answer }}</p></details>
+  {% endfor %}
+</section>

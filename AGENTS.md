@@ -22,15 +22,37 @@ Keep it up to date as the site diverges from the template.
 <!-- Replace with this client's non-negotiables: content that must never be
 published, which data file owns which copy, wording that must stay verbatim. -->
 
-- `src/_data/business.json` owns the business name, contact details, and social links.
-- `src/_data/metadata.json` owns the site title, description, and language.
+**Client:** iBest Shop, buys, sells, trades and repairs electronics, tools and more at
+418 Baltimore Pike, Springfield, PA 19064. Sources: [Instagram](https://www.instagram.com/ibestshopinc/),
+[Facebook](https://www.facebook.com/people/IBest-Shop-inc/100063765557169/) and the Google
+listing, read December 2026. Nothing has been confirmed with the owner yet.
+
+- `src/_data/business.json` owns the name, contact details, weekly hours and holidays.
+  The open/closed sign (`src/_includes/js/site.js`), the hours tables and the search data
+  (`storeSchema` in `eleventy.config.cjs`) all read it. Days a store is closed have blank times.
+- `src/_data/metadata.json` owns the default description and `origin`, the address canonical
+  links, the sitemap and social tags are built from. For a custom domain, change `origin` and
+  fill in `CNAME`.
+- **Don't use the word "pawn"** until the owner confirms a Pennsylvania pawnbroker licence.
+  The shop uses it on social media, but [63 P.S. § 281-9](https://codes.findlaw.com/pa/title-63-ps-professions-and-occupations-state-licensed/pa-st-sect-63-281-9/)
+  presumes that advertising as a pawnbroker means acting as one. Likewise don't say it buys
+  jewelry or precious metals until it confirms the
+  [county licence](https://delcopa.gov/sheriff/metals).
+- **Don't publish without the owner's confirmation:** pawn loans, a return or warranty policy,
+  prices, "we pay top dollar", specific repair types or turnaround times.
+- Quote reviews word for word, with the count and month they were checked.
+- No third-party scripts, embeds or fonts: production pages carry a Content-Security-Policy
+  that blocks them. No inline `<script>` code or `style=` attributes either.
+- Every key in a `src/_data` file that the CMS edits needs a field in `.pages.yml`, or saving
+  in the CMS can drop it.
+- Photos are the shop's own, from its Facebook page. Don't add stock photos.
 
 ## Where each kind of request goes
 
 | Request | Change | Then check |
 |---|---|---|
 | Business name, phone, email, address, social links | `src/_data/business.json` | `npm run check` |
-| Site title, description, language | `src/_data/metadata.json` | `npm run check` |
+| Site title, description, language, web address | `src/_data/metadata.json` | `npm run check` |
 | Copy on an existing page | the page's data file or CMS collection; the `.njk` only if the copy isn't client-editable yet | `npm run check`; if it should be client-editable, add it to `.pages.yml` |
 | Colors, fonts, spacing | `src/_includes/css/variables.scss` and [DESIGN.md](documentation/DESIGN.md) together | contrast recorded in DESIGN.md; `npm run check`; view phone and desktop widths |
 | New page | see "Adding a new page" below | `npm run check` |

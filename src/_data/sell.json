@@ -1,0 +1,36 @@
+{
+  "headline": "Sell tools and electronics for cash",
+  "intro": "We don’t buy everything. Call with the brand, model and condition first, then bring it to our Springfield counter any day from 9 AM to 10 PM.",
+  "steps": [
+    {
+      "title": "Bring it in",
+      "text": "Carry it to 418 Baltimore Pike with a photo ID, its charger and cables, and any parts you still have."
+    },
+    {
+      "title": "We look it over",
+      "text": "We check that it works, look at its condition, and make you an offer. We buy to resell, so expect less than a shelf price."
+    },
+    {
+      "title": "You decide",
+      "text": "Take the offer, put it toward something in the store, or take your item home."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need an appointment?",
+      "answer": "No. Walk in any time we’re open."
+    },
+    {
+      "question": "What should I bring?",
+      "answer": "The item, its charger or cables, and a photo ID."
+    },
+    {
+      "question": "Can you tell me a price over the phone?",
+      "answer": "We need to see an item to make an offer. Call and tell us the brand, model and condition, and we’ll say whether it’s worth the trip."
+    },
+    {
+      "question": "Do you buy broken items?",
+      "answer": "It depends on the item. Call before you bring in something that doesn’t work."
+    }
+  ]
+}
