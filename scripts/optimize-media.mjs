@@ -2,8 +2,8 @@
 // Post-build media optimization for CI. Runs after `npm run build` has copied
 // original media into docs/img/:
 //
-//   - JPG/PNG referenced by the site become WebP when that is smaller, except
-//     images used by icon links or og:image/twitter:image tags, which keep
+//   - JPG/PNG referenced by the site become WebP when that is smaller, at most
+//     1600 px on the longest side, except images used by icon links or og:image/twitter:image tags, which keep
 //     their format (iOS home-screen icons must be PNG, and several link
 //     preview crawlers don't render WebP). They're still fingerprinted.
 //   - MP4/MOV/WebM referenced by the site become VP9/Opus WebM (needs FFmpeg).
@@ -20,8 +20,8 @@
 //   node scripts/optimize-media.mjs --check   fail early if a required tool is missing
 //
 // Set MEDIA_ALLOW_LOCAL=1 to run outside GitHub Actions (for debugging the
-// pipeline itself). Tunables: MEDIA_IMAGE_QUALITY (80), MEDIA_VIDEO_CRF (40),
-// MEDIA_VIDEO_MAX_DIMENSION (1280).
+// pipeline itself). Tunables: MEDIA_IMAGE_QUALITY (80),
+// MEDIA_IMAGE_MAX_DIMENSION (1600), MEDIA_VIDEO_CRF (40), MEDIA_VIDEO_MAX_DIMENSION (1280).
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import { copyFile, mkdir, readdir, readFile, rm, stat, writeFile } from "node:fs/promises";
@@ -38,9 +38,10 @@ const RAW_PREFIX = "img/";
 const ASSET_PREFIX = "assets/img/";
 
 const IMAGE_QUALITY = Number(process.env.MEDIA_IMAGE_QUALITY || 80);
+const IMAGE_MAX_DIMENSION = Number(process.env.MEDIA_IMAGE_MAX_DIMENSION || 1600);
 const VIDEO_CRF = Number(process.env.MEDIA_VIDEO_CRF || 40);
 const VIDEO_MAX_DIMENSION = Number(process.env.MEDIA_VIDEO_MAX_DIMENSION || 1280);
-const SETTINGS = `q${IMAGE_QUALITY}-crf${VIDEO_CRF}-max${VIDEO_MAX_DIMENSION}-v1`;
+const SETTINGS = `q${IMAGE_QUALITY}-imax${IMAGE_MAX_DIMENSION}-crf${VIDEO_CRF}-max${VIDEO_MAX_DIMENSION}-v1`;
 
 const CONVERT_TO_WEBP = /\.(jpe?g|png)$/i;
 const VIDEO = /\.(mp4|mov|m4v|webm)$/i;
@@ -99,7 +100,11 @@ async function optimize(rawPath, { keepFormat = false } = {}) {
   if (CONVERT_TO_WEBP.test(rawPath)) {
     const cached = path.join(CACHE_DIR, `${key}.webp`);
     if (!(await stat(cached).catch(() => null))) {
-      await sharp(source).rotate().webp({ quality: IMAGE_QUALITY }).toFile(cached);
+      await sharp(source)
+        .rotate()
+        .resize({ width: IMAGE_MAX_DIMENSION, height: IMAGE_MAX_DIMENSION, fit: "inside", withoutEnlargement: true })
+        .webp({ quality: IMAGE_QUALITY })
+        .toFile(cached);
     }
     // Keep the original format if WebP didn't actually save anything.
     return (await stat(cached)).size < source.length ? { file: cached, ext: ".webp" } : { file: rawPath, ext };

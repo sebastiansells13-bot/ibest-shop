@@ -35,7 +35,8 @@ The site updates by itself in about 5 minutes. Refresh the page to see it.
 
 ## 5. Photos
 
-- Use the photo field's upload button.
+- Use the photo field's upload button. Photos straight from a phone are fine; the site makes
+  a smaller copy.
 - Take photos sideways (wider than tall), with the lights on and the item filling the frame.
 - Add a short description of what the photo shows, for people who can't see it.
 

@@ -82,7 +82,8 @@ ELEVENTY_PATH_PREFIX=/client-site-starter/ npm run test:browser
 (`MEDIA_ALLOW_LOCAL=1` overrides that for debugging the script itself). After the
 production build it:
 
-- converts referenced JPG and PNG files to WebP when that's smaller, except images
+- converts referenced JPG and PNG files to WebP when that's smaller, scaled down to at
+  most 1600 pixels on the longest side, except images
   used by icon links or `og:image`/`twitter:image` tags, which keep their format
   (iOS home-screen icons must be PNG, and several link-preview crawlers don't render
   WebP);
@@ -93,8 +94,8 @@ production build it:
 - caches results in `.cache/media/`, which the workflow restores between runs.
 
 Media nothing references is dropped from the published site. Originals in `src/` are
-never modified. Tunables: `MEDIA_IMAGE_QUALITY` (80), `MEDIA_VIDEO_CRF` (40),
-`MEDIA_VIDEO_MAX_DIMENSION` (1280 pixels).
+never modified. Tunables: `MEDIA_IMAGE_QUALITY` (80), `MEDIA_IMAGE_MAX_DIMENSION`
+(1600 pixels), `MEDIA_VIDEO_CRF` (40), `MEDIA_VIDEO_MAX_DIMENSION` (1280 pixels).
 
 ## Deployment
 

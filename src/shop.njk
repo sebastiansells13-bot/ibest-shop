@@ -24,7 +24,7 @@ permalink: /shop/
     <li>
       <img src="{{ item.image }}" alt="{{ item.alt or item.title }}" {% imageSize item.image %} loading="lazy" decoding="async">
       <h3>{{ item.title }}</h3>
-      <p>{% if item.sold %}Sold{% else %}{{ item.price }}{% endif %}</p>
+      <p>{% if item.sold %}Sold{% else %}{{ item.price | price }}{% endif %}</p>
     </li>
     {% endfor %}
   </ul>

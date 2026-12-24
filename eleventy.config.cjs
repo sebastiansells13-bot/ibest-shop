@@ -5,6 +5,7 @@ const pluginNavigation = require("@11ty/eleventy-navigation");
 const markdownIt = require("markdown-it");
 const markdownItAnchor = require("markdown-it-anchor");
 const { HtmlBasePlugin } = require("@11ty/eleventy");
+const { formatPrice } = require("./lib/format-price.cjs");
 const { imageSize } = require("./lib/image-size.cjs");
 
 const isProduction = process.env.ELEVENTY_ENV === "production";
@@ -75,6 +76,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addGlobalData("contentSecurityPolicy", contentSecurityPolicy);
 
   eleventyConfig.addFilter("clock", clock);
+  eleventyConfig.addFilter("price", formatPrice);
   eleventyConfig.addFilter("jsonScript", jsonScript);
   eleventyConfig.addFilter("telHref", (phone) => `tel:+1${String(phone).replace(/\D/g, "").slice(-10)}`);
   eleventyConfig.addFilter("mapsHref", (business) =>
