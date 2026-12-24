@@ -23,7 +23,7 @@ content:
       - name: list
         label: Items
         type: object
-        description: New items to show at the top of the Shop page. Remove them all to hide the section.
+        description: "The newest four still for sale show on the Home page, and all of them at the top of the Shop page. Add new items at the end of this list; they show first on the site. Remove them all to hide the section."
         list:
           collapsible:
             summary: "{fields.title}"
