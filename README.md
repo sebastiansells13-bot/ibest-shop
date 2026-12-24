@@ -5,7 +5,7 @@ and trades electronics, tools and more at 418 Baltimore Pike, Springfield, PA. E
 CMS, deployed to GitHub Pages by GitHub Actions. Built from
 [client-site-starter](https://github.com/sebastiansells13-bot/client-site-starter).
 
-- [Live site](https://sebastiansells13-bot.github.io/ibest-shop/)
+- [Live site](https://ibestshopbuyandsell.com/)
 - [Edit content in Pages CMS](https://app.pagescms.org/sebastiansells13-bot/ibest-shop)
 - [Builds and deployments](https://github.com/sebastiansells13-bot/ibest-shop/actions)
 

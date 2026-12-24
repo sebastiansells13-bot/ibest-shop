@@ -35,8 +35,9 @@ Everything else is still unconfirmed.
   The open/closed sign (`src/_includes/js/site.js`), the hours tables and the search data
   (`storeSchema` in `eleventy.config.cjs`) all read it. Days a store is closed have blank times.
 - `src/_data/metadata.json` owns the default description and `origin`, the address canonical
-  links, the sitemap and social tags are built from. For a custom domain, change `origin` and
-  fill in `CNAME`.
+  links, the sitemap and social tags are built from. The site is served from
+  `https://ibestshopbuyandsell.com/` (`CNAME`, so the build uses no path prefix), with DNS at
+  Cloudflare pointing straight at GitHub Pages (DNS only, not proxied).
 - **Don't use the word "pawn" or mention loans.** Describe it as a buy, sell and trade shop.
 - Don't say it buys jewelry or precious metals until the owner confirms the
   [county licence](https://delcopa.gov/sheriff/metals).
