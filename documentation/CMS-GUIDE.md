@@ -13,7 +13,7 @@ You can change the website without touching any code.
   them at the top of the Shop page. Add new ones at the end of the list; they show first on
   the site. Tick **Sold** when one sells, and it leaves the Home page. With no items, the
   section disappears.
-- **Hours & Contact Info**: phone, email, address, hours, holidays and social links.
+- **Hours & Contact Info**: main and second phone, email, address, hours, holidays and social links.
 - **Home Page**: headline, intro, main photo, yellow posters and the Google review.
 - **What We Buy & Sell**: the categories, their photos, and what sellers should bring.
 - **Sell Page**: the steps and the questions.

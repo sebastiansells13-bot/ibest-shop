@@ -7,6 +7,7 @@
     <address>
       <a href="{{ business | mapsHref }}">{{ business.address }}</a><br>
       <a href="{{ business.phone | telHref }}">{{ business.phone }}</a>
+      {% if business.phone2 %}<br><a href="{{ business.phone2 | telHref }}">{{ business.phone2 }}</a>{% endif %}
       {% if business.email %}<br><a href="mailto:{{ business.email }}">{{ business.email }}</a>{% endif %}
     </address>
     <ul>

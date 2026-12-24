@@ -46,7 +46,8 @@ content:
     fields:
       - { name: name, label: Business Name, type: string, required: true }
       - { name: tagline, label: Tagline, type: string, required: true, description: Used by search engines. }
-      - { name: phone, label: Phone, type: string, required: true }
+      - { name: phone, label: Main Phone, type: string, required: true, description: Used on every call button. }
+      - { name: phone2, label: Second Phone, type: string, description: Shown in the footer and on the Visit page. Leave blank to hide it. }
       - { name: email, label: Email, type: string }
       - { name: address, label: Street Address, type: string, required: true, description: "Keep the format: street, city, state ZIP" }
       - { name: parking, label: Parking, type: string }
