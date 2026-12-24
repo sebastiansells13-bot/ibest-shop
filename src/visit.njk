@@ -31,6 +31,7 @@ permalink: /visit/
 <section class="wrapper section">
   <h2>Good to know</h2>
   <dl class="buy-list">
+    <div><dt>Phone</dt><dd><a href="{{ business.phone | telHref }}">{{ business.phone }}</a>{% if business.phone2 %}<br><a href="{{ business.phone2 | telHref }}">{{ business.phone2 }}</a>{% endif %}</dd></div>
     <div><dt>Payment</dt><dd>{{ business.payments }}</dd></div>
     <div><dt>Accessibility</dt><dd>{{ business.accessibility }}</dd></div>
     {% if business.email %}<div><dt>Email</dt><dd><a href="mailto:{{ business.email }}">{{ business.email }}</a></dd></div>{% endif %}
