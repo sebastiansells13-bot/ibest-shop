@@ -31,8 +31,10 @@ The site updates by itself in about 5 minutes. Refresh the page to see it.
 
 - Type times on a 24-hour clock: `09:00` is 9 AM and `22:00` is 10 PM.
 - For a day you're closed, leave both times blank.
-- For a holiday, add the date and a message such as "Closed for Thanksgiving". The open sign
-  shows your message that day.
+- For special holiday hours, add the date, the holiday's name and the times. The open sign and
+  the hours table follow them, starting six days before.
+- If you're closed on a holiday, add the date and a message such as "Closed for Thanksgiving",
+  and leave both times blank. The open sign shows your message that day.
 - If your closing time changes, update the headline on the Home Page too.
 
 ## 5. Photos

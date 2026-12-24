@@ -27,7 +27,24 @@
     const today = hours.findIndex((entry) => entry.day === parts.weekday);
     if (today < 0) return;
     const now = Number(parts.hour) * 60 + Number(parts.minute);
-    const holiday = (holidays || []).find((entry) => entry.date === `${parts.year}-${parts.month}-${parts.day}`);
+
+    // The next seven days, today first. A holiday with times replaces that day's
+    // hours; one without times shows only its message.
+    const week = hours.map((_, ahead) => {
+      const date = new Date(Date.UTC(parts.year, parts.month - 1, Number(parts.day) + ahead)).toISOString().slice(0, 10);
+      const usual = hours[(today + ahead) % hours.length];
+      const holiday = (holidays || []).find((entry) => entry.date === date);
+      const { open, close } = holiday || usual;
+      return { day: usual.day, holiday, open, close };
+    });
+
+    for (const { day, holiday, open, close } of week) {
+      const cell = document.querySelector(`[data-day="${day}"] td`);
+      if (!cell) continue;
+      cell.dataset.usual ??= cell.textContent;
+      const times = open && close ? `${clock(open)} to ${clock(close)}` : "";
+      cell.textContent = holiday ? [holiday.message, times].filter(Boolean).join(": ") : cell.dataset.usual;
+    }
 
     document.querySelectorAll("[data-day]").forEach((row) => {
       const isToday = row.dataset.day === parts.weekday;
@@ -44,20 +61,18 @@
 
     let state = "closed";
     let message = "Closed now";
-    const { open, close } = hours[today];
-    if (holiday) {
+    const { holiday, open, close } = week[0];
+    if (holiday && !(open && close)) {
       state = "holiday";
       message = holiday.message;
     } else if (open && close && now >= minutes(open) && now < minutes(close)) {
       state = "open";
       message = `Open now until ${clock(close)}`;
     } else {
-      for (let ahead = 0; ahead < 7; ahead += 1) {
-        const entry = hours[(today + ahead) % hours.length];
-        if (!entry.open || !entry.close || (ahead === 0 && now >= minutes(entry.open))) continue;
-        const day = ahead === 0 ? "today" : ahead === 1 ? "tomorrow" : entry.day;
-        message = `Closed now. Opens ${day} at ${clock(entry.open)}`;
-        break;
+      const ahead = week.findIndex((entry, index) => entry.open && entry.close && (index > 0 || now < minutes(entry.open)));
+      if (ahead >= 0) {
+        const day = ahead === 0 ? "today" : ahead === 1 ? "tomorrow" : week[ahead].day;
+        message = `Closed now. Opens ${day} at ${clock(week[ahead].open)}`;
       }
     }
     sign.dataset.state = state;
