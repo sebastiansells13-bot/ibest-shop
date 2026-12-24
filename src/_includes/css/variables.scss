@@ -1,0 +1,28 @@
+// Design tokens. Swap these for the client's brand during setup, and record the
+// reasoning in documentation/DESIGN.md.
+//
+// Comment every color with where it came from (logo, flyer, signage, photo, place)
+// and what it's for. When a brand color is used for text, measure it against the
+// background it sits on; if it's under 4.5:1 (WCAG AA), keep the brand value for
+// fills and add a deepened text variant, noting both ratios.
+// The ratios below are for the starter's defaults on $color-bg.
+
+$color-bg: #ffffff; // page background
+$color-surface: #ffffff; // cards and other raised areas; set it apart from $color-bg once themed
+$color-text: #1a1a1a; // body text (17.4:1)
+$color-muted: #666666; // secondary text: dates, captions, intro lines (5.7:1)
+$color-border: #e2e2e2; // dividers and card outlines (decorative, no text)
+
+$color-accent: #2452c8; // brand accent: fills, highlights, focus
+$color-accent-text: $color-accent; // links and small accent text (6.7:1); deepen if the accent fails AA
+$color-on-accent: #ffffff; // text on $color-accent fills (6.7:1)
+$color-accent-tint: #eef2fc; // pale accent wash for section bands (accent text on it: 6.0:1)
+
+// Reserved colors: give each a single meaning (alerts, crisis resources, "sold out")
+// and never reuse it decoratively. The starter has none; add them here when needed.
+
+$font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+$font-heading: $font-body;
+
+$max-width: 72rem;
+$gutter: 1.5rem;

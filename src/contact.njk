@@ -1,0 +1,36 @@
+---
+layout: layouts/page.njk
+title: Contact
+permalink: /contact/
+---
+<div class="wrapper">
+  <h1>Contact</h1>
+</div>
+<dl class="contact-details wrapper">
+  {% if business.phone %}
+  <dt>Phone</dt>
+  <dd><a href="tel:{{ business.phone }}">{{ business.phone }}</a></dd>
+  {% endif %}
+  {% if business.email %}
+  <dt>Email</dt>
+  <dd><a href="mailto:{{ business.email }}">{{ business.email }}</a></dd>
+  {% endif %}
+  {% if business.address %}
+  <dt>Address</dt>
+  <dd>{{ business.address }}</dd>
+  {% endif %}
+</dl>
+
+<!--
+  Swap this comment for a real form once you've picked a backend per
+  METHODOLOGY.md. GitHub Pages can't receive form posts itself, so an
+  inbox-only form goes to Formspree (replace YOUR_FORM_ID). It works without
+  JavaScript, and Formspree drops submissions that fill the _gotcha field.
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <label>Name <input type="text" name="name" autocomplete="name" required></label>
+    <label>Email <input type="email" name="email" autocomplete="email" required></label>
+    <label>Message <textarea name="message" required></textarea></label>
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+    <button type="submit">Send</button>
+  </form>
+-->

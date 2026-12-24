@@ -1,0 +1,40 @@
+{
+  "name": "client-site-starter",
+  "version": "1.0.0",
+  "description": "Reusable Eleventy (11ty) + Nunjucks starter for client marketing sites, with Pages CMS content editing and GitHub Actions deploy to GitHub Pages.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "build": "npm run clean && npm run sass && cross-env ELEVENTY_ENV=production eleventy && npm run check:publish",
+    "build:ci": "node scripts/optimize-media.mjs --check && npm run build && node scripts/optimize-media.mjs && cross-env EXPECT_FINGERPRINTED_MEDIA=true npm run check:publish",
+    "check": "npm test && npm run build && npm run test:browser",
+    "check:publish": "node scripts/check-publish.mjs",
+    "clean": "rimraf dev docs",
+    "clean:artifacts": "npm run clean && rimraf test-results playwright-report .cache/media",
+    "sass": "sass --style=compressed --no-source-map --quiet-deps src/_includes/css/index.scss src/_includes/css/index.css",
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "test:browser": "playwright test",
+    "watch:eleventy": "cross-env ELEVENTY_ENV=development eleventy --serve",
+    "watch:sass": "npm run sass -- --watch"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-navigation": "^1.0.5",
+    "@11ty/eleventy-plugin-rss": "^3.1.0",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.0",
+    "@quasibit/eleventy-plugin-sitemap": "^2.2.0",
+    "cross-env": "^10.1.0",
+    "luxon": "^3.5.0",
+    "markdown-it": "^15.1.0",
+    "markdown-it-anchor": "^10.1.0",
+    "rimraf": "^6.1.5",
+    "sass": "^1.109.0",
+    "sharp": "^0.35.6"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
