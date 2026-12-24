@@ -383,8 +383,31 @@
 }
 
 .arrivals {
+  margin-bottom: 1.5rem;
+
+  p {
+    color: $color-navy;
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+
   @media (min-width: 60rem) {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  }
+
+  // A single item sits beside its details instead of leaving an empty row.
+  @media (min-width: 40rem) {
+    > li:only-child {
+      display: grid;
+      grid-column: 1 / -1;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem 2rem;
+      align-items: center;
+    }
+
+    > li:only-child img {
+      margin-bottom: 0;
+    }
   }
 }
 

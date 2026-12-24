@@ -28,6 +28,11 @@ seoTitle: "iBest Shop | Buy, Sell & Trade in Springfield, PA"
   {% endfor %}
 </section>
 
+{# The four newest items still for sale. The CMS adds new items to the end of the list. #}
+{% set items = arrivals.list | reverse | rejectattr("sold") | head(4) %}
+{% set storeLink = true %}
+{% include "components/arrivals.njk" %}
+
 <section class="wrapper section">
   <div class="section__head">
     <h2>On the shelves</h2>

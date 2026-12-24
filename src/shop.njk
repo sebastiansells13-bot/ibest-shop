@@ -16,20 +16,8 @@ permalink: /shop/
   </div>
 </header>
 
-{% if arrivals.list.length %}
-<section class="wrapper section">
-  <h2>Just in</h2>
-  <ul class="arrivals" role="list">
-    {% for item in arrivals.list %}
-    <li>
-      <img src="{{ item.image }}" alt="{{ item.alt or item.title }}" {% imageSize item.image %} loading="lazy" decoding="async">
-      <h3>{{ item.title }}</h3>
-      <p>{% if item.sold %}Sold{% else %}{{ item.price | price }}{% endif %}</p>
-    </li>
-    {% endfor %}
-  </ul>
-</section>
-{% endif %}
+{% set items = arrivals.list | reverse %}
+{% include "components/arrivals.njk" %}
 
 <section class="wrapper section">
   <h2 class="visually-hidden">Departments</h2>

@@ -9,8 +9,10 @@ You can change the website without touching any code.
 
 ## 2. What you can edit
 
-- **Just In**: new items with a photo and price. They show at the top of the Shop page. Tick
-  **Sold** when one sells, or delete it. With no items, the section disappears.
+- **Just In**: new items with a photo and price. The newest four show on the Home page, and all of
+  them at the top of the Shop page. Add new ones at the end of the list; they show first on
+  the site. Tick **Sold** when one sells, and it leaves the Home page. With no items, the
+  section disappears.
 - **Hours & Contact Info**: phone, email, address, hours, holidays and social links.
 - **Home Page**: headline, intro, main photo, yellow posters and the Google review.
 - **What We Buy & Sell**: the categories, their photos, and what sellers should bring.
