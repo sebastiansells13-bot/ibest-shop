@@ -17,6 +17,8 @@ permalink: /shop/
   </div>
 </header>
 
+{% include "components/inventory.njk" %}
+
 {% set items = arrivals.list | reverse %}
 {% set firstPhotoNow = true %}
 {% include "components/arrivals.njk" %}

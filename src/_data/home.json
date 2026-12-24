@@ -23,6 +23,11 @@
       "url": "/sell/#how-it-works"
     }
   ],
+  "inventory": {
+    "title": "See all current inventory",
+    "text": "Everything for sale right now, with photos and prices, on our Facebook Marketplace page.",
+    "linkText": "Browse on Facebook"
+  },
   "review": {
     "quote": "the whole process was quick and easy.",
     "author": "Vaz B., Google review",

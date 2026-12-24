@@ -89,7 +89,7 @@ content:
         type: object
         fields:
           - { name: instagram, label: Instagram URL, type: string }
-          - { name: facebook, label: Facebook URL, type: string }
+          - { name: facebook, label: Facebook URL, type: string, description: "The page that lists everything for sale. The inventory banner and the footer link to it." }
 
   - name: home
     label: Home Page
@@ -117,6 +117,14 @@ content:
           - { name: text, label: Text, type: text, required: true }
           - { name: linkText, label: Link Text, type: string, required: true }
           - { name: url, label: Link, type: string, required: true, description: "e.g. /sell/" }
+      - name: inventory
+        label: All Inventory Banner
+        type: object
+        description: The yellow banner on the Home and Shop pages. Its button opens the Facebook link in Hours & Contact Info. Clear the title to hide the banner.
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: string }
+          - { name: linkText, label: Button Text, type: string }
       - name: review
         label: Google Review
         type: object

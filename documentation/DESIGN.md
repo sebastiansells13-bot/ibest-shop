@@ -29,7 +29,7 @@ There is no logo file. The wordmark is set in type to match the sign.
 |---|---|---|---|---|
 | `$color-navy` | `#171a3c` | roof sign | header, hero, footer, body text | 16.8:1 on white |
 | `$color-navy-lift` | `#262b5c` | roof sign | lines on navy | decorative |
-| `$color-yellow` | `#e6e837` | sign lettering | wordmark, main buttons, posters, today's hours | 12.8:1 on navy |
+| `$color-yellow` | `#e6e837` | sign lettering | wordmark, main buttons, posters, inventory banner, today's hours | 12.8:1 on navy |
 | `$color-blue` | `#2f45a5` | window posters | links, poster frames | 8.3:1 on white, 7.3:1 on surface |
 | `$color-surface` | `#eef0f7` | tint of navy | review band, tags | n/a |
 | `$color-muted` | `#51557a` | tint of navy | secondary text | 7.2:1 on white, 6.3:1 on surface |

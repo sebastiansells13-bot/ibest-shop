@@ -298,6 +298,31 @@
   }
 }
 
+// --- Link to all inventory on Facebook ---
+.inventory {
+  display: grid;
+  gap: 1rem 2rem;
+  align-items: center;
+  margin-top: clamp(1.5rem, 4vw, 2.5rem);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: $color-yellow;
+  border: 0.375rem solid $color-blue;
+  color: $color-navy;
+
+  h2,
+  p {
+    margin: 0;
+  }
+
+  h2 {
+    margin-bottom: 0.375rem;
+  }
+
+  @media (min-width: 48rem) {
+    grid-template-columns: 1fr auto;
+  }
+}
+
 // --- Section heads ---
 .section > h2 {
   margin-bottom: 1.75rem;
@@ -390,7 +415,24 @@
 }
 
 .arrivals {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem 0.75rem;
   margin-bottom: 1.5rem;
+
+  // Square, because phone photos of items are tall.
+  img {
+    aspect-ratio: 1;
+  }
+
+  > li:only-child {
+    grid-column: 1 / -1;
+  }
+
+  @media (max-width: 39.99rem) {
+    h3 {
+      font-size: 1.0625rem;
+    }
+  }
 
   p {
     color: $color-navy;

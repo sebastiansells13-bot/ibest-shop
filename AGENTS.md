@@ -50,7 +50,7 @@ Everything else is still unconfirmed.
   that blocks them. No inline `<script>` code or `style=` attributes either.
 - Every key in a `src/_data` file that the CMS edits needs a field in `.pages.yml`, or saving
   in the CMS can drop it.
-- Photos are the shop's own, from its Facebook page, used with permission. Don't add stock photos.
+- Photos are the shop's own, from its Facebook page and Marketplace listings, used with permission. Don't add stock photos.
 
 ## Where each kind of request goes
 
