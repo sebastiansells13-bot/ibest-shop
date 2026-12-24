@@ -6,6 +6,55 @@
       "image": "/img/img-4201.jpg",
       "alt": "Stihl MS 261C Chainsaw",
       "sold": false
+    },
+    {
+      "title": "Vox Pathfinder 10 guitar amp",
+      "price": "",
+      "image": "/img/arrivals/vox-pathfinder-10.jpg",
+      "alt": "A Vox Pathfinder 10 guitar amp with a diamond-pattern grille on a display case",
+      "sold": false
+    },
+    {
+      "title": "Nintendo Wii console",
+      "price": "",
+      "image": "/img/arrivals/nintendo-wii.jpg",
+      "alt": "A white Nintendo Wii with two remotes, two nunchuks, a sensor bar and a fishing game",
+      "sold": false
+    },
+    {
+      "title": "Paslode cordless nailer",
+      "price": "",
+      "image": "/img/arrivals/paslode-nailer.jpg",
+      "alt": "An orange Paslode cordless nailer in its open case with a battery charger",
+      "sold": false
+    },
+    {
+      "title": "HTC Vive Focus Vision VR headset",
+      "price": "",
+      "image": "/img/arrivals/htc-vive-focus-vision.jpg",
+      "alt": "A black HTC Vive headset and two controllers in their open box",
+      "sold": false
+    },
+    {
+      "title": "Squier Stratocaster guitar",
+      "price": "",
+      "image": "/img/arrivals/squier-stratocaster.jpg",
+      "alt": "A black Squier Stratocaster electric guitar in an open hard case",
+      "sold": false
+    },
+    {
+      "title": "Graco 490 XT paint sprayer",
+      "price": "",
+      "image": "/img/arrivals/graco-490-xt.jpg",
+      "alt": "A blue Graco 490 XT paint sprayer on a metal stand with its hose coiled behind it",
+      "sold": false
+    },
+    {
+      "title": "Xbox Series S, 512 GB",
+      "price": "",
+      "image": "/img/arrivals/xbox-series-s.jpg",
+      "alt": "A white Xbox Series S standing on a counter with a black controller and cables",
+      "sold": false
     }
   ]
 }

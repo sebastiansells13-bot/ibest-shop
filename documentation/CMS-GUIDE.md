@@ -14,7 +14,8 @@ You can change the website without touching any code.
   the site. Tick **Sold** when one sells, and it leaves the Home page. With no items, the
   section disappears.
 - **Hours & Contact Info**: main and second phone, email, address, hours, holidays and social links.
-- **Home Page**: headline, intro, main photo, yellow posters and the Google review.
+- **Home Page**: headline, intro, main photo, yellow posters, the "See all current inventory"
+  banner (also on the Shop page) and the Google review.
 - **What We Buy & Sell**: the categories, their photos, and what sellers should bring.
 - **Sell Page**: the steps and the questions.
 - **Prepaid Phone Service**: the brands listed at the bottom of the Shop page.
@@ -42,6 +43,7 @@ The site updates by itself in about 5 minutes. Refresh the page to see it.
 - Use the photo field's upload button. Photos straight from a phone are fine; the site makes
   a smaller copy.
 - Take photos sideways (wider than tall), with the lights on and the item filling the frame.
+  **Just In** photos can be tall or wide: they're cropped to a square, so keep the item centered.
 - Add a short description of what the photo shows, for people who can't see it.
 
 ## 6. Getting help

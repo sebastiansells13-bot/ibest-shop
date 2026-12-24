@@ -1,0 +1,12 @@
+{# Yellow band linking to the shop's Facebook listings. Hidden when there's no Facebook link. #}
+{% if business.social.facebook and home.inventory.title %}
+<section class="wrapper">
+  <div class="inventory">
+    <div>
+      <h2>{{ home.inventory.title }}</h2>
+      <p>{{ home.inventory.text }}</p>
+    </div>
+    <a class="button button--navy" href="{{ business.social.facebook | safeUrl }}">{{ home.inventory.linkText }}</a>
+  </div>
+</section>
+{% endif %}
