@@ -48,11 +48,9 @@
   "holidays": [
     {
       "date": "2026-12-25",
-      "message": "Christmas hours may differ. Call first."
-    },
-    {
-      "date": "2027-01-01",
-      "message": "New Year's hours may differ. Call first."
+      "message": "Christmas",
+      "open": "15:00",
+      "close": "22:00"
     }
   ],
   "social": {

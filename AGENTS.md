@@ -27,8 +27,9 @@ published, which data file owns which copy, wording that must stay verbatim. -->
 [Facebook](https://www.facebook.com/people/IBest-Shop-inc/100063765557169/) and the Google
 listing, read December 2026.
 
-**Confirmed in December 2026:** the site may use the Facebook photos, sellers need ID, and
-the shop takes trade-ins. Everything else is still unconfirmed.
+**Confirmed in December 2026:** the site may use the Facebook photos, sellers need ID, the shop
+takes trade-ins, Christmas 2026 hours are 3 PM to 10 PM, and New Year's Day has regular hours.
+Everything else is still unconfirmed.
 
 - `src/_data/business.json` owns the name, contact details, weekly hours and holidays.
   The open/closed sign (`src/_includes/js/site.js`), the hours tables and the search data

@@ -105,6 +105,9 @@ module.exports = function (eleventyConfig) {
       openingHoursSpecification: business.hours
         .filter((entry) => entry.open && entry.close)
         .map((entry) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: entry.day, opens: entry.open, closes: entry.close })),
+      specialOpeningHoursSpecification: (business.holidays || [])
+        .filter((entry) => entry.open && entry.close)
+        .map(({ date, open, close }) => ({ "@type": "OpeningHoursSpecification", validFrom: date, validThrough: date, opens: open, closes: close })),
       sameAs: Object.values(business.social || {}).filter(Boolean),
     };
   });
