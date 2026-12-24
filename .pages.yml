@@ -29,7 +29,7 @@ content:
             summary: "{fields.title}"
         fields:
           - { name: title, label: Item, type: string, required: true, description: "e.g. DeWalt 20V drill kit" }
-          - { name: price, label: Price, type: string, description: "e.g. $89" }
+          - { name: price, label: Price, type: string, description: "e.g. 89 or $89. The site adds the dollar sign if you leave it out." }
           - name: image
             label: Photo
             type: image

@@ -22,7 +22,9 @@ Add a test here when you change a script in `scripts/` or `lib/`.
   and exactly one `<h1>`;
 - every root-relative link and asset resolves to a built file;
 - no file is over 5 MB and the CSS is under 30 KB gzipped (`FILE_BUDGET_MB` and
-  `CSS_BUDGET_KB` raise these for a site that genuinely needs it — say why in the commit);
+  `CSS_BUDGET_KB` raise these for a site that genuinely needs it — say why in the commit).
+  Originals in `docs/img/` are exempt until CI has optimized them, so a full-size phone
+  photo from the CMS doesn't block a deploy;
 - in a client repo (any package name other than `client-site-starter`), the starter's
   placeholders are gone: `example.com` in the sitemap, "Client Business Name", and
   "Client Site Starter".

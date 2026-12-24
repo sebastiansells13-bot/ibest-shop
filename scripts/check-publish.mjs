@@ -11,6 +11,8 @@
 //
 // In CI, EXPECT_FINGERPRINTED_MEDIA=true also requires that optimize-media.mjs
 // moved every referenced image/video to a content-hashed /assets/img/ URL.
+// Without it, docs/img/ still holds full-size originals (such as phone photos
+// uploaded in the CMS), so their size is only checked after optimization.
 // ELEVENTY_PATH_PREFIX must match the build's prefix (see eleventy.config.cjs).
 import { readdir, readFile, stat } from "node:fs/promises";
 import { gzipSync } from "node:zlib";
@@ -122,7 +124,8 @@ async function main() {
 
   for (const file of files) {
     const { size } = await stat(file);
-    if (size > FILE_BUDGET_MB * 1024 * 1024) {
+    const isOriginal = !EXPECT_FINGERPRINTED_MEDIA && file.startsWith(path.join(OUTPUT_DIR, "img") + path.sep);
+    if (!isOriginal && size > FILE_BUDGET_MB * 1024 * 1024) {
       fail(`${path.relative(OUTPUT_DIR, file)} is ${(size / 1024 / 1024).toFixed(1)} MB (budget ${FILE_BUDGET_MB} MB)`);
     }
     if (file.endsWith(".css")) {
