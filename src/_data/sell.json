@@ -25,6 +25,14 @@
       "answer": "The item, its charger or cables, and a photo ID."
     },
     {
+      "question": "Do I need ID to sell?",
+      "answer": "Yes. Every seller needs to show a photo ID."
+    },
+    {
+      "question": "Can I trade something in?",
+      "answer": "Yes. We make an offer on what you bring, and you can put it toward something in the store."
+    },
+    {
       "question": "Can you tell me a price over the phone?",
       "answer": "We need to see an item to make an offer. Call and tell us the brand, model and condition, and we’ll say whether it’s worth the trip."
     },

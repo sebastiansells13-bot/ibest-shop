@@ -25,7 +25,10 @@ published, which data file owns which copy, wording that must stay verbatim. -->
 **Client:** iBest Shop, buys, sells, trades and repairs electronics, tools and more at
 418 Baltimore Pike, Springfield, PA 19064. Sources: [Instagram](https://www.instagram.com/ibestshopinc/),
 [Facebook](https://www.facebook.com/people/IBest-Shop-inc/100063765557169/) and the Google
-listing, read December 2026. Nothing has been confirmed with the owner yet.
+listing, read December 2026.
+
+**Confirmed in December 2026:** the site may use the Facebook photos, sellers need ID, and
+the shop takes trade-ins. Everything else is still unconfirmed.
 
 - `src/_data/business.json` owns the name, contact details, weekly hours and holidays.
   The open/closed sign (`src/_includes/js/site.js`), the hours tables and the search data
@@ -33,19 +36,17 @@ listing, read December 2026. Nothing has been confirmed with the owner yet.
 - `src/_data/metadata.json` owns the default description and `origin`, the address canonical
   links, the sitemap and social tags are built from. For a custom domain, change `origin` and
   fill in `CNAME`.
-- **Don't use the word "pawn"** until the owner confirms a Pennsylvania pawnbroker licence.
-  The shop uses it on social media, but [63 P.S. § 281-9](https://codes.findlaw.com/pa/title-63-ps-professions-and-occupations-state-licensed/pa-st-sect-63-281-9/)
-  presumes that advertising as a pawnbroker means acting as one. Likewise don't say it buys
-  jewelry or precious metals until it confirms the
+- **Don't use the word "pawn" or mention loans.** Describe it as a buy, sell and trade shop.
+- Don't say it buys jewelry or precious metals until the owner confirms the
   [county licence](https://delcopa.gov/sheriff/metals).
-- **Don't publish without the owner's confirmation:** pawn loans, a return or warranty policy,
+- **Don't publish without the owner's confirmation:** a return or warranty policy,
   prices, "we pay top dollar", specific repair types or turnaround times.
 - Quote reviews word for word, with the count and month they were checked.
 - No third-party scripts, embeds or fonts: production pages carry a Content-Security-Policy
   that blocks them. No inline `<script>` code or `style=` attributes either.
 - Every key in a `src/_data` file that the CMS edits needs a field in `.pages.yml`, or saving
   in the CMS can drop it.
-- Photos are the shop's own, from its Facebook page. Don't add stock photos.
+- Photos are the shop's own, from its Facebook page, used with permission. Don't add stock photos.
 
 ## Where each kind of request goes
 
