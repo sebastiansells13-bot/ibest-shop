@@ -1,7 +1,7 @@
 # iBest Shop
 
-Website for [iBest Shop](https://www.instagram.com/ibestshopinc/), a store that buys, sells,
-trades and repairs electronics, tools and more at 418 Baltimore Pike, Springfield, PA. Eleventy 3 + Nunjucks, content editing in Pages
+Website for [iBest Shop](https://www.instagram.com/ibestshopinc/), a store that buys, sells
+and trades electronics, tools and more at 418 Baltimore Pike, Springfield, PA. Eleventy 3 + Nunjucks, content editing in Pages
 CMS, deployed to GitHub Pages by GitHub Actions. Built from
 [client-site-starter](https://github.com/sebastiansells13-bot/client-site-starter).
 

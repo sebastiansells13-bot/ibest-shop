@@ -258,8 +258,15 @@
     gap: 0.75rem;
   }
 
+  // An odd last poster fills its row instead of leaving a gap.
+  @media (max-width: 63.99rem) {
+    > :last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+  }
+
   @media (min-width: 64rem) {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
   }
 }
 
@@ -444,12 +451,6 @@
     gap: 3.5rem;
   }
 
-  &--even {
-    @media (min-width: 56rem) {
-      grid-template-columns: 1fr 1fr;
-    }
-  }
-
   img {
     width: 100%;
   }
@@ -545,19 +546,6 @@
     padding-block: 0.875rem;
     font-weight: 700;
     cursor: pointer;
-  }
-}
-
-.checklist {
-  max-width: 40rem;
-  padding-left: 1.25rem;
-
-  li {
-    padding-block: 0.375rem;
-  }
-
-  li::marker {
-    color: $color-blue;
   }
 }
 

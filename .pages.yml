@@ -175,14 +175,11 @@ content:
           - { name: question, label: Question, type: string, required: true }
           - { name: answer, label: Answer, type: text, required: true }
 
-  - name: repairs
-    label: Repairs & Phones Page
+  - name: prepaid
+    label: Prepaid Phone Service
     type: file
-    path: src/_data/repairs.json
+    path: src/_data/prepaid.json
     fields:
-      - { name: headline, label: Headline, type: string, required: true }
-      - { name: intro, label: Intro, type: text, required: true }
-      - { name: checklist, label: Have This Ready, type: string, list: true }
-      - { name: plansHeading, label: Phone Service Heading, type: string }
-      - { name: plansIntro, label: Phone Service Intro, type: text }
-      - { name: carriers, label: Phone Service Brands, type: string, list: true, description: Remove them all to hide the section. }
+      - { name: heading, label: Heading, type: string, required: true }
+      - { name: intro, label: Intro, type: text }
+      - { name: brands, label: Phone Service Brands, type: string, list: true, description: Shown at the bottom of the Shop page. Remove them all to hide the section. }

@@ -15,7 +15,7 @@ You can change the website without touching any code.
 - **Home Page**: headline, intro, main photo, yellow posters and the Google review.
 - **What We Buy & Sell**: the categories, their photos, and what sellers should bring.
 - **Sell Page**: the steps and the questions.
-- **Repairs & Phones Page**: the repair checklist and phone service brands.
+- **Prepaid Phone Service**: the brands listed at the bottom of the Shop page.
 
 ## 3. Making a change
 

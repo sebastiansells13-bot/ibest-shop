@@ -22,7 +22,7 @@ Keep it up to date as the site diverges from the template.
 <!-- Replace with this client's non-negotiables: content that must never be
 published, which data file owns which copy, wording that must stay verbatim. -->
 
-**Client:** iBest Shop, buys, sells, trades and repairs electronics, tools and more at
+**Client:** iBest Shop, buys, sells and trades electronics, tools and more at
 418 Baltimore Pike, Springfield, PA 19064. Sources: [Instagram](https://www.instagram.com/ibestshopinc/),
 [Facebook](https://www.facebook.com/people/IBest-Shop-inc/100063765557169/) and the Google
 listing, read December 2026.
@@ -40,7 +40,9 @@ the shop takes trade-ins. Everything else is still unconfirmed.
 - Don't say it buys jewelry or precious metals until the owner confirms the
   [county licence](https://delcopa.gov/sheriff/metals).
 - **Don't publish without the owner's confirmation:** a return or warranty policy,
-  prices, "we pay top dollar", specific repair types or turnaround times.
+  prices, or "we pay top dollar".
+- **Don't mention repairs.** They were taken off the site in December 2026, though the roof sign
+  in the photos still lists them.
 - Quote reviews word for word, with the count and month they were checked.
 - No third-party scripts, embeds or fonts: production pages carry a Content-Security-Policy
   that blocks them. No inline `<script>` code or `style=` attributes either.
