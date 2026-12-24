@@ -16,12 +16,12 @@ permalink: /visit/
       <a class="button button--outline" href="{{ business.phone | telHref }}">Call {{ business.phone }}</a>
     </div>
     </div>
-    <img class="page-head__photo" src="/img/store/parking-lot.jpg" alt="The front of iBest Shop from the parking lot, with its navy and yellow sign on the roof" {% imageSize "/img/store/parking-lot.jpg" %}>
+    <img class="page-head__photo" src="/img/store/parking-lot.jpg" alt="The front of iBest Shop from the parking lot, with its navy and yellow sign on the roof" {% imageSize "/img/store/parking-lot.jpg" %} sizes="(min-width: 56rem) 45vw, 1px">
   </div>
 </header>
 
 <section class="wrapper section split">
-  <img src="/img/store/interior.jpg" alt="Inside iBest Shop: long glass display cases full of electronics on both sides of an open floor" {% imageSize "/img/store/interior.jpg" %}>
+  <img src="/img/store/interior.jpg" alt="Inside iBest Shop: long glass display cases full of electronics on both sides of an open floor" {% imageSize "/img/store/interior.jpg" %} sizes="(min-width: 56rem) 50vw, 100vw">
   <div>
     <h2>Hours</h2>
     {% include "components/hours.njk" %}

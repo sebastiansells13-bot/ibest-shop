@@ -6,6 +6,8 @@
 //     1600 px on the longest side, except images used by icon links or og:image/twitter:image tags, which keep
 //     their format (iOS home-screen icons must be PNG, and several link
 //     preview crawlers don't render WebP). They're still fingerprinted.
+//   - Photos in <img> tags also get 480 and 800 px wide copies and a srcset, so
+//     phones download a smaller file. Set `sizes` on the tag in the template.
 //   - MP4/MOV/WebM referenced by the site become VP9/Opus WebM (needs FFmpeg).
 //   - GIF/SVG/WebP/AVIF are kept as-is.
 //   - Every referenced file is written to /assets/img/ with a content hash in
@@ -21,7 +23,8 @@
 //
 // Set MEDIA_ALLOW_LOCAL=1 to run outside GitHub Actions (for debugging the
 // pipeline itself). Tunables: MEDIA_IMAGE_QUALITY (80),
-// MEDIA_IMAGE_MAX_DIMENSION (1600), MEDIA_VIDEO_CRF (40), MEDIA_VIDEO_MAX_DIMENSION (1280).
+// MEDIA_IMAGE_MAX_DIMENSION (1600), MEDIA_IMAGE_WIDTHS (480,800),
+// MEDIA_IMAGE_COPY_QUALITY (68), MEDIA_VIDEO_CRF (40), MEDIA_VIDEO_MAX_DIMENSION (1280).
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import { copyFile, mkdir, readdir, readFile, rm, stat, writeFile } from "node:fs/promises";
@@ -39,6 +42,8 @@ const ASSET_PREFIX = "assets/img/";
 
 const IMAGE_QUALITY = Number(process.env.MEDIA_IMAGE_QUALITY || 80);
 const IMAGE_MAX_DIMENSION = Number(process.env.MEDIA_IMAGE_MAX_DIMENSION || 1600);
+const IMAGE_WIDTHS = (process.env.MEDIA_IMAGE_WIDTHS || "480,800").split(",").map(Number);
+const COPY_QUALITY = Number(process.env.MEDIA_IMAGE_COPY_QUALITY || 68);
 const VIDEO_CRF = Number(process.env.MEDIA_VIDEO_CRF || 40);
 const VIDEO_MAX_DIMENSION = Number(process.env.MEDIA_VIDEO_MAX_DIMENSION || 1280);
 const SETTINGS = `q${IMAGE_QUALITY}-imax${IMAGE_MAX_DIMENSION}-crf${VIDEO_CRF}-max${VIDEO_MAX_DIMENSION}-v1`;
@@ -47,6 +52,8 @@ const CONVERT_TO_WEBP = /\.(jpe?g|png)$/i;
 const VIDEO = /\.(mp4|mov|m4v|webm)$/i;
 const KEEP = /\.(gif|svg|webp|avif|ico|pdf)$/i;
 const REWRITABLE = /\.(html|css|xml|json|webmanifest|txt)$/i;
+const IMG_TAG = /<img\b[^>]*>/gi;
+const IMG_SRC = /\ssrc="([^"]*)"/i;
 const KEEP_FORMAT_TAG =
   /<(?:link\b[^>]*\brel="[^"]*icon[^"]*"|meta\b[^>]*\b(?:property|name)="(?:og:image(?::url|:secure_url)?|twitter:image)")[^>]*>/gi;
 
@@ -128,6 +135,26 @@ async function optimize(rawPath, { keepFormat = false } = {}) {
   return { file: rawPath, ext };
 }
 
+// Smaller WebP copies of a photo for its srcset, skipping any that save nothing.
+async function smallerCopies(rawPath, fullFile) {
+  const source = await readFile(rawPath);
+  const fullWidth = (await sharp(fullFile).metadata()).autoOrient.width;
+  let limit = (await stat(fullFile)).size;
+  const copies = [];
+  for (const width of IMAGE_WIDTHS.filter((w) => w < fullWidth).sort((a, b) => b - a)) {
+    const key = sha(Buffer.concat([source, Buffer.from(`${SETTINGS}-w${width}-q${COPY_QUALITY}`)])).slice(0, 24);
+    const cached = path.join(CACHE_DIR, `${key}.webp`);
+    if (!(await stat(cached).catch(() => null))) {
+      await sharp(source).rotate().resize({ width }).webp({ quality: COPY_QUALITY }).toFile(cached);
+    }
+    const { size } = await stat(cached);
+    if (size >= limit) continue;
+    limit = size;
+    copies.unshift({ width, file: cached });
+  }
+  return { fullWidth, copies };
+}
+
 async function main() {
   if (process.argv.includes("--check")) return check();
 
@@ -145,6 +172,16 @@ async function main() {
 
   // Every icon link and social-image tag in the site, for keepFormat checks.
   const keepFormatTags = [...texts.values()].flatMap((text) => text.match(KEEP_FORMAT_TAG) || []).join("\n");
+
+  // Every photo shown with an <img> tag that doesn't already set its own srcset.
+  const imgSources = new Set();
+  for (const text of texts.values()) {
+    for (const [tag] of text.matchAll(IMG_TAG)) {
+      const src = tag.match(IMG_SRC)?.[1];
+      if (src && !/\ssrcset=/i.test(tag)) imgSources.add(src);
+    }
+  }
+  const srcsets = new Map();
 
   // Map each referenced raw URL ("/img/team/a.jpg") to its fingerprinted URL.
   const replacements = new Map();
@@ -170,12 +207,31 @@ async function main() {
     replacements.set(rawUrl, `${pathPrefix}${assetRelative}`);
     replacements.set(encodeURI(rawUrl), `${pathPrefix}${encodeURI(assetRelative)}`);
     published++;
+
+    if (CONVERT_TO_WEBP.test(rawPath) && !keepFormat && (imgSources.has(rawUrl) || imgSources.has(encodeURI(rawUrl)))) {
+      const { fullWidth, copies } = await smallerCopies(rawPath, file);
+      const candidates = [];
+      for (const copy of copies) {
+        const copyHash = sha(await readFile(copy.file)).slice(0, 12);
+        const copyRelative = `${ASSET_PREFIX}${base}-${copy.width}.${copyHash}.webp`;
+        await copyFile(copy.file, path.join(OUTPUT_DIR, copyRelative));
+        candidates.push(`${pathPrefix}${encodeURI(copyRelative)} ${copy.width}w`);
+      }
+      if (candidates.length) {
+        candidates.push(`${pathPrefix}${encodeURI(assetRelative)} ${fullWidth}w`);
+        srcsets.set(rawUrl, candidates.join(", "));
+        srcsets.set(encodeURI(rawUrl), candidates.join(", "));
+      }
+    }
   }
 
   // Longest first so "/img/a.jpg" can't clobber part of "/img/a.jpg.bak".
   const ordered = [...replacements].sort((a, b) => b[0].length - a[0].length);
   for (const [file, text] of texts) {
-    let updated = text;
+    let updated = text.replace(IMG_TAG, (tag) => {
+      const srcset = srcsets.get(tag.match(IMG_SRC)?.[1]);
+      return srcset && !/\ssrcset=/i.test(tag) ? tag.replace(IMG_SRC, (src) => `${src} srcset="${srcset}"`) : tag;
+    });
     for (const [from, to] of ordered) updated = updated.split(from).join(to);
     if (updated !== text) await writeFile(file, updated);
   }

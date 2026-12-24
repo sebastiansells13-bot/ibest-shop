@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="{{ assetPaths.stylesheet }}">
   <script src="{{ assetPaths.script }}" defer></script>
   <script type="application/ld+json">{{ business | storeSchema | jsonScript | safe }}</script>
+  {% if page.url == "/" %}<script type="application/ld+json">{{ business | siteSchema | jsonScript | safe }}</script>{% endif %}
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>

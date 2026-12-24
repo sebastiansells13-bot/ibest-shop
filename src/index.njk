@@ -1,7 +1,7 @@
 ---
 layout: layouts/page.njk
 title: Home
-seoTitle: "iBest Shop | Buy, Sell & Trade in Springfield, PA"
+seoTitle: "Used Electronics & Tools, Springfield PA | iBest Shop"
 ---
 <section class="hero">
   <div class="wrapper hero__inner">
@@ -14,7 +14,7 @@ seoTitle: "iBest Shop | Buy, Sell & Trade in Springfield, PA"
         <a class="button button--outline" href="{{ business | mapsHref }}">Get directions</a>
       </div>
     </div>
-    <img class="hero__photo" src="{{ home.heroImage }}" alt="{{ home.heroImageAlt }}" {% imageSize home.heroImage %} fetchpriority="high">
+    <img class="hero__photo" src="{{ home.heroImage }}" alt="{{ home.heroImageAlt }}" {% imageSize home.heroImage %} sizes="(min-width: 56rem) 45vw, 100vw" fetchpriority="high">
   </div>
 </section>
 
@@ -42,7 +42,7 @@ seoTitle: "iBest Shop | Buy, Sell & Trade in Springfield, PA"
     {% for item in categories.list %}{% if item.featured and item.image %}
     <li>
       <a href="/shop/#{{ item.title | slugify }}">
-        <img src="{{ item.image }}" alt="{{ item.alt }}" {% imageSize item.image %} loading="lazy" decoding="async">
+        <img src="{{ item.image }}" alt="{{ item.alt }}" {% imageSize item.image %} sizes="50vw" loading="lazy" decoding="async">
         <h3>{{ item.title }}</h3>
       </a>
     </li>
@@ -65,7 +65,7 @@ seoTitle: "iBest Shop | Buy, Sell & Trade in Springfield, PA"
 {% endif %}
 
 <section class="wrapper section split">
-  <img src="/img/store/parking-lot.jpg" alt="The front of iBest Shop from the parking lot, with bikes and a carpet cleaner for sale by the door" {% imageSize "/img/store/parking-lot.jpg" %} loading="lazy" decoding="async">
+  <img src="/img/store/parking-lot.jpg" alt="The front of iBest Shop from the parking lot, with bikes and a carpet cleaner for sale by the door" {% imageSize "/img/store/parking-lot.jpg" %} sizes="(min-width: 56rem) 50vw, 100vw" loading="lazy" decoding="async">
   <div>
     <h2>Find us on Baltimore Pike</h2>
     <p>{{ business.address }}<br>{{ business.parking }}</p>
