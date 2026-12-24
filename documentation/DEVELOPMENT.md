@@ -45,7 +45,7 @@ output directories are ignored by Git.
 - **Site data:** [business.json](../src/_data/business.json) (name, contact, social),
   [metadata.json](../src/_data/metadata.json) (title, description, language, `origin` for absolute URLs),
   [navigation.json](../src/_data/navigation.json), plus the page content
-  files the CMS edits (`home`, `sell`, `repairs`, `categories`, `arrivals`).
+  files the CMS edits (`home`, `sell`, `prepaid`, `categories`, `arrivals`).
 - **Images:** the `imageSize` shortcode ([lib/image-size.cjs](../lib/image-size.cjs))
   reads width/height from the original file so pages don't shift while images load.
 

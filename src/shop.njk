@@ -42,3 +42,13 @@ permalink: /shop/
     {% endfor %}
   </ul>
 </section>
+
+{% if prepaid.brands.length %}
+<section class="wrapper section" id="prepaid">
+  <div class="section__head">
+    <h2>{{ prepaid.heading }}</h2>
+    <p>{{ prepaid.intro }}</p>
+  </div>
+  <ul class="tags" role="list">{% for name in prepaid.brands %}<li>{{ name }}</li>{% endfor %}</ul>
+</section>
+{% endif %}

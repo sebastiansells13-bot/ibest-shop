@@ -1,6 +1,5 @@
 [
   { "text": "Sell", "url": "/sell/" },
   { "text": "Shop", "url": "/shop/" },
-  { "text": "Repairs", "url": "/repairs/" },
   { "text": "Visit", "url": "/visit/" }
 ]
