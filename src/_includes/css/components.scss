@@ -922,14 +922,18 @@ html:has(.photos[open]) {
     cursor: pointer;
   }
 
-  // Side by side where there's room, which also keeps the photo big on a phone held sideways.
   &__foot {
     display: flex;
     flex: none;
     flex-wrap: wrap;
-    gap: 0 1rem;
+    align-items: center;
+    gap: 0.5rem 1rem;
     justify-content: space-between;
-    padding-bottom: 0.25rem;
+    padding: 0.75rem 1rem;
+
+    p {
+      margin: 0;
+    }
   }
 
   &__contact {
@@ -938,12 +942,10 @@ html:has(.photos[open]) {
     flex-wrap: wrap;
     gap: 0.5rem;
     justify-content: flex-end;
-    padding: 0 1rem 0.5rem;
 
     @media (min-width: 42rem) {
       flex: 0 1 auto;
-      align-items: center;
-      padding-block: 0.5rem;
+      margin-left: auto;
     }
 
     .button {
@@ -967,8 +969,7 @@ html:has(.photos[open]) {
     }
   }
 
-  &__head,
-  &__nav {
+  &__head {
     display: flex;
     flex: none;
     align-items: center;
@@ -976,36 +977,62 @@ html:has(.photos[open]) {
     gap: 1rem;
     padding: 0.75rem 1rem;
 
-    p {
-      margin: 0;
-    }
-  }
-
-  &__nav {
-    flex: 1 1 17rem;
-
-    @media (min-width: 42rem) {
-      flex: 0 1 auto;
-    }
-  }
-
-  &__head {
     h2 {
       margin-bottom: 0.25rem;
       font-size: 1.25rem;
     }
 
     p {
+      margin: 0;
       font-weight: 700;
     }
   }
 
-  // Swipes from photo to photo on phones; the buttons scroll it too.
-  &__strip {
-    display: flex;
-    flex: 0 1 auto;
+  &__stage {
+    position: relative;
+    flex: 0 1 44rem;
     min-height: 0;
-    height: 44rem;
+  }
+
+  // White with a navy edge, so they show on any photo and on the navy beside it.
+  &__arrow {
+    position: absolute;
+    top: 50%;
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    margin-top: -1.5rem;
+    padding: 0;
+    border: 2px solid $color-navy;
+    border-radius: 0.25rem;
+    background: #fff;
+    color: $color-navy;
+    cursor: pointer;
+
+    &:hover {
+      background: $color-yellow;
+    }
+
+    &:focus-visible {
+      outline-color: $color-yellow;
+      outline-offset: 0;
+    }
+
+    &--previous {
+      left: 0.75rem;
+    }
+
+    &--next {
+      right: 0.75rem;
+    }
+  }
+
+  // Swipes from photo to photo on phones; the arrows scroll it too.
+  &__strip {
+    position: absolute;
+    inset: 0;
+    display: flex;
     overflow: auto hidden;
     background: $color-navy;
     scroll-snap-type: x mandatory;

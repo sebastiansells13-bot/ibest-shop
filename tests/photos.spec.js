@@ -25,6 +25,13 @@ for (const [name, width] of [["phone", 390], ["desktop", 1440]]) {
     await expect(dialog.locator("img")).toHaveCount(total);
     await expect.poll(() => dialog.locator("img").evaluateAll((all) => all.every((img) => img.complete && img.naturalWidth > 0))).toBe(true);
 
+    // The photo must leave room for the bar below it.
+    const photo = await dialog.locator(".photos__strip").boundingBox();
+    const bar = await dialog.locator(".photos__foot").boundingBox();
+    expect(photo.height).toBeGreaterThan(200);
+    expect(bar.y).toBeGreaterThanOrEqual(photo.y + photo.height - 1);
+    expect(bar.y + bar.height).toBeLessThanOrEqual(800);
+
     await dialog.getByRole("button", { name: "Next" }).click();
     await expect(count).toHaveText(`2 of ${total}`);
     await page.keyboard.press("ArrowLeft");
