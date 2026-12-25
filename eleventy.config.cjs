@@ -81,6 +81,10 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("price", formatPrice);
   eleventyConfig.addFilter("jsonScript", jsonScript);
   eleventyConfig.addFilter("telHref", (phone) => `tel:+1${String(phone).replace(/\D/g, "").slice(-10)}`);
+  // Opens a new text message, with `message` already typed in.
+  eleventyConfig.addFilter("smsHref", (phone, message) =>
+    `sms:+1${String(phone).replace(/\D/g, "").slice(-10)}?body=${encodeURIComponent(message)}`
+  );
   eleventyConfig.addFilter("mapsHref", (business) =>
     `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${business.name}, ${business.address}`)}`
   );

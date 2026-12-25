@@ -45,3 +45,21 @@ for (const [name, width] of [["phone", 390], ["desktop", 1440]]) {
     await expect(dialog).toBeHidden();
   });
 }
+
+test("category pages list their items with a way to call and text", async ({ page }) => {
+  const categories = JSON.parse(readFileSync("src/_data/categories.json", "utf8")).list.filter((c) => c.slug && c.page?.heading);
+  const all = JSON.parse(readFileSync("src/_data/arrivals.json", "utf8")).list.filter((item) => !item.sold).reverse();
+  for (const { slug, page: { heading } } of categories) {
+    const expected = all.filter((item) => item.category === slug).slice(0, 8);
+    await page.goto(`${PREFIX}shop/${slug}/`);
+    await expect(page.locator("h1")).toHaveText(heading);
+    await expect(page.locator(".arrivals button")).toHaveText(expected.map((item) => item.title));
+    if (!expected.length) continue;
+    await page.locator(".arrivals button").first().click();
+    const dialog = page.locator("dialog[open]");
+    await expect(dialog.locator('a[href^="tel:+1"]')).toBeVisible();
+    for (const link of await dialog.locator('a[href^="sms:"]').all()) {
+      expect(decodeURIComponent(await link.getAttribute("href"))).toContain(expected[0].title);
+    }
+  }
+});

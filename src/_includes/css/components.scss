@@ -577,8 +577,17 @@
     line-height: 1;
   }
 
+  &__quotes {
+    display: grid;
+    gap: 1.5rem 2rem;
+
+    @media (min-width: 40rem) {
+      grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    }
+  }
+
   blockquote {
-    font-size: clamp(1.375rem, 1rem + 1.5vw, 2rem);
+    font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
     font-weight: 700;
     line-height: 1.2;
   }
@@ -737,6 +746,10 @@
     padding: 0.5rem 0.875rem;
     background: $color-surface;
     font-weight: 600;
+  }
+
+  + p {
+    margin-top: 1rem;
   }
 }
 
@@ -909,6 +922,51 @@ html:has(.photos[open]) {
     cursor: pointer;
   }
 
+  // Side by side where there's room, which also keeps the photo big on a phone held sideways.
+  &__foot {
+    display: flex;
+    flex: none;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+    justify-content: space-between;
+    padding-bottom: 0.25rem;
+  }
+
+  &__contact {
+    display: flex;
+    flex: 1 1 15rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: flex-end;
+    padding: 0 1rem 0.5rem;
+
+    @media (min-width: 42rem) {
+      flex: 0 1 auto;
+      align-items: center;
+      padding-block: 0.5rem;
+    }
+
+    .button {
+      flex: 1 1 auto;
+      padding-inline: 0.5rem;
+      white-space: nowrap;
+    }
+
+    // The yellow button would vanish on white.
+    .button:hover {
+      background: $color-blue;
+      border-color: $color-blue;
+      color: $color-on-navy;
+    }
+  }
+
+  // Texting from a computer rarely works, so the phone number stands alone there.
+  @media (hover: hover) and (pointer: fine) {
+    &__text {
+      display: none;
+    }
+  }
+
   &__head,
   &__nav {
     display: flex;
@@ -920,6 +978,14 @@ html:has(.photos[open]) {
 
     p {
       margin: 0;
+    }
+  }
+
+  &__nav {
+    flex: 1 1 17rem;
+
+    @media (min-width: 42rem) {
+      flex: 0 1 auto;
     }
   }
 
@@ -958,5 +1024,31 @@ html:has(.photos[open]) {
       scroll-snap-align: start;
       scroll-snap-stop: always;
     }
+  }
+}
+
+// --- Text a photo (Sell page) ---
+.text-photo {
+  display: grid;
+  gap: 1rem 3rem;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  background: $color-blue;
+  color: $color-on-navy;
+
+  h2 {
+    color: $color-yellow;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  :focus-visible {
+    outline-color: $color-yellow;
+  }
+
+  @media (min-width: 56rem) {
+    grid-template-columns: 1fr auto;
+    align-items: center;
   }
 }

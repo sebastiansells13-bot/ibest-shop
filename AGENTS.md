@@ -42,13 +42,19 @@ Everything else is still unconfirmed.
 - Don't say it buys jewelry or precious metals until the owner confirms the
   [county licence](https://delcopa.gov/sheriff/metals).
 - **Don't publish without the owner's confirmation:** a return or warranty policy,
-  or "we pay top dollar". Prices are allowed only in Just In, copied from the item's current
+  or "we pay top dollar". Prices are allowed only on items for sale, copied from the item's current
   Marketplace listing.
-- **Just In** (`src/_data/arrivals.json`) mirrors the eight newest available listings on the shop's
-  [Marketplace profile](https://www.facebook.com/marketplace/profile/100000585160035/), oldest
-  first in the file. `listing` holds the item's Marketplace address; items without one were added
+- **Items for sale** (`src/_data/arrivals.json`) mirror the shop's
+  [Marketplace profile](https://www.facebook.com/marketplace/profile/100000585160035/):
+  the eight newest available listings overall (Just In), plus the eight newest in each category that
+  has a page. Oldest first in the file; `category` is the `slug` in `categories.json`. `listing` holds the item's Marketplace address; items without one were added
   by hand in the CMS, so don't remove them. `photos` holds the listing's other photos for the
-  pop-up; leave out screenshots of other websites and photos where a person can be recognized.
+  pop-up; leave out screenshots of other websites and photos where a person can be recognized or a serial
+  number or IMEI can be read.
+- **Category pages** (`src/category.njk`, `src/_data/categoryPages.cjs`) are built for every category in
+  `categories.json` with a `slug` and a `page.heading`. Add one only when at least six available
+  listings fit it. Keep an existing page when its stock drops, so its address doesn't break. A new
+  category needs its slug in the item `category` options in `.pages.yml`.
 - **Don't mention repairs.** They were taken off the site in December 2026, though the roof sign
   in the photos still lists them.
 - Quote reviews word for word, with the count and month they were checked.
