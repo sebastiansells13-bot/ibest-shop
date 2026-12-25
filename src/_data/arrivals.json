@@ -5,6 +5,15 @@
       "price": "700",
       "image": "/img/arrivals/lenovo-legion-go.jpg",
       "alt": "A black Lenovo Legion Go gaming handheld switched on in its open carrying case",
+      "photos": [
+        "/img/arrivals/lenovo-legion-go-2.jpg",
+        "/img/arrivals/lenovo-legion-go-3.jpg",
+        "/img/arrivals/lenovo-legion-go-4.jpg",
+        "/img/arrivals/lenovo-legion-go-5.jpg",
+        "/img/arrivals/lenovo-legion-go-6.jpg",
+        "/img/arrivals/lenovo-legion-go-7.jpg",
+        "/img/arrivals/lenovo-legion-go-8.jpg"
+      ],
       "listing": "https://www.facebook.com/marketplace/item/1115520308180761/",
       "sold": false
     },
@@ -13,6 +22,11 @@
       "price": "180",
       "image": "/img/arrivals/jbl-stage-gt50011.jpg",
       "alt": "A boxed JBL Stage GT50011 car amplifier",
+      "photos": [
+        "/img/arrivals/jbl-stage-gt50011-2.jpg",
+        "/img/arrivals/jbl-stage-gt50011-3.jpg",
+        "/img/arrivals/jbl-stage-gt50011-4.jpg"
+      ],
       "listing": "https://www.facebook.com/marketplace/item/1451340843749507/",
       "sold": false
     },
@@ -21,6 +35,12 @@
       "price": "120",
       "image": "/img/arrivals/nintendo-wii.jpg",
       "alt": "A white Nintendo Wii with two remotes, two nunchuks, a sensor bar and a fishing game",
+      "photos": [
+        "/img/arrivals/nintendo-wii-2.jpg",
+        "/img/arrivals/nintendo-wii-3.jpg",
+        "/img/arrivals/nintendo-wii-4.jpg",
+        "/img/arrivals/nintendo-wii-5.jpg"
+      ],
       "listing": "https://www.facebook.com/marketplace/item/1015802197811376/",
       "sold": false
     },
@@ -29,6 +49,15 @@
       "price": "1,600",
       "image": "/img/arrivals/graco-490-xt.jpg",
       "alt": "A blue Graco 490 XT paint sprayer on a metal stand with its hose coiled behind it",
+      "photos": [
+        "/img/arrivals/graco-490-xt-2.jpg",
+        "/img/arrivals/graco-490-xt-3.jpg",
+        "/img/arrivals/graco-490-xt-4.jpg",
+        "/img/arrivals/graco-490-xt-5.jpg",
+        "/img/arrivals/graco-490-xt-6.jpg",
+        "/img/arrivals/graco-490-xt-7.jpg",
+        "/img/arrivals/graco-490-xt-8.jpg"
+      ],
       "listing": "https://www.facebook.com/marketplace/item/1155893617434492/",
       "sold": false
     },
@@ -37,6 +66,11 @@
       "price": "170",
       "image": "/img/arrivals/dewalt-rotary-hammer.jpg",
       "alt": "A boxed DeWalt Atomic 20V SDS rotary hammer",
+      "photos": [
+        "/img/arrivals/dewalt-rotary-hammer-2.jpg",
+        "/img/arrivals/dewalt-rotary-hammer-3.jpg",
+        "/img/arrivals/dewalt-rotary-hammer-4.jpg"
+      ],
       "listing": "https://www.facebook.com/marketplace/item/1502248158530691/",
       "sold": false
     },
@@ -45,6 +79,10 @@
       "price": "150",
       "image": "/img/arrivals/dewalt-20v-battery-kit.jpg",
       "alt": "A boxed DeWalt 20V kit with a 4 Ah battery, a 6 Ah battery and a charger",
+      "photos": [
+        "/img/arrivals/dewalt-20v-battery-kit-2.jpg",
+        "/img/arrivals/dewalt-20v-battery-kit-3.jpg"
+      ],
       "listing": "https://www.facebook.com/marketplace/item/2454056805340480/",
       "sold": false
     },
@@ -53,6 +91,15 @@
       "price": "450",
       "image": "/img/img-4201.jpg",
       "alt": "An orange and white Stihl MS 261 C chainsaw on a glass display case",
+      "photos": [
+        "/img/arrivals/stihl-ms-261-2.jpg",
+        "/img/arrivals/stihl-ms-261-3.jpg",
+        "/img/arrivals/stihl-ms-261-4.jpg",
+        "/img/arrivals/stihl-ms-261-5.jpg",
+        "/img/arrivals/stihl-ms-261-6.jpg",
+        "/img/arrivals/stihl-ms-261-7.jpg",
+        "/img/arrivals/stihl-ms-261-8.jpg"
+      ],
       "listing": "https://www.facebook.com/marketplace/item/3151904445013587/",
       "sold": false
     },
@@ -61,6 +108,14 @@
       "price": "150",
       "image": "/img/arrivals/stihl-ms-170.jpg",
       "alt": "An orange and white Stihl MS 170 chainsaw on a glass display case",
+      "photos": [
+        "/img/arrivals/stihl-ms-170-2.jpg",
+        "/img/arrivals/stihl-ms-170-3.jpg",
+        "/img/arrivals/stihl-ms-170-4.jpg",
+        "/img/arrivals/stihl-ms-170-5.jpg",
+        "/img/arrivals/stihl-ms-170-6.jpg",
+        "/img/arrivals/stihl-ms-170-7.jpg"
+      ],
       "listing": "https://www.facebook.com/marketplace/item/1733807708129015/",
       "sold": false
     }

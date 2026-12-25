@@ -37,6 +37,13 @@ content:
             options:
               path: arrivals
           - { name: alt, label: Photo Description, type: string, description: What the photo shows, for people who can't see it. }
+          - name: photos
+            label: More Photos
+            type: image
+            description: "Shown with the main photo when someone clicks the item."
+            options:
+              multiple: true
+              path: arrivals
           - { name: listing, label: Marketplace Listing, type: string, description: "Used to match this item with its Facebook listing. Leave it blank for items you add yourself." }
           - { name: sold, label: Sold, type: boolean, default: false }
 

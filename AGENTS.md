@@ -47,7 +47,8 @@ Everything else is still unconfirmed.
 - **Just In** (`src/_data/arrivals.json`) mirrors the eight newest available listings on the shop's
   [Marketplace profile](https://www.facebook.com/marketplace/profile/100000585160035/), oldest
   first in the file. `listing` holds the item's Marketplace address; items without one were added
-  by hand in the CMS, so don't remove them.
+  by hand in the CMS, so don't remove them. `photos` holds the listing's other photos for the
+  pop-up; leave out screenshots of other websites and photos where a person can be recognized.
 - **Don't mention repairs.** They were taken off the site in December 2026, though the roof sign
   in the photos still lists them.
 - Quote reviews word for word, with the count and month they were checked.
