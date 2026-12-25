@@ -57,6 +57,7 @@ Everything else is still unconfirmed.
   category needs its slug in the item `category` options in `.pages.yml`.
 - **Don't mention repairs.** They were taken off the site in December 2026, though the roof sign
   in the photos still lists them.
+- **Don't mention prepaid phone service.** It was also taken off in December 2026.
 - Quote reviews word for word, with the count and month they were checked.
 - No third-party scripts, embeds or fonts: production pages carry a Content-Security-Policy
   that blocks them. No inline `<script>` code or `style=` attributes either.
