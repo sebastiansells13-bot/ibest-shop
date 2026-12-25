@@ -31,8 +31,20 @@
     "pageLinkText": "Not logged in? See our Facebook page"
   },
   "review": {
-    "quote": "the whole process was quick and easy.",
-    "author": "Vaz B., Google review",
+    "quotes": [
+      {
+        "quote": "the whole process was quick and easy.",
+        "author": "Vaz B."
+      },
+      {
+        "quote": "extremely helpful and an absolute pleasure to work with.",
+        "author": "Robert K."
+      },
+      {
+        "quote": "my favorite thing is that they stand on their word!",
+        "author": "Ugochukwu O."
+      }
+    ],
     "rating": "4.6",
     "count": "284",
     "asOf": "December 2026",

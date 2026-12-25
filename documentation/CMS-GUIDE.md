@@ -9,17 +9,19 @@ You can change the website without touching any code.
 
 ## 2. What you can edit
 
-- **Just In**: new items with a photo and price. The newest eight still for sale show on the Home
-  and Shop pages. The list is matched to the shop's Facebook Marketplace listings on Tuesdays,
-  Thursdays and Saturdays. To add an item yourself, put it at the end of the list; it shows first
-  on the site. Clicking an item opens a pop-up with its photo and any you add under
-  **More Photos**. Tick **Sold** when something sells between updates, and it leaves both pages. With
-  no items, the section disappears.
-- **Hours & Contact Info**: main and second phone, email, address, hours, holidays and social links.
+- **Items for Sale**: items with photos and a price. The newest eight still for sale show under
+  Just In on the Home and Shop pages, and each category page shows its own newest eight. The list
+  is matched to the shop's Facebook Marketplace listings on Tuesdays, Thursdays and Saturdays. To
+  add an item yourself, put it at the end of the list and choose its category; it shows first on
+  the site. Clicking an item opens a pop-up with its photo, any you add under **More Photos**, and
+  buttons to call or text. Tick **Sold** when something sells between updates, and it leaves every
+  page.
+- **Hours & Contact Info**: main and second phone, the number for text messages, email, address, hours, holidays and social links.
 - **Home Page**: headline, intro, main photo, yellow posters, the "See all current inventory"
-  banner (also on the Shop page) and the Google review.
-- **What We Buy & Sell**: the categories, their photos, and what sellers should bring.
-- **Sell Page**: the steps and the questions.
+  banner (also on the Shop page) and the Google reviews.
+- **What We Buy & Sell**: the categories, their photos, what sellers should bring, and
+  the wording on each category page.
+- **Sell Page**: the "text a photo" box, the steps and the questions.
 - **Prepaid Phone Service**: the brands listed at the bottom of the Shop page.
 
 ## 3. Making a change

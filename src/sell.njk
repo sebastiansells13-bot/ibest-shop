@@ -28,6 +28,18 @@ permalink: /sell/
   <p>Trading? <a class="text-link" href="/shop/">See what’s in the store</a></p>
 </section>
 
+{% if business.textPhone and sell.textPhoto.title %}
+<section class="wrapper section">
+  <div class="text-photo">
+    <div>
+      <h2>{{ sell.textPhoto.title }}</h2>
+      <p>{{ sell.textPhoto.text }}</p>
+    </div>
+    <a class="button" href="{{ business.textPhone | smsHref("Hi, would you buy this? Brand, model and condition: ") }}">Text a photo to {{ business.textPhone }}</a>
+  </div>
+</section>
+{% endif %}
+
 <section class="wrapper section">
   <div class="section__head">
     <h2>What we buy, and what to bring</h2>

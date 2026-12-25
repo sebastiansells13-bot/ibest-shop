@@ -43,7 +43,7 @@ seoTitle: "Used Electronics & Tools, Springfield PA | iBest Shop"
   <ul class="shelf" role="list">
     {% for item in categories.list %}{% if item.featured and item.image %}
     <li>
-      <a href="/shop/#{{ item.title | slugify }}">
+      <a href="{% if item.slug and item.page.heading %}/shop/{{ item.slug }}/{% else %}/shop/#{{ item.title | slugify }}{% endif %}">
         <img src="{{ item.image }}" alt="{{ item.alt }}" {% imageSize item.image %} sizes="50vw" loading="lazy" decoding="async">
         <h3>{{ item.title }}</h3>
       </a>
@@ -53,14 +53,18 @@ seoTitle: "Used Electronics & Tools, Springfield PA | iBest Shop"
   <p><a class="text-link" href="/shop/">Everything we carry</a></p>
 </section>
 
-{% if home.review.quote %}
+{% if home.review.quotes.length %}
 <section class="review">
   <div class="wrapper review__inner">
     <p class="review__score"><strong>{{ home.review.rating }}</strong> out of 5</p>
-    <figure>
-      <blockquote><p>“…{{ home.review.quote }}”</p></blockquote>
-      <figcaption>{{ home.review.author }}</figcaption>
-    </figure>
+    <div class="review__quotes">
+      {% for review in home.review.quotes %}
+      <figure>
+        <blockquote><p>“…{{ review.quote }}”</p></blockquote>
+        <figcaption>{{ review.author }}, Google review</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
     <p class="review__source">From {{ home.review.count }} Google reviews, {{ home.review.asOf }}. <a href="{{ home.review.url | safeUrl }}">Read them on Google</a></p>
   </div>
 </section>

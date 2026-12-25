@@ -6,7 +6,14 @@
       "image": "/img/categories/tools.jpg",
       "alt": "Shelves stacked with boxed power tools from Milwaukee, DeWalt, Ridgid and Ryobi",
       "sellTip": "Bring the batteries and charger.",
-      "featured": true
+      "featured": true,
+      "slug": "power-tools",
+      "page": {
+        "heading": "Power tools for sale in Springfield, PA",
+        "intro": "Drills, saws, chainsaws and combo kits, new in the box and used.",
+        "seoTitle": "Power Tools for Sale, Springfield PA | iBest Shop",
+        "description": "Milwaukee, DeWalt, Ridgid and Stihl tools, with photos and prices, at iBest Shop, 418 Baltimore Pike, Springfield, PA. Open until 10 PM."
+      }
     },
     {
       "title": "Games and consoles",
@@ -14,15 +21,29 @@
       "image": "/img/categories/games.jpg",
       "alt": "Four handheld Nintendo Switch consoles in a glass case above white Xbox controllers",
       "sellTip": "Bring the controller and cables, and sign out of your account.",
-      "featured": true
+      "featured": true,
+      "slug": "game-consoles",
+      "page": {
+        "heading": "Game consoles and controllers in Springfield, PA",
+        "intro": "Nintendo, Xbox and PlayStation systems, controllers and gaming gear.",
+        "seoTitle": "Game Consoles & Controllers, Springfield PA | iBest Shop",
+        "description": "Game consoles, handhelds, controllers and VR, with photos and prices, at iBest Shop, 418 Baltimore Pike, Springfield, PA. Open until 10 PM."
+      }
     },
     {
       "title": "Laptops and computers",
-      "description": "Used Windows laptops and MacBooks, plus monitors and PC parts.",
+      "description": "Used Windows laptops, Chromebooks and MacBooks, plus tablets, monitors and PC parts.",
       "image": "/img/categories/laptops.jpg",
       "alt": "Open laptops lined up on lit glass shelves",
       "sellTip": "Back up your files, sign out, and bring the charger.",
-      "featured": true
+      "featured": true,
+      "slug": "laptops",
+      "page": {
+        "heading": "Laptops, tablets and monitors in Springfield, PA",
+        "intro": "Laptops, Chromebooks, iPads, monitors and PC parts.",
+        "seoTitle": "Used Laptops & Tablets, Springfield PA | iBest Shop",
+        "description": "Laptops, tablets, monitors and PC parts, with photos and prices, at iBest Shop, 418 Baltimore Pike, Springfield, PA. Open until 10 PM."
+      }
     },
     {
       "title": "Watches",
@@ -34,7 +55,7 @@
     },
     {
       "title": "Guitars and music gear",
-      "description": "Acoustic guitars, electric guitars and basses, plus keyboards and audio gear.",
+      "description": "Acoustic guitars, electric guitars and basses, plus keyboards and amps.",
       "image": "/img/categories/instruments.jpg",
       "alt": "Acoustic guitars, a cream electric bass and a red guitar hanging on the store wall",
       "sellTip": "Bring the case, power supply and cables.",
@@ -49,12 +70,49 @@
       "featured": true
     },
     {
-      "title": "Phones and smartwatches",
-      "description": "Used iPhones and Samsung phones, plus Apple Watches and accessories.",
+      "title": "Phones",
+      "description": "Used iPhones and Samsung phones, unlocked or set up for one carrier.",
+      "image": "/img/categories/phones.jpg",
+      "alt": "The front of a purple iPhone 14 Pro with its lock screen on",
+      "sellTip": "Sign out of iCloud or Google first. We can’t test a locked phone.",
+      "featured": false,
+      "slug": "phones",
+      "page": {
+        "heading": "iPhones and used phones in Springfield, PA",
+        "intro": "Check whether a phone is unlocked or tied to one carrier before you come in. It’s in each phone’s name.",
+        "seoTitle": "Used iPhones for Sale, Springfield PA | iBest Shop",
+        "description": "iPhones, unlocked or for T-Mobile and AT&T, with photos and prices, at iBest Shop, 418 Baltimore Pike, Springfield, PA. Open until 10 PM."
+      }
+    },
+    {
+      "title": "Smartwatches",
+      "description": "Apple Watches, plus fitness watches from Garmin, Fitbit and others.",
       "image": "/img/categories/smartwatches.jpg",
       "alt": "Eight Apple Watches with different bands laid out in a display case",
-      "sellTip": "Sign out of iCloud or Google first. We can’t test a locked phone.",
-      "featured": false
+      "sellTip": "Unpair it from your phone first, and bring the charger.",
+      "featured": false,
+      "slug": "smartwatches",
+      "page": {
+        "heading": "Smartwatches and fitness trackers in Springfield, PA",
+        "intro": "Apple Watch, Samsung, Garmin, Fitbit and more.",
+        "seoTitle": "Smartwatches for Sale, Springfield PA | iBest Shop",
+        "description": "Apple Watch, Garmin, Fitbit and Samsung watches, with photos and prices, at iBest Shop, 418 Baltimore Pike, Springfield, PA. Open until 10 PM."
+      }
+    },
+    {
+      "title": "Headphones and speakers",
+      "description": "Headphones, earbuds, Bluetooth speakers and car audio.",
+      "image": "/img/categories/speakers.jpg",
+      "alt": "A large black Altec Lansing speaker next to its folded stand",
+      "sellTip": "Bring the charger, cables and case.",
+      "featured": false,
+      "slug": "headphones-speakers",
+      "page": {
+        "heading": "Headphones and speakers in Springfield, PA",
+        "intro": "Bluetooth speakers, headphones, earbuds and car audio.",
+        "seoTitle": "Headphones & Speakers, Springfield PA | iBest Shop",
+        "description": "JBL, Sony, Bose and Shokz audio gear, with photos and prices, at iBest Shop, 418 Baltimore Pike, Springfield, PA. Open until 10 PM."
+      }
     },
     {
       "title": "Cameras and lenses",
@@ -62,7 +120,14 @@
       "image": "/img/categories/cameras.jpg",
       "alt": "A glass case of Canon and Nikon cameras, zoom lenses, action cameras and camcorders",
       "sellTip": "Bring the battery and charger so we can test it.",
-      "featured": false
+      "featured": false,
+      "slug": "cameras",
+      "page": {
+        "heading": "Cameras for sale in Springfield, PA",
+        "intro": "Canon, Nikon, Fujifilm and more, for beginners and hobbyists.",
+        "seoTitle": "Used Cameras for Sale, Springfield PA | iBest Shop",
+        "description": "Canon, Nikon, Samsung and Fujifilm cameras, with photos and prices, at iBest Shop, 418 Baltimore Pike, Springfield, PA. Open until 10 PM."
+      }
     }
   ]
 }

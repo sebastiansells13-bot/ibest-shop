@@ -1,7 +1,625 @@
 {
   "list": [
     {
+      "title": "iPhone 13 Pro, white, 256GB, unlocked",
+      "category": "phones",
+      "price": "399",
+      "image": "/img/arrivals/iphone-13-pro.jpg",
+      "alt": "The back of a white iPhone 13 Pro with a label listing its details",
+      "photos": [
+        "/img/arrivals/iphone-13-pro-2.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1393371342736449/",
+      "sold": false
+    },
+    {
+      "title": "Nikon Coolpix P900 camera",
+      "category": "cameras",
+      "price": "520",
+      "image": "/img/arrivals/nikon-coolpix-p900.jpg",
+      "alt": "A black Nikon Coolpix P900 with its flash raised",
+      "photos": [
+        "/img/arrivals/nikon-coolpix-p900-2.jpg",
+        "/img/arrivals/nikon-coolpix-p900-3.jpg",
+        "/img/arrivals/nikon-coolpix-p900-4.jpg",
+        "/img/arrivals/nikon-coolpix-p900-5.jpg",
+        "/img/arrivals/nikon-coolpix-p900-6.jpg",
+        "/img/arrivals/nikon-coolpix-p900-7.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2870673283294525/",
+      "sold": false
+    },
+    {
+      "title": "Canon EOS Rebel T6 with charger",
+      "category": "cameras",
+      "price": "300",
+      "image": "/img/arrivals/canon-rebel-t6.jpg",
+      "alt": "A Canon EOS Rebel T6 with a lens, on a glass case beside its charger",
+      "photos": [
+        "/img/arrivals/canon-rebel-t6-2.jpg",
+        "/img/arrivals/canon-rebel-t6-3.jpg",
+        "/img/arrivals/canon-rebel-t6-4.jpg",
+        "/img/arrivals/canon-rebel-t6-5.jpg",
+        "/img/arrivals/canon-rebel-t6-6.jpg",
+        "/img/arrivals/canon-rebel-t6-7.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1047583471488213/",
+      "sold": false
+    },
+    {
+      "title": "Samsung Galaxy Watch Ultra, 47 mm, LTE",
+      "category": "smartwatches",
+      "price": "400",
+      "image": "/img/arrivals/galaxy-watch-ultra.jpg",
+      "alt": "A Samsung Galaxy Watch Ultra with a white band, beside its charging cable",
+      "photos": [
+        "/img/arrivals/galaxy-watch-ultra-2.jpg",
+        "/img/arrivals/galaxy-watch-ultra-3.jpg",
+        "/img/arrivals/galaxy-watch-ultra-4.jpg",
+        "/img/arrivals/galaxy-watch-ultra-5.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2080741005851588/",
+      "sold": false
+    },
+    {
+      "title": "iPhone 14, purple, 128GB, T-Mobile, sealed",
+      "category": "phones",
+      "price": "375",
+      "image": "/img/arrivals/iphone-14-t-mobile.jpg",
+      "alt": "A sealed iPhone 14 box with a label listing its details",
+      "photos": [
+        "/img/arrivals/iphone-14-t-mobile-2.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1543005183716081/",
+      "sold": false
+    },
+    {
+      "title": "Canon EOS Rebel T6 with extra battery",
+      "category": "cameras",
+      "price": "350",
+      "image": "/img/arrivals/canon-rebel-t6-extra-battery.jpg",
+      "alt": "A Canon EOS Rebel T6 with a lens, a charger and a spare battery",
+      "photos": [
+        "/img/arrivals/canon-rebel-t6-extra-battery-2.jpg",
+        "/img/arrivals/canon-rebel-t6-extra-battery-3.jpg",
+        "/img/arrivals/canon-rebel-t6-extra-battery-4.jpg",
+        "/img/arrivals/canon-rebel-t6-extra-battery-5.jpg",
+        "/img/arrivals/canon-rebel-t6-extra-battery-6.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2973766732966980/",
+      "sold": false
+    },
+    {
+      "title": "Canon EOS Rebel T6i with Rode microphone",
+      "category": "cameras",
+      "price": "400",
+      "image": "/img/arrivals/canon-rebel-t6i.jpg",
+      "alt": "A Canon EOS Rebel T6i with a lens, a Rode microphone, a charger and lens caps",
+      "photos": [
+        "/img/arrivals/canon-rebel-t6i-2.jpg",
+        "/img/arrivals/canon-rebel-t6i-3.jpg",
+        "/img/arrivals/canon-rebel-t6i-4.jpg",
+        "/img/arrivals/canon-rebel-t6i-5.jpg",
+        "/img/arrivals/canon-rebel-t6i-6.jpg",
+        "/img/arrivals/canon-rebel-t6i-7.jpg",
+        "/img/arrivals/canon-rebel-t6i-8.jpg",
+        "/img/arrivals/canon-rebel-t6i-9.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1714434479635521/",
+      "sold": false
+    },
+    {
+      "title": "iPhone 14, 128GB, unlocked",
+      "category": "phones",
+      "price": "350",
+      "image": "/img/arrivals/iphone-14-unlocked.jpg",
+      "alt": "The back of a black iPhone 14 with a label listing its details",
+      "photos": [
+        "/img/arrivals/iphone-14-unlocked-2.jpg",
+        "/img/arrivals/iphone-14-unlocked-3.jpg",
+        "/img/arrivals/iphone-14-unlocked-4.jpg",
+        "/img/arrivals/iphone-14-unlocked-5.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1431997615480171/",
+      "sold": false
+    },
+    {
+      "title": "iPhone 14 Pro, purple, 256GB, unlocked",
+      "category": "phones",
+      "price": "450",
+      "image": "/img/arrivals/iphone-14-pro-unlocked.jpg",
+      "alt": "The front of a purple iPhone 14 Pro with its lock screen on",
+      "photos": [
+        "/img/arrivals/iphone-14-pro-unlocked-2.jpg",
+        "/img/arrivals/iphone-14-pro-unlocked-3.jpg",
+        "/img/arrivals/iphone-14-pro-unlocked-4.jpg",
+        "/img/arrivals/iphone-14-pro-unlocked-5.jpg",
+        "/img/arrivals/iphone-14-pro-unlocked-6.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1912407473521914/",
+      "sold": false
+    },
+    {
+      "title": "iPhone 14 Pro, 128GB, T-Mobile",
+      "category": "phones",
+      "price": "380",
+      "image": "/img/arrivals/iphone-14-pro-t-mobile.jpg",
+      "alt": "The front of an iPhone 14 Pro showing its home screen",
+      "photos": [
+        "/img/arrivals/iphone-14-pro-t-mobile-2.jpg",
+        "/img/arrivals/iphone-14-pro-t-mobile-3.jpg",
+        "/img/arrivals/iphone-14-pro-t-mobile-4.jpg",
+        "/img/arrivals/iphone-14-pro-t-mobile-5.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2309542316469207/",
+      "sold": false
+    },
+    {
+      "title": "iPhone Air, white, 256GB, AT&T",
+      "category": "phones",
+      "price": "700",
+      "image": "/img/arrivals/iphone-air.jpg",
+      "alt": "The front of an iPhone Air with its lock screen on",
+      "photos": [
+        "/img/arrivals/iphone-air-2.jpg",
+        "/img/arrivals/iphone-air-3.jpg",
+        "/img/arrivals/iphone-air-4.jpg",
+        "/img/arrivals/iphone-air-5.jpg",
+        "/img/arrivals/iphone-air-6.jpg",
+        "/img/arrivals/iphone-air-7.jpg",
+        "/img/arrivals/iphone-air-8.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/4644264399152826/",
+      "sold": false
+    },
+    {
+      "title": "OG80 mechanical keyboard",
+      "category": "laptops",
+      "price": "100",
+      "image": "/img/arrivals/og80-keyboard.jpg",
+      "alt": "A blue and cream OG80 mechanical keyboard in its open box",
+      "photos": [
+        "/img/arrivals/og80-keyboard-2.jpg",
+        "/img/arrivals/og80-keyboard-3.jpg",
+        "/img/arrivals/og80-keyboard-4.jpg",
+        "/img/arrivals/og80-keyboard-5.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1692007902570910/",
+      "sold": false
+    },
+    {
+      "title": "Samsung Galaxy Camera 2 with two batteries",
+      "category": "cameras",
+      "price": "249",
+      "image": "/img/arrivals/samsung-galaxy-camera-2.jpg",
+      "alt": "A black Samsung Galaxy Camera 2 on its box beside a case, battery and card reader",
+      "photos": [
+        "/img/arrivals/samsung-galaxy-camera-2-2.jpg",
+        "/img/arrivals/samsung-galaxy-camera-2-3.jpg",
+        "/img/arrivals/samsung-galaxy-camera-2-4.jpg",
+        "/img/arrivals/samsung-galaxy-camera-2-5.jpg",
+        "/img/arrivals/samsung-galaxy-camera-2-6.jpg",
+        "/img/arrivals/samsung-galaxy-camera-2-7.jpg",
+        "/img/arrivals/samsung-galaxy-camera-2-8.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1755281032442544/",
+      "sold": false
+    },
+    {
+      "title": "RCA 12-inch Android tablet with keyboard, 128GB",
+      "category": "laptops",
+      "price": "150",
+      "image": "/img/arrivals/rca-12-tablet.jpg",
+      "alt": "An RCA tablet switched on and attached to its keyboard cover",
+      "photos": [
+        "/img/arrivals/rca-12-tablet-2.jpg",
+        "/img/arrivals/rca-12-tablet-3.jpg",
+        "/img/arrivals/rca-12-tablet-4.jpg",
+        "/img/arrivals/rca-12-tablet-5.jpg",
+        "/img/arrivals/rca-12-tablet-6.jpg",
+        "/img/arrivals/rca-12-tablet-7.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1808874060149064/",
+      "sold": false
+    },
+    {
+      "title": "Garmin Forerunner 410 running watch",
+      "category": "smartwatches",
+      "price": "90",
+      "image": "/img/arrivals/garmin-forerunner-410.jpg",
+      "alt": "A boxed Garmin Forerunner 410 running watch",
+      "photos": [
+        "/img/arrivals/garmin-forerunner-410-2.jpg",
+        "/img/arrivals/garmin-forerunner-410-3.jpg",
+        "/img/arrivals/garmin-forerunner-410-4.jpg",
+        "/img/arrivals/garmin-forerunner-410-5.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2240615779910097/",
+      "sold": false
+    },
+    {
+      "title": "Garmin Lily 2 smartwatch",
+      "category": "smartwatches",
+      "price": "180",
+      "image": "/img/arrivals/garmin-lily-2.jpg",
+      "alt": "A boxed Garmin Lily 2 smartwatch with a white band",
+      "photos": [
+        "/img/arrivals/garmin-lily-2-2.jpg",
+        "/img/arrivals/garmin-lily-2-3.jpg",
+        "/img/arrivals/garmin-lily-2-4.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1163817272985853/",
+      "sold": false
+    },
+    {
+      "title": "Controllers for Nintendo Switch 2",
+      "category": "game-consoles",
+      "price": "40",
+      "image": "/img/arrivals/nintendo-switch-2-controllers.jpg",
+      "alt": "Four boxed Nintendo Switch 2 controllers, including Super Mario and Zelda designs",
+      "photos": [
+        "/img/arrivals/nintendo-switch-2-controllers-2.jpg",
+        "/img/arrivals/nintendo-switch-2-controllers-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1151076047919434/",
+      "sold": false
+    },
+    {
+      "title": "Nintendo Switch 2 Joy-Con pair",
+      "category": "game-consoles",
+      "price": "75",
+      "image": "/img/arrivals/nintendo-switch-2-joy-con.jpg",
+      "alt": "A boxed pair of Nintendo Switch 2 Joy-Con controllers with purple and green accents",
+      "photos": [
+        "/img/arrivals/nintendo-switch-2-joy-con-2.jpg",
+        "/img/arrivals/nintendo-switch-2-joy-con-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1802384297544720/",
+      "sold": false
+    },
+    {
+      "title": "Nintendo Switch Pro Controller",
+      "category": "game-consoles",
+      "price": "50",
+      "image": "/img/arrivals/nintendo-switch-pro-controller.jpg",
+      "alt": "Two boxed black Nintendo Switch Pro Controllers",
+      "photos": [
+        "/img/arrivals/nintendo-switch-pro-controller-2.jpg",
+        "/img/arrivals/nintendo-switch-pro-controller-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1138721118765850/",
+      "sold": false
+    },
+    {
+      "title": "Shokz OpenFit 2 earbuds",
+      "category": "headphones-speakers",
+      "price": "150",
+      "image": "/img/arrivals/shokz-openfit.jpg",
+      "alt": "Boxed black Shokz OpenFit earbuds",
+      "photos": [
+        "/img/arrivals/shokz-openfit-2.jpg",
+        "/img/arrivals/shokz-openfit-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/29521972310766360/",
+      "sold": false
+    },
+    {
+      "title": "Acer Chromebook Plus Spin 714, 8GB, 256GB",
+      "category": "laptops",
+      "price": "400",
+      "image": "/img/arrivals/acer-chromebook-spin-714.jpg",
+      "alt": "A gray Acer Chromebook open on top of its box",
+      "photos": [
+        "/img/arrivals/acer-chromebook-spin-714-2.jpg",
+        "/img/arrivals/acer-chromebook-spin-714-3.jpg",
+        "/img/arrivals/acer-chromebook-spin-714-4.jpg",
+        "/img/arrivals/acer-chromebook-spin-714-5.jpg",
+        "/img/arrivals/acer-chromebook-spin-714-6.jpg",
+        "/img/arrivals/acer-chromebook-spin-714-7.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2229963851064792/",
+      "sold": false
+    },
+    {
+      "title": "MSI MAG A850GL 850-watt PC power supply",
+      "category": "laptops",
+      "price": "75",
+      "image": "/img/arrivals/msi-a850gl-power-supply.jpg",
+      "alt": "A sealed MSI MAG A850GL computer power supply",
+      "photos": [
+        "/img/arrivals/msi-a850gl-power-supply-2.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/4692171204336015/",
+      "sold": false
+    },
+    {
+      "title": "Fujifilm Instax Wide Evo instant camera",
+      "category": "cameras",
+      "price": "275",
+      "image": "/img/arrivals/fujifilm-instax-wide-evo.jpg",
+      "alt": "A boxed Fujifilm Instax Wide Evo camera",
+      "photos": [
+        "/img/arrivals/fujifilm-instax-wide-evo-2.jpg",
+        "/img/arrivals/fujifilm-instax-wide-evo-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1189769710463863/",
+      "sold": false
+    },
+    {
+      "title": "Razer Thunderbolt 5 dock, Mercury Edition",
+      "category": "laptops",
+      "price": "280",
+      "image": "/img/arrivals/razer-thunderbolt-5-dock.jpg",
+      "alt": "A boxed white Razer Thunderbolt 5 dock",
+      "photos": [
+        "/img/arrivals/razer-thunderbolt-5-dock-2.jpg",
+        "/img/arrivals/razer-thunderbolt-5-dock-3.jpg",
+        "/img/arrivals/razer-thunderbolt-5-dock-4.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1471886031724209/",
+      "sold": false
+    },
+    {
+      "title": "Amazfit Active 3 Premium smartwatch",
+      "category": "smartwatches",
+      "price": "120",
+      "image": "/img/arrivals/amazfit-active-3-premium.jpg",
+      "alt": "A boxed Amazfit Active 3 Premium smartwatch with a black band",
+      "photos": [
+        "/img/arrivals/amazfit-active-3-premium-2.jpg",
+        "/img/arrivals/amazfit-active-3-premium-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1184731560748422/",
+      "sold": false
+    },
+    {
+      "title": "JBL Clip 5 Bluetooth speaker",
+      "category": "headphones-speakers",
+      "price": "35",
+      "image": "/img/arrivals/jbl-clip-5.jpg",
+      "alt": "Three boxed black JBL Clip 5 speakers in a stack",
+      "photos": [
+        "/img/arrivals/jbl-clip-5-2.jpg",
+        "/img/arrivals/jbl-clip-5-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1028833310261350/",
+      "sold": false
+    },
+    {
+      "title": "JBL Tune 245NC wireless earbuds",
+      "category": "headphones-speakers",
+      "price": "25",
+      "image": "/img/arrivals/jbl-tune-245nc.jpg",
+      "alt": "Boxed black JBL Tune 245NC earbuds with their charging case",
+      "photos": [
+        "/img/arrivals/jbl-tune-245nc-2.jpg",
+        "/img/arrivals/jbl-tune-245nc-3.jpg",
+        "/img/arrivals/jbl-tune-245nc-4.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1019073201254772/",
+      "sold": false
+    },
+    {
+      "title": "Bose SoundLink Flex speaker, limited edition",
+      "category": "headphones-speakers",
+      "price": "80",
+      "image": "/img/arrivals/bose-soundlink-flex.jpg",
+      "alt": "A green and white box holding a Bose SoundLink Flex speaker",
+      "photos": [
+        "/img/arrivals/bose-soundlink-flex-2.jpg",
+        "/img/arrivals/bose-soundlink-flex-3.jpg",
+        "/img/arrivals/bose-soundlink-flex-4.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1672844047635536/",
+      "sold": false
+    },
+    {
+      "title": "Fitbit Charge 6",
+      "category": "smartwatches",
+      "price": "110",
+      "image": "/img/arrivals/fitbit-charge-6.jpg",
+      "alt": "A boxed Fitbit Charge 6 fitness tracker with a coral band",
+      "photos": [
+        "/img/arrivals/fitbit-charge-6-2.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1185221017190638/",
+      "sold": false
+    },
+    {
+      "title": "Fitbit Versa 4",
+      "category": "smartwatches",
+      "price": "155",
+      "image": "/img/arrivals/fitbit-versa-4.jpg",
+      "alt": "A boxed Fitbit Versa 4 smartwatch with a pink band",
+      "photos": [
+        "/img/arrivals/fitbit-versa-4-2.jpg",
+        "/img/arrivals/fitbit-versa-4-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1181667251045521/",
+      "sold": false
+    },
+    {
+      "title": "Sony ULT Field 1 Bluetooth speaker",
+      "category": "headphones-speakers",
+      "price": "60",
+      "image": "/img/arrivals/sony-ult-field-1.jpg",
+      "alt": "A boxed Sony ULT Field 1 portable speaker",
+      "photos": [
+        "/img/arrivals/sony-ult-field-1-2.jpg",
+        "/img/arrivals/sony-ult-field-1-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1504225694928947/",
+      "sold": false
+    },
+    {
+      "title": "Sony MDR-ZX110NC noise-canceling headphones",
+      "category": "headphones-speakers",
+      "price": "45",
+      "image": "/img/arrivals/sony-mdr-zx110nc.jpg",
+      "alt": "Boxed black Sony noise-canceling headphones",
+      "photos": [
+        "/img/arrivals/sony-mdr-zx110nc-2.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/3908458055976061/",
+      "sold": false
+    },
+    {
+      "title": "Nintendo Switch Joy-Con pair",
+      "category": "game-consoles",
+      "price": "60",
+      "image": "/img/arrivals/nintendo-switch-joy-con.jpg",
+      "alt": "A boxed pair of purple and orange Nintendo Switch Joy-Con controllers",
+      "photos": [
+        "/img/arrivals/nintendo-switch-joy-con-2.jpg",
+        "/img/arrivals/nintendo-switch-joy-con-3.jpg",
+        "/img/arrivals/nintendo-switch-joy-con-4.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2626222181216880/",
+      "sold": false
+    },
+    {
+      "title": "Camp Snap 2 screen-free digital camera",
+      "category": "cameras",
+      "price": "60",
+      "image": "/img/arrivals/camp-snap-2.jpg",
+      "alt": "A boxed Camp Snap 2 digital camera",
+      "photos": [
+        "/img/arrivals/camp-snap-2-2.jpg",
+        "/img/arrivals/camp-snap-2-3.jpg",
+        "/img/arrivals/camp-snap-2-4.jpg",
+        "/img/arrivals/camp-snap-2-5.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2476940872835398/",
+      "sold": false
+    },
+    {
+      "title": "Dell XPS 13 touchscreen laptop, 16GB, 512GB",
+      "category": "laptops",
+      "price": "500",
+      "image": "/img/arrivals/dell-xps-13.jpg",
+      "alt": "A silver Dell XPS laptop open on a glass display case",
+      "photos": [
+        "/img/arrivals/dell-xps-13-2.jpg",
+        "/img/arrivals/dell-xps-13-3.jpg",
+        "/img/arrivals/dell-xps-13-4.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1180246534371671/",
+      "sold": false
+    },
+    {
+      "title": "Sansui 27-inch 2K gaming monitor",
+      "category": "laptops",
+      "price": "150",
+      "image": "/img/arrivals/sansui-27-monitor.jpg",
+      "alt": "A boxed Sansui 27-inch gaming monitor",
+      "photos": [
+        "/img/arrivals/sansui-27-monitor-2.jpg",
+        "/img/arrivals/sansui-27-monitor-3.jpg",
+        "/img/arrivals/sansui-27-monitor-4.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2375334183200520/",
+      "sold": false
+    },
+    {
+      "title": "Apple Watch Series 9, 41 mm, GPS and cellular",
+      "category": "smartwatches",
+      "price": "175",
+      "image": "/img/arrivals/apple-watch-series-9.jpg",
+      "alt": "A long white Apple Watch box on a display case full of smartwatches",
+      "photos": [],
+      "listing": "https://www.facebook.com/marketplace/item/1187274600495790/",
+      "sold": false
+    },
+    {
+      "title": "Apple Watch Series 5, 44 mm, GPS and cellular",
+      "category": "smartwatches",
+      "price": "140",
+      "image": "/img/arrivals/apple-watch-series-5.jpg",
+      "alt": "A long white Apple Watch box on a display case full of smartwatches",
+      "photos": [],
+      "listing": "https://www.facebook.com/marketplace/item/4095193467455202/",
+      "sold": false
+    },
+    {
+      "title": "HTC Vive Focus Vision VR headset",
+      "category": "game-consoles",
+      "price": "800",
+      "image": "/img/arrivals/htc-vive-focus-vision.jpg",
+      "alt": "A black HTC Vive headset and two controllers in their open box",
+      "photos": [
+        "/img/arrivals/htc-vive-focus-vision-2.jpg",
+        "/img/arrivals/htc-vive-focus-vision-3.jpg",
+        "/img/arrivals/htc-vive-focus-vision-4.jpg",
+        "/img/arrivals/htc-vive-focus-vision-5.jpg",
+        "/img/arrivals/htc-vive-focus-vision-6.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1170492312250635/",
+      "sold": false
+    },
+    {
+      "title": "Altec Lansing SoundRover Pro 650 speaker",
+      "category": "headphones-speakers",
+      "price": "180",
+      "image": "/img/arrivals/altec-lansing-soundrover.jpg",
+      "alt": "A large black Altec Lansing speaker next to its folded stand",
+      "photos": [
+        "/img/arrivals/altec-lansing-soundrover-2.jpg",
+        "/img/arrivals/altec-lansing-soundrover-3.jpg",
+        "/img/arrivals/altec-lansing-soundrover-4.jpg",
+        "/img/arrivals/altec-lansing-soundrover-5.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1687702959768818/",
+      "sold": false
+    },
+    {
+      "title": "Hori Fighting Stick for PlayStation",
+      "category": "game-consoles",
+      "price": "175",
+      "image": "/img/arrivals/hori-fighting-stick.jpg",
+      "alt": "A boxed Hori Fighting Stick controller for PlayStation 5 and PlayStation 4",
+      "photos": [
+        "/img/arrivals/hori-fighting-stick-2.jpg",
+        "/img/arrivals/hori-fighting-stick-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/29941736378798788/",
+      "sold": false
+    },
+    {
+      "title": "Ridgid 10-inch dual bevel miter saw",
+      "category": "power-tools",
+      "price": "160",
+      "image": "/img/arrivals/ridgid-miter-saw.jpg",
+      "alt": "A boxed Ridgid 10-inch corded miter saw",
+      "photos": [
+        "/img/arrivals/ridgid-miter-saw-2.jpg",
+        "/img/arrivals/ridgid-miter-saw-3.jpg",
+        "/img/arrivals/ridgid-miter-saw-4.jpg",
+        "/img/arrivals/ridgid-miter-saw-5.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1537687691557593/",
+      "sold": false
+    },
+    {
+      "title": "iPad Pro 11-inch (4th generation), 256GB, Wi-Fi",
+      "category": "laptops",
+      "price": "500",
+      "image": "/img/arrivals/ipad-pro-11.jpg",
+      "alt": "An 11-inch iPad Pro switched on in its open box",
+      "photos": [
+        "/img/arrivals/ipad-pro-11-2.jpg",
+        "/img/arrivals/ipad-pro-11-3.jpg",
+        "/img/arrivals/ipad-pro-11-4.jpg",
+        "/img/arrivals/ipad-pro-11-5.jpg",
+        "/img/arrivals/ipad-pro-11-6.jpg",
+        "/img/arrivals/ipad-pro-11-7.jpg",
+        "/img/arrivals/ipad-pro-11-8.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1144418998370909/",
+      "sold": false
+    },
+    {
       "title": "Lenovo Legion Go handheld",
+      "category": "game-consoles",
       "price": "700",
       "image": "/img/arrivals/lenovo-legion-go.jpg",
       "alt": "A black Lenovo Legion Go gaming handheld switched on in its open carrying case",
@@ -19,6 +637,7 @@
     },
     {
       "title": "JBL Stage GT50011 car amp",
+      "category": "headphones-speakers",
       "price": "180",
       "image": "/img/arrivals/jbl-stage-gt50011.jpg",
       "alt": "A boxed JBL Stage GT50011 car amplifier",
@@ -32,6 +651,7 @@
     },
     {
       "title": "Nintendo Wii console",
+      "category": "game-consoles",
       "price": "120",
       "image": "/img/arrivals/nintendo-wii.jpg",
       "alt": "A white Nintendo Wii with two remotes, two nunchuks, a sensor bar and a fishing game",
@@ -46,6 +666,7 @@
     },
     {
       "title": "Graco 490 XT paint sprayer",
+      "category": "power-tools",
       "price": "1,600",
       "image": "/img/arrivals/graco-490-xt.jpg",
       "alt": "A blue Graco 490 XT paint sprayer on a metal stand with its hose coiled behind it",
@@ -63,6 +684,7 @@
     },
     {
       "title": "DeWalt 20V rotary hammer, tool only",
+      "category": "power-tools",
       "price": "170",
       "image": "/img/arrivals/dewalt-rotary-hammer.jpg",
       "alt": "A boxed DeWalt Atomic 20V SDS rotary hammer",
@@ -76,6 +698,7 @@
     },
     {
       "title": "DeWalt 20V battery and charger kit",
+      "category": "power-tools",
       "price": "150",
       "image": "/img/arrivals/dewalt-20v-battery-kit.jpg",
       "alt": "A boxed DeWalt 20V kit with a 4 Ah battery, a 6 Ah battery and a charger",
@@ -88,6 +711,7 @@
     },
     {
       "title": "Stihl MS 261 C chainsaw, 16-inch bar",
+      "category": "power-tools",
       "price": "450",
       "image": "/img/img-4201.jpg",
       "alt": "An orange and white Stihl MS 261 C chainsaw on a glass display case",
@@ -105,6 +729,7 @@
     },
     {
       "title": "Stihl MS 170 chainsaw",
+      "category": "power-tools",
       "price": "150",
       "image": "/img/arrivals/stihl-ms-170.jpg",
       "alt": "An orange and white Stihl MS 170 chainsaw on a glass display case",
@@ -117,6 +742,35 @@
         "/img/arrivals/stihl-ms-170-7.jpg"
       ],
       "listing": "https://www.facebook.com/marketplace/item/1733807708129015/",
+      "sold": false
+    },
+    {
+      "title": "Milwaukee M18 Fuel rebar cutter, tool only",
+      "category": "power-tools",
+      "price": "650",
+      "image": "/img/arrivals/milwaukee-m18-rebar-cutter.jpg",
+      "alt": "A boxed Milwaukee M18 Fuel rebar cutter",
+      "photos": [
+        "/img/arrivals/milwaukee-m18-rebar-cutter-2.jpg",
+        "/img/arrivals/milwaukee-m18-rebar-cutter-3.jpg",
+        "/img/arrivals/milwaukee-m18-rebar-cutter-4.jpg",
+        "/img/arrivals/milwaukee-m18-rebar-cutter-5.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2316990635535446/",
+      "sold": false
+    },
+    {
+      "title": "Milwaukee M18 Fuel die grinder, tool only",
+      "category": "power-tools",
+      "price": "250",
+      "image": "/img/arrivals/milwaukee-m18-die-grinder.jpg",
+      "alt": "A boxed Milwaukee M18 Fuel braking die grinder",
+      "photos": [
+        "/img/arrivals/milwaukee-m18-die-grinder-2.jpg",
+        "/img/arrivals/milwaukee-m18-die-grinder-3.jpg",
+        "/img/arrivals/milwaukee-m18-die-grinder-4.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1174345815142960/",
       "sold": false
     }
   ]

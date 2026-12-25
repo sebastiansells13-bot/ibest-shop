@@ -1,6 +1,10 @@
 {
   "headline": "Sell tools and electronics for cash",
   "intro": "We don’t buy everything. Call with the brand, model and condition first, then bring it to our Springfield counter any day from 9 AM to 10 PM.",
+  "textPhoto": {
+    "title": "Not sure it’s worth the trip?",
+    "text": "Text us a photo with the brand, model and condition. We’ll tell you if it’s something we’d buy, then make an offer when we see it in the store."
+  },
   "steps": [
     {
       "title": "Bring it in",
@@ -34,7 +38,7 @@
     },
     {
       "question": "Can you tell me a price over the phone?",
-      "answer": "We need to see an item to make an offer. Call and tell us the brand, model and condition, and we’ll say whether it’s worth the trip."
+      "answer": "We need to see an item to make an offer. Call, or text us a photo with the brand, model and condition, and we’ll say whether it’s worth the trip."
     },
     {
       "question": "Do you buy broken items?",

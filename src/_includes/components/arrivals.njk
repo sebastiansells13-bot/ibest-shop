@@ -1,9 +1,10 @@
-{# Just In section. Set `items` before including this, `storeLink` to link to the Shop page,
+{# Just In section, also used for the items on category pages. Set `items` before including this,
+   `listHeading` to change the heading, `storeLink` to link to the Shop page,
    and `firstPhotoNow` where the first photo shows without scrolling.
    Keep the `if` in here: an include that uses imageSize renders out of order inside one. #}
 {% if items.length %}
 <section class="wrapper section">
-  <h2>Just in</h2>
+  <h2>{{ listHeading or "Just in" }}</h2>
   <ul class="arrivals" role="list">
     {% for item in items %}
     {% set photoCount = 1 + (item.photos or []) | length %}
@@ -35,6 +36,7 @@
       <img src="{{ photo }}" alt="{% if loop.first %}{{ itemAlt }}{% else %}{{ itemTitle }}, photo {{ loop.index }}{% endif %}" {% imageSize photo %} sizes="(min-width: 60rem) 56rem, 100vw" loading="lazy" decoding="async">
       {% endfor %}
     </div>
+    <div class="photos__foot">
     {% if gallery.length > 1 %}
     <div class="photos__nav">
       <button class="button button--navy" type="button" data-photos-step="-1">Previous</button>
@@ -42,6 +44,11 @@
       <button class="button button--navy" type="button" data-photos-step="1">Next</button>
     </div>
     {% endif %}
+    <div class="photos__contact">
+      <a class="button" href="{{ business.phone | telHref }}">Call {{ business.phone }}</a>
+      {% if business.textPhone %}<a class="button button--navy photos__text" href="{{ business.textPhone | smsHref('Hi, is this still for sale? ' + item.title) }}">Text us</a>{% endif %}
+    </div>
+    </div>
   </dialog>
   {% endfor %}
   {% if storeLink %}<p><a class="text-link" href="/shop/">See everything in the store</a></p>{% endif %}

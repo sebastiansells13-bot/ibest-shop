@@ -16,19 +16,32 @@ media:
 
 content:
   - name: arrivals
-    label: Just In
+    label: Items for Sale
     type: file
     path: src/_data/arrivals.json
     fields:
       - name: list
         label: Items
         type: object
-        description: "The newest eight still for sale show on the Home and Shop pages. They are updated from the shop's Facebook Marketplace listings three times a week. Add new items at the end of this list; they show first on the site. Remove them all to hide the section."
+        description: "The newest eight still for sale show under Just In on the Home and Shop pages. Each category page shows its own newest eight. They are updated from the shop's Facebook Marketplace listings three times a week. Add new items at the end of this list; they show first on the site."
         list:
           collapsible:
             summary: "{fields.title}"
         fields:
           - { name: title, label: Item, type: string, required: true, description: "e.g. DeWalt 20V drill kit" }
+          - name: category
+            label: Category Page
+            type: select
+            description: The page this item also shows on. Leave it blank for Just In only.
+            options:
+              values:
+                - { value: power-tools, label: Power tools }
+                - { value: game-consoles, label: Games and consoles }
+                - { value: laptops, label: Laptops and computers }
+                - { value: phones, label: Phones }
+                - { value: smartwatches, label: Smartwatches }
+                - { value: headphones-speakers, label: Headphones and speakers }
+                - { value: cameras, label: Cameras and lenses }
           - { name: price, label: Price, type: string, description: "e.g. 89 or $89. The site adds the dollar sign if you leave it out." }
           - name: image
             label: Photo
@@ -56,6 +69,7 @@ content:
       - { name: tagline, label: Tagline, type: string, required: true, description: Used by search engines. }
       - { name: phone, label: Main Phone, type: string, required: true, description: Used on every call button. }
       - { name: phone2, label: Second Phone, type: string, description: Shown in the footer and on the Visit page. Leave blank to hide it. }
+      - { name: textPhone, label: Number for Text Messages, type: string, description: "Used on the text buttons on the Sell page and in item pop-ups. Leave blank to remove them." }
       - { name: email, label: Email, type: string }
       - { name: address, label: Street Address, type: string, required: true, description: "Keep the format: street, city, state ZIP" }
       - { name: parking, label: Parking, type: string }
@@ -136,12 +150,20 @@ content:
           - { name: url, label: Button Link, type: string, description: "The Facebook Marketplace listings. Facebook only shows them to people who are logged in." }
           - { name: pageLinkText, label: Second Link Text, type: string, description: "Opens the Facebook URL in Hours & Contact Info, which works without logging in." }
       - name: review
-        label: Google Review
+        label: Google Reviews
         type: object
-        description: Copy the quote exactly as the customer wrote it. The site adds the quote marks and a leading "…". Clear the quote to hide this section.
+        description: Copy each quote exactly as the customer wrote it. The site adds the quote marks and a leading "…". Remove all the quotes to hide this section.
         fields:
-          - { name: quote, label: Quote, type: text }
-          - { name: author, label: Who Said It, type: string }
+          - name: quotes
+            label: Quotes
+            type: object
+            list:
+              max: 3
+              collapsible:
+                summary: "{fields.author}"
+            fields:
+              - { name: quote, label: Quote, type: text, required: true }
+              - { name: author, label: Who Said It, type: string, required: true, description: "First name and last initial, e.g. Vaz B." }
           - { name: rating, label: Google Rating, type: string }
           - { name: count, label: Number of Reviews, type: string }
           - { name: asOf, label: Checked In, type: string, description: "e.g. December 2026" }
@@ -169,6 +191,16 @@ content:
               path: categories
           - { name: alt, label: Photo Description, type: string }
           - { name: featured, label: Show on Home Page, type: boolean, default: false }
+          - { name: slug, label: Page Address, type: string, pattern: "^[a-z0-9-]*$", description: "Set by your developer. Changing it breaks links to the category's page." }
+          - name: page
+            label: Category Page
+            type: object
+            description: "The category's own page, listing its items for sale. Clear the heading to remove the page."
+            fields:
+              - { name: heading, label: Heading, type: string }
+              - { name: intro, label: Intro, type: text }
+              - { name: seoTitle, label: Title in Google, type: string, description: Up to 60 characters. }
+              - { name: description, label: Description in Google, type: text, description: Up to 160 characters. }
 
   - name: sell
     label: Sell Page
@@ -177,6 +209,13 @@ content:
     fields:
       - { name: headline, label: Headline, type: string, required: true }
       - { name: intro, label: Intro, type: text, required: true }
+      - name: textPhoto
+        label: Text a Photo
+        type: object
+        description: "The blue box with the text button. Clear the title to hide it."
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
       - name: steps
         label: How It Works
         type: object
