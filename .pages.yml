@@ -121,7 +121,7 @@ content:
       - name: inventory
         label: All Inventory Banner
         type: object
-        description: The yellow banner on the Home and Shop pages. Clear the title to hide the banner.
+        description: The blue banner on the Home and Shop pages. Clear the title to hide the banner.
         fields:
           - { name: title, label: Title, type: string }
           - { name: text, label: Text, type: string }

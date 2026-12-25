@@ -59,6 +59,7 @@ h3 {
 p {
   margin: 0 0 1rem;
   max-width: 62ch;
+  text-wrap: pretty;
 }
 
 a {
@@ -115,6 +116,7 @@ main:focus {
 .lead {
   font-size: clamp(1.125rem, 1rem + 0.5vw, 1.3125rem);
   max-width: 46ch;
+  text-wrap: balance;
 }
 
 .visually-hidden {
