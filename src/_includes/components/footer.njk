@@ -10,7 +10,7 @@
       {% if business.phone2 %}<br><a href="{{ business.phone2 | telHref }}">{{ business.phone2 }}</a>{% endif %}
       {% if business.email %}<br><a href="mailto:{{ business.email }}">{{ business.email }}</a>{% endif %}
     </address>
-    <ul>
+    <ul role="list">
       {% if business.social.instagram %}<li><a href="{{ business.social.instagram | safeUrl }}">Instagram</a></li>{% endif %}
       {% if business.social.facebook %}<li><a href="{{ business.social.facebook | safeUrl }}">Facebook</a></li>{% endif %}
     </ul>

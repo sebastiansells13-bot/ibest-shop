@@ -24,6 +24,16 @@ body {
   line-height: 1.55;
   color: $color-text;
   background: $color-bg;
+  // Long words and email addresses break instead of running off the screen.
+  overflow-wrap: break-word;
+
+  // Very large browser text on a phone: long words may also break inside
+  // columns and the hours table.
+  @media (max-width: 19.99rem) {
+    overflow-wrap: anywhere;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
 }
 
 h1,

@@ -16,6 +16,12 @@
     return `${hour % 12 || 12}${minute ? `:${String(minute).padStart(2, "0")}` : ""} ${hour < 12 ? "AM" : "PM"}`;
   };
 
+  // Runs every minute, so it changes the page only when something is different.
+  // Rewriting the same words could interrupt a screen reader.
+  const setText = (node, value) => {
+    if (node.textContent !== value) node.textContent = value;
+  };
+
   function update() {
     const parts = Object.fromEntries(
       new Intl.DateTimeFormat("en-US", {
@@ -43,15 +49,16 @@
       if (!cell) continue;
       cell.dataset.usual ??= cell.textContent;
       const times = open && close ? `${clock(open)} to ${clock(close)}` : "";
-      cell.textContent = holiday ? [holiday.message, times].filter(Boolean).join(": ") : cell.dataset.usual;
+      setText(cell, holiday ? [holiday.message, times].filter(Boolean).join(": ") : cell.dataset.usual);
     }
 
     document.querySelectorAll("[data-day]").forEach((row) => {
       const isToday = row.dataset.day === parts.weekday;
       row.classList.toggle("is-today", isToday);
       const heading = row.querySelector("th");
-      heading.querySelector(".visually-hidden")?.remove();
-      if (isToday) {
+      const existing = heading.querySelector(".visually-hidden");
+      if (!isToday) existing?.remove();
+      else if (!existing) {
         const label = document.createElement("span");
         label.className = "visually-hidden";
         label.textContent = " (today)";
@@ -75,8 +82,8 @@
         message = `Closed now. Opens ${day} at ${clock(week[ahead].open)}`;
       }
     }
-    sign.dataset.state = state;
-    text.textContent = message;
+    if (sign.dataset.state !== state) sign.dataset.state = state;
+    setText(text, message);
   }
 
   update();
