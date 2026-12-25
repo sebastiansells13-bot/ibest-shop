@@ -37,17 +37,8 @@ permalink: /shop/
   </ul>
 </section>
 
-<div class="wrapper section pair">
-  <section>
-    <h2>Have something to sell or trade?</h2>
-    <p>We buy used electronics, tools and more, for cash or toward something in the store. Bring a photo ID.</p>
-    <p><a class="text-link" href="/sell/">How to sell or trade your stuff</a></p>
-  </section>
-  {% if prepaid.brands.length %}
-  <section id="prepaid">
-    <h2>{{ prepaid.heading }}</h2>
-    <p>{{ prepaid.intro }}</p>
-    <ul class="tags" role="list">{% for name in prepaid.brands %}<li>{{ name }}</li>{% endfor %}</ul>
-  </section>
-  {% endif %}
-</div>
+<section class="wrapper section">
+  <h2>Have something to sell or trade?</h2>
+  <p>We buy used electronics, tools and more, for cash or toward something in the store. Bring a photo ID.</p>
+  <p><a class="text-link" href="/sell/">How to sell or trade your stuff</a></p>
+</section>

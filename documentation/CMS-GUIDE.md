@@ -22,7 +22,6 @@ You can change the website without touching any code.
 - **What We Buy & Sell**: the categories, their photos, what sellers should bring, and
   the wording on each category page.
 - **Sell Page**: the "text a photo" box, the steps and the questions.
-- **Prepaid Phone Service**: the brands listed at the bottom of the Shop page.
 
 ## 3. Making a change
 
