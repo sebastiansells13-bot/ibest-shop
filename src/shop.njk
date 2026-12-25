@@ -19,7 +19,7 @@ permalink: /shop/
 
 {% include "components/inventory.njk" %}
 
-{% set items = arrivals.list | reverse %}
+{% set items = arrivals.list | reverse | rejectattr("sold") | head(8) %}
 {% set firstPhotoNow = true %}
 {% include "components/arrivals.njk" %}
 
