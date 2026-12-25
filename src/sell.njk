@@ -10,7 +10,9 @@ permalink: /sell/
     <div>
     <h1>{{ sell.headline }}</h1>
     <p class="lead">{{ sell.intro }}</p>
-    <a class="button" href="{{ business.phone | telHref }}">Call {{ business.phone }}</a>
+    <div class="button-row">
+      <a class="button" href="{{ business.phone | telHref }}">Call {{ business.phone }}</a>
+    </div>
     </div>
     <img class="page-head__photo" src="/img/store/storefront.jpg" alt="iBest Shop’s front windows, with posters that say We Buy Used Electronics and We Buy Tools" {% imageSize "/img/store/storefront.jpg" %} sizes="(min-width: 56rem) 45vw, 1px">
   </div>
