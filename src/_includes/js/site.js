@@ -89,3 +89,45 @@
   update();
   setInterval(update, 60000);
 })();
+
+// Just In photo pop-ups. <dialog> handles Escape, focus and the dark backdrop.
+(() => {
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+
+  document.querySelectorAll("dialog.photos").forEach((dialog) => {
+    const strip = dialog.querySelector(".photos__strip");
+    const count = dialog.querySelector("[data-photos-count]");
+    const photos = [...strip.querySelectorAll("img")];
+    const current = () => Math.round(strip.scrollLeft / (strip.clientWidth || 1));
+
+    const step = (by) => {
+      const next = (current() + by + photos.length) % photos.length;
+      // Going from the last photo to the first jumps instead of rewinding past them all.
+      const jump = calm.matches || Math.abs(next - current()) > 1;
+      strip.scrollTo({ left: next * strip.clientWidth, behavior: jump ? "instant" : "smooth" });
+    };
+
+    document.querySelector(`[data-photos-open="${dialog.id}"]`)?.addEventListener("click", () => {
+      photos.forEach((photo) => { photo.loading = "eager"; });
+      dialog.showModal();
+      strip.scrollTo({ left: 0, behavior: "instant" });
+    });
+    dialog.querySelector("[data-photos-close]").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) dialog.close(); // the backdrop
+    });
+    dialog.querySelectorAll("[data-photos-step]").forEach((button) => {
+      button.addEventListener("click", () => step(Number(button.dataset.photosStep)));
+    });
+    dialog.addEventListener("keydown", (event) => {
+      const by = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
+      if (!by) return;
+      event.preventDefault();
+      step(by);
+    });
+    strip.addEventListener("scroll", () => {
+      const text = `${current() + 1} of ${photos.length}`;
+      if (count && count.textContent !== text) count.textContent = text;
+    }, { passive: true });
+  });
+})();

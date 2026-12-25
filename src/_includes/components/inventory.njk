@@ -8,8 +8,8 @@
       <p>{{ home.inventory.text }}</p>
     </div>
     <div class="inventory__links">
-      <a class="button" href="{{ home.inventory.url | safeUrl }}">{{ home.inventory.linkText }}</a>
-      {% if business.social.facebook and home.inventory.pageLinkText %}<a href="{{ business.social.facebook | safeUrl }}">{{ home.inventory.pageLinkText }}</a>{% endif %}
+      <a class="button" href="{{ home.inventory.url | safeUrl }}" target="_blank" rel="noopener">{{ home.inventory.linkText }}<span class="visually-hidden"> (opens in a new tab)</span></a>
+      {% if business.social.facebook and home.inventory.pageLinkText %}<a href="{{ business.social.facebook | safeUrl }}" target="_blank" rel="noopener">{{ home.inventory.pageLinkText }}<span class="visually-hidden"> (opens in a new tab)</span></a>{% endif %}
     </div>
   </div>
 </section>

@@ -12,7 +12,8 @@ You can change the website without touching any code.
 - **Just In**: new items with a photo and price. The newest eight still for sale show on the Home
   and Shop pages. The list is matched to the shop's Facebook Marketplace listings on Tuesdays,
   Thursdays and Saturdays. To add an item yourself, put it at the end of the list; it shows first
-  on the site. Tick **Sold** when something sells between updates, and it leaves both pages. With
+  on the site. Clicking an item opens a pop-up with its photo and any you add under
+  **More Photos**. Tick **Sold** when something sells between updates, and it leaves both pages. With
   no items, the section disappears.
 - **Hours & Contact Info**: main and second phone, email, address, hours, holidays and social links.
 - **Home Page**: headline, intro, main photo, yellow posters, the "See all current inventory"

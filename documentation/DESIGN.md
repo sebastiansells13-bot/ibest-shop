@@ -56,6 +56,8 @@ One variable font covers both: its width axis reaches the wide, heavy look of th
 - **Photography:** the shop's own. Crop out other businesses' signs and anything that looks
   like a weapon.
 - **Shape and texture:** square photos and posters, slightly rounded buttons, no shadows.
+- **Just In pop-up:** photos show whole, on navy, over a darkened page. Swipe, the buttons or
+  the arrow keys move between them; Close, Escape or a click outside closes it.
 - **Motion:** only smooth scrolling, off when the visitor prefers reduced motion.
 
 ## Don'ts
