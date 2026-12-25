@@ -10,6 +10,9 @@
     align-items: center;
     gap: 0.25rem 2rem;
     padding-block: 0.875rem;
+    // Where supported (Chrome, Edge), Tab and screen readers follow the visual
+    // order: on phones the phone number sits above the menu.
+    reading-flow: flex-visual;
   }
 
   nav {
@@ -366,6 +369,10 @@
   h3 {
     margin: 0;
     padding-top: 0.625rem;
+    // These cards are links; the "Just in" cards aren't.
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
   }
 
   a {
@@ -374,7 +381,7 @@
     text-decoration: none;
 
     &:hover h3 {
-      text-decoration: underline;
+      text-decoration-thickness: 3px;
     }
   }
 
@@ -727,10 +734,12 @@
 }
 
 // --- Phone-only call bar ---
+// Not shown with very large browser text, where it would cover too much; the
+// page header's buttons take over.
 .call-bar {
   display: none;
 
-  @media (max-width: 47.99rem) {
+  @media (min-width: 20rem) and (max-width: 47.99rem) {
     position: sticky;
     bottom: 0;
     z-index: 5;
@@ -771,7 +780,7 @@
 }
 
 // The call bar already offers these buttons on phones.
-@media (max-width: 47.99rem) {
+@media (min-width: 20rem) and (max-width: 47.99rem) {
   .hero,
   .page-head {
     .button-row {
@@ -781,5 +790,48 @@
     .lead {
       margin-bottom: 0;
     }
+  }
+}
+
+// Very large browser text on a phone: one column, so words keep their room.
+@media (max-width: 19.99rem) {
+  .shelf,
+  .arrivals,
+  .departments > li:not(.is-plain) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  // Whole words in headings, day names and buttons.
+  .hero h1,
+  .page-head h1 {
+    font-size: min(2rem, 12.5vw);
+  }
+
+  // Each day sits above its hours.
+  .hours {
+    &,
+    tbody,
+    tr,
+    th,
+    td {
+      display: block;
+    }
+
+    th {
+      padding-bottom: 0;
+      border-bottom: 0;
+      font-weight: 700;
+    }
+
+    td {
+      padding-top: 0;
+      text-align: left;
+    }
+  }
+
+  .button {
+    overflow-wrap: normal;
+    hyphens: manual;
+    padding-inline: 0.5rem;
   }
 }

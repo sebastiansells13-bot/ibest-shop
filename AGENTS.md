@@ -53,6 +53,11 @@ Everything else is still unconfirmed.
 - Quote reviews word for word, with the count and month they were checked.
 - No third-party scripts, embeds or fonts: production pages carry a Content-Security-Policy
   that blocks them. No inline `<script>` code or `style=` attributes either.
+- With very large browser text on a phone (`max-width: 19.99rem`), the call bar is hidden, the page
+  header's buttons take over, and the hours table stacks. Its `role` attributes keep it a table for
+  screen readers, so leave them in.
+- The open sign's script runs every minute but changes the page only when something is different.
+  Keep it that way, so it can't interrupt a screen reader.
 - Every key in a `src/_data` file that the CMS edits needs a field in `.pages.yml`, or saving
   in the CMS can drop it.
 - Photos are the shop's own, from its Facebook page and Marketplace listings, used with permission. Don't add stock photos.

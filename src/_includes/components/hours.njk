@@ -1,10 +1,11 @@
-<table class="hours">
+{#- The roles keep it a table for screen readers when very large text stacks its rows. -#}
+<table class="hours" role="table">
   <caption class="visually-hidden">Store hours</caption>
-  <tbody>
+  <tbody role="rowgroup">
     {% for entry in business.hours %}
-    <tr data-day="{{ entry.day }}">
-      <th scope="row">{{ entry.day }}</th>
-      <td>{% if entry.open and entry.close %}{{ entry.open | clock }} to {{ entry.close | clock }}{% else %}Closed{% endif %}</td>
+    <tr role="row" data-day="{{ entry.day }}">
+      <th scope="row" role="rowheader">{{ entry.day }}</th>
+      <td role="cell">{% if entry.open and entry.close %}{{ entry.open | clock }} to {{ entry.close | clock }}{% else %}Closed{% endif %}</td>
     </tr>
     {% endfor %}
   </tbody>
