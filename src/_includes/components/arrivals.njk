@@ -31,19 +31,23 @@
       </div>
       <button class="button button--navy" type="button" data-photos-close>Close</button>
     </div>
+    <div class="photos__stage">
     <div class="photos__strip" role="group" aria-label="Photos" tabindex="0">
       {% for photo in gallery %}
       <img src="{{ photo }}" alt="{% if loop.first %}{{ itemAlt }}{% else %}{{ itemTitle }}, photo {{ loop.index }}{% endif %}" {% imageSize photo %} sizes="(min-width: 60rem) 56rem, 100vw" loading="lazy" decoding="async">
       {% endfor %}
     </div>
-    <div class="photos__foot">
     {% if gallery.length > 1 %}
-    <div class="photos__nav">
-      <button class="button button--navy" type="button" data-photos-step="-1">Previous</button>
-      <p aria-live="polite" data-photos-count>1 of {{ gallery.length }}</p>
-      <button class="button button--navy" type="button" data-photos-step="1">Next</button>
-    </div>
+      <button class="photos__arrow photos__arrow--previous" type="button" aria-label="Previous photo" data-photos-step="-1">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg>
+      </button>
+      <button class="photos__arrow photos__arrow--next" type="button" aria-label="Next photo" data-photos-step="1">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg>
+      </button>
     {% endif %}
+    </div>
+    <div class="photos__foot">
+    {% if gallery.length > 1 %}<p aria-live="polite" data-photos-count>1 of {{ gallery.length }}</p>{% endif %}
     <div class="photos__contact">
       <a class="button" href="{{ business.phone | telHref }}">Call {{ business.phone }}</a>
       {% if business.textPhone %}<a class="button button--navy photos__text" href="{{ business.textPhone | smsHref('Hi, is this still for sale? ' + item.title) }}">Text us</a>{% endif %}

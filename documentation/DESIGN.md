@@ -56,8 +56,8 @@ One variable font covers both: its width axis reaches the wide, heavy look of th
 - **Photography:** the shop's own. Crop out other businesses' signs and anything that looks
   like a weapon.
 - **Shape and texture:** square photos and posters, slightly rounded buttons, no shadows.
-- **Just In pop-up:** photos show whole, on navy, over a darkened page. Swipe, the buttons or
-  the arrow keys move between them; Close, Escape or a click outside closes it. The call button is
+- **Just In pop-up:** photos show whole, on navy, over a darkened page. Swiping, the arrows
+  on the photo or the arrow keys move between them; Close, Escape or a click outside closes it. The call button is
   yellow; the text button shows only on phones and tablets.
 - **Blue boxes:** the inventory banner, and "text a photo" on the Sell page. Yellow heading and button.
 - **Motion:** only smooth scrolling, off when the visitor prefers reduced motion.
