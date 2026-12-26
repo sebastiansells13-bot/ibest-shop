@@ -10,7 +10,7 @@ permalink: /shop/
   <div class="wrapper page-head__inner">
     <div>
     <h1>Used laptops, consoles, tools and more</h1>
-    <p class="lead">Come in and look around our store on Baltimore Pike in Springfield, or call to check on something specific. Ask about testing and returns before you pay.</p>
+    <p class="lead">Come in and look around our store on Baltimore Pike in Springfield, or call to check on something specific. You can try items before you pay.</p>
     <div class="button-row">
       <a class="button" href="{{ business.phone | telHref }}">Call {{ business.phone }}</a>
     </div>
@@ -25,6 +25,17 @@ permalink: /shop/
 {% set firstPhotoNow = true %}
 {% include "components/arrivals.njk" %}
 
+{% if shop.beforeYouBuy.length %}
+<section class="wrapper section" id="before-you-buy">
+  <h2>Before you buy</h2>
+  <ul class="steps steps--plain" role="list">
+    {% for item in shop.beforeYouBuy %}
+    <li><h3>{{ item.title }}</h3><p>{{ item.text }}</p></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
 <section class="wrapper section">
   <h2>What we carry</h2>
   <ul class="departments" role="list">
@@ -36,6 +47,9 @@ permalink: /shop/
     {% endfor %}
   </ul>
 </section>
+
+{% set askMessage = "Hi, I’m looking for: " %}
+{% include "components/ask.njk" %}
 
 <section class="wrapper section">
   <h2>Have something to sell or trade?</h2>

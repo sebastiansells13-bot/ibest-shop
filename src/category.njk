@@ -28,6 +28,7 @@ eleventyComputed:
 {% set items = category.items %}
 {% set listHeading = "Newest for sale" %}
 {% set firstPhotoNow = true %}
+{% set buyLink = shop.beforeYouBuy.length %}
 {% include "components/arrivals.njk" %}
 {% if not items.length %}
 <section class="wrapper section">
@@ -35,6 +36,9 @@ eleventyComputed:
   <p>Nothing is listed here right now, but stock changes daily. Call <a href="{{ business.phone | telHref }}">{{ business.phone }}</a> and we’ll check the shelves.</p>
 </section>
 {% endif %}
+
+{% set askMessage = "Hi, do you have any " + (category.title | lower) + "? I’m looking for: " %}
+{% include "components/ask.njk" %}
 
 {% include "components/inventory.njk" %}
 

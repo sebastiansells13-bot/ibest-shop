@@ -202,6 +202,29 @@ content:
               - { name: seoTitle, label: Title in Google, type: string, description: Up to 60 characters. }
               - { name: description, label: Description in Google, type: text, description: Up to 160 characters. }
 
+  - name: shop
+    label: Shop Page
+    type: file
+    path: src/_data/shop.json
+    fields:
+      - name: beforeYouBuy
+        label: Before You Buy
+        type: object
+        description: "Testing, holds and returns. Remove them all to hide the section."
+        list:
+          collapsible:
+            summary: "{fields.title}"
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: text, label: Text, type: text, required: true }
+      - name: ask
+        label: Don’t See It Box
+        type: object
+        description: "The box with the text button, also on the category pages. Clear the title to hide it."
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: text }
+
   - name: sell
     label: Sell Page
     type: file

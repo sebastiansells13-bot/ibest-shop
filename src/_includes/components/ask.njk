@@ -1,0 +1,12 @@
+{# "Don't see it?" box with a text button. Set `askMessage`, the start of the text, before including this. #}
+{% if business.textPhone and shop.ask.title %}
+<section class="wrapper section">
+  <div class="text-photo text-photo--plain">
+    <div>
+      <h2>{{ shop.ask.title }}</h2>
+      <p>{{ shop.ask.text }}</p>
+    </div>
+    <a class="button button--navy" href="{{ business.textPhone | smsHref(askMessage) }}">Text {{ business.textPhone }}</a>
+  </div>
+</section>
+{% endif %}

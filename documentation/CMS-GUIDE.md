@@ -21,6 +21,8 @@ You can change the website without touching any code.
   banner (also on the Shop page) and the Google reviews.
 - **What We Buy & Sell**: the categories, their photos, what sellers should bring, and
   the wording on each category page.
+- **Shop Page**: "Before you buy" (testing, holds and returns) and the "Don’t see it?" box, which is
+  also on the category pages.
 - **Sell Page**: the "text a photo" box, the steps and the questions.
 
 ## 3. Making a change
