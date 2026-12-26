@@ -60,6 +60,7 @@ One variable font covers both: its width axis reaches the wide, heavy look of th
   on the photo or the arrow keys move between them; Close, Escape or a click outside closes it. The call button is
   yellow; the text button shows only on phones and tablets.
 - **Blue boxes:** the inventory banner, and "text a photo" on the Sell page. Yellow heading and button.
+- **"Don’t see it?" box:** light gray with a navy button, so it stands apart from the blue banner near it.
 - **Motion:** only smooth scrolling, off when the visitor prefers reduced motion.
 
 ## Don'ts

@@ -1,0 +1,20 @@
+{
+  "beforeYouBuy": [
+    {
+      "title": "Try it in the store",
+      "text": "Turn it on and test it before you pay."
+    },
+    {
+      "title": "Hold it for 24 hours",
+      "text": "Put down a 25% deposit and we’ll hold it for you for 24 hours."
+    },
+    {
+      "title": "7-day returns",
+      "text": "We have a 7-day return policy. Ask how it works before you pay."
+    }
+  ],
+  "ask": {
+    "title": "Don’t see it?",
+    "text": "Text us what you’re after, and we’ll tell you if we have it."
+  }
+}

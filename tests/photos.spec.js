@@ -70,3 +70,25 @@ test("category pages list their items with a way to call and text", async ({ pag
     }
   }
 });
+
+test("a shared link opens the item it was copied from", async ({ page }) => {
+  test.skip(!items.length, "nothing is for sale");
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, "share", { value: undefined });
+    Object.defineProperty(navigator, "clipboard", { value: { writeText: async (text) => { window.copied = text; } } });
+  });
+  await page.goto(`${PREFIX}shop/`);
+  await page.locator(".arrivals button").first().click();
+  const dialog = page.locator("dialog[open]");
+  await dialog.getByRole("button", { name: "Share" }).click();
+  await expect(dialog.getByRole("button", { name: "Link copied" })).toBeVisible();
+
+  const { pathname, hash } = new URL(await page.evaluate(() => window.copied));
+  await page.goto("about:blank");
+  await page.goto(pathname + hash);
+  await expect(dialog.locator("h2")).toHaveText(items[0].title);
+  await page.keyboard.press("Escape");
+  await expect(dialog).toBeHidden();
+  await expect(page.locator(".arrivals button:focus")).toHaveText(items[0].title);
+  await expect.poll(() => new URL(page.url()).hash).toBe("");
+});

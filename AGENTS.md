@@ -41,8 +41,9 @@ Everything else is still unconfirmed.
 - **Don't use the word "pawn" or mention loans.** Describe it as a buy, sell and trade shop.
 - Don't say it buys jewelry or precious metals until the owner confirms the
   [county licence](https://delcopa.gov/sheriff/metals).
-- **Don't publish without the owner's confirmation:** a return or warranty policy,
-  or "we pay top dollar". Prices are allowed only on items for sale, copied from the item's current
+- **Don't publish without the owner's confirmation:** a warranty, or "we pay top dollar".
+  Buying terms confirmed in December 2026 are in `src/_data/shop.json`: customers can test items in the
+  store, a 25% deposit holds one for 24 hours, and returns are 7 days. Don't add conditions to them. Prices are allowed only on items for sale, copied from the item's current
   Marketplace listing.
 - **Items for sale** (`src/_data/arrivals.json`) mirror the shop's
   [Marketplace profile](https://www.facebook.com/marketplace/profile/100000585160035/):
@@ -55,6 +56,8 @@ Everything else is still unconfirmed.
   `categories.json` with a `slug` and a `page.heading`. Add one only when at least six available
   listings fit it. Keep an existing page when its stock drops, so its address doesn't break. A new
   category needs its slug in the item `category` options in `.pages.yml`.
+- **Shared item links** (`/shop/<slug>/#item-…`) use the main photo's file name, so don't rename
+  an item's `image` while it's for sale.
 - **Don't mention repairs.** They were taken off the site in December 2026, though the roof sign
   in the photos still lists them.
 - **Don't mention prepaid phone service.** It was also taken off in December 2026.

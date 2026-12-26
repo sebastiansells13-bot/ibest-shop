@@ -85,6 +85,12 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("smsHref", (phone, message) =>
     `sms:+1${String(phone).replace(/\D/g, "").slice(-10)}?body=${encodeURIComponent(message)}`
   );
+  // An item's pop-up id, from its main photo's file name, which no two items share.
+  eleventyConfig.addFilter("itemId", (item) => `item-${String(item.image || "").split("/").pop().replace(/\.\w+$/, "").toLowerCase().replace(/[^a-z0-9]+/g, "-")}`);
+  // Where a shared link to an item goes: its category's page, where it stays longest, or the Shop page.
+  eleventyConfig.addFilter("itemPage", (item, categoryPages) =>
+    categoryPages.some((category) => category.slug === item.category) ? `/shop/${item.category}/` : "/shop/"
+  );
   eleventyConfig.addFilter("mapsHref", (business) =>
     `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${business.name}, ${business.address}`)}`
   );

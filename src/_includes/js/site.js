@@ -107,11 +107,44 @@
       strip.scrollTo({ left: next * strip.clientWidth, behavior: jump ? "instant" : "smooth" });
     };
 
-    document.querySelector(`[data-photos-open="${dialog.id}"]`)?.addEventListener("click", () => {
+    const opener = document.querySelector(`[data-photos-open="${dialog.id}"]`);
+    const open = () => {
       photos.forEach((photo) => { photo.loading = "eager"; });
       dialog.showModal();
       strip.scrollTo({ left: 0, behavior: "instant" });
+    };
+    opener.addEventListener("click", open);
+
+    // A shared link ends in the item's id and opens its pop-up. The item gets focus
+    // first, so closing the pop-up leaves the visitor there.
+    const openShared = () => {
+      if (location.hash !== `#${dialog.id}` || dialog.open) return;
+      opener.focus();
+      open();
+    };
+    openShared();
+    addEventListener("hashchange", openShared);
+    dialog.addEventListener("close", () => {
+      if (location.hash === `#${dialog.id}`) history.replaceState(null, "", location.pathname + location.search);
     });
+
+    // The phone's share menu, or a copied link where the browser has none.
+    const share = dialog.querySelector("[data-share]");
+    share.addEventListener("click", async () => {
+      const url = share.dataset.share;
+      try {
+        if (navigator.share) {
+          await navigator.share({ title: dialog.querySelector("h2").textContent, url });
+          return;
+        }
+        await navigator.clipboard.writeText(url);
+        share.textContent = "Link copied";
+        setTimeout(() => { share.textContent = "Share"; }, 3000);
+      } catch (error) {
+        if (error.name !== "AbortError") prompt("Copy this link:", url);
+      }
+    });
+
     dialog.querySelector("[data-photos-close]").addEventListener("click", () => dialog.close());
     dialog.addEventListener("click", (event) => {
       if (event.target === dialog) dialog.close(); // the backdrop
