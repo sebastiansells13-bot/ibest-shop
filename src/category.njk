@@ -6,10 +6,11 @@ pagination:
   alias: category
   addAllPagesToCollections: true
 permalink: "/shop/{{ category.slug }}/"
+# The layout escapes these, so "safe" keeps & from being escaped twice.
 eleventyComputed:
-  title: "{{ category.title }}"
-  seoTitle: "{{ category.page.seoTitle }}"
-  description: "{{ category.page.description }}"
+  title: "{{ category.title | safe }}"
+  seoTitle: "{{ category.page.seoTitle | safe }}"
+  description: "{{ category.page.description | safe }}"
 ---
 <header class="page-head">
   <div class="wrapper page-head__inner">
