@@ -32,7 +32,6 @@ seoTitle: "Used Electronics & Tools, Springfield PA | iBest Shop"
 
 {# The eight newest items still for sale. The CMS adds new items to the end of the list. #}
 {% set items = arrivals.list | reverse | rejectattr("sold") | head(8) %}
-{% set storeLink = true %}
 {% include "components/arrivals.njk" %}
 
 <section class="wrapper section">

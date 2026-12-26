@@ -15,6 +15,14 @@
 html {
   scroll-padding: 1rem 0 6rem;
   -webkit-text-size-adjust: 100%;
+  // Keeps the navy behind pale text when a page is printed.
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+
+  // Shows below the footer when a page is shorter than the screen.
+  @media screen {
+    background: $color-navy;
+  }
 }
 
 body {

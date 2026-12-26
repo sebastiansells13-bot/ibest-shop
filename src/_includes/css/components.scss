@@ -94,9 +94,12 @@
   border-radius: 0.25rem;
   background: $color-yellow;
   color: $color-navy;
+  font-family: inherit;
+  font-size: inherit;
   font-weight: 750;
   text-align: center;
   text-decoration: none;
+  text-wrap: balance;
 
   &:hover {
     background: #fff;
@@ -243,6 +246,14 @@
   }
 }
 
+// The heading shares the row with a photo here, so it needs to be smaller.
+@media (min-width: 56rem) and (max-width: 77.99rem) {
+  .hero h1,
+  .page-head h1 {
+    font-size: 2.75rem;
+  }
+}
+
 // --- Window posters: overlap the hero like signs taped to the glass ---
 .posters {
   display: grid;
@@ -317,7 +328,7 @@
   }
 
   h2 {
-    margin-bottom: 0.375rem;
+    margin-bottom: 0.75rem;
     color: $color-yellow;
   }
 
@@ -338,9 +349,18 @@
   }
 }
 
+// The section above already leaves the space.
+.section + .wrapper > .inventory {
+  margin-top: 0;
+}
+
 // --- Section heads ---
 .section > h2 {
   margin-bottom: 1.75rem;
+
+  &:has(+ p) {
+    margin-bottom: 0.75rem;
+  }
 }
 
 .section__head {
@@ -439,6 +459,16 @@
 
 // On phones each department is a row, with its photo beside the text.
 .departments {
+  .text-link {
+    display: inline-block;
+    margin-top: 0.25rem;
+  }
+
+  // Keeps the top of the phone in the frame.
+  #phones img {
+    object-position: 50% 10%;
+  }
+
   @media (max-width: 39.99rem) {
     gap: 1.25rem;
 
@@ -721,6 +751,16 @@
   dd {
     margin: 0;
   }
+
+  // Taller, so stacked phone numbers are easy to tap. The margin keeps them level with the label.
+  dd a {
+    display: inline-block;
+    padding-block: 0.5rem;
+  }
+
+  dd:has(a) {
+    margin-block: -0.5rem;
+  }
 }
 
 .faq {
@@ -747,9 +787,14 @@
   list-style: none;
 
   li {
-    padding: 0.5rem 0.875rem;
     background: $color-surface;
     font-weight: 600;
+  }
+
+  // The whole tag is the link.
+  a {
+    display: block;
+    padding: 0.625rem 0.875rem;
   }
 
   + p {
@@ -848,7 +893,8 @@
       display: none;
     }
 
-    .lead {
+    // Only where the buttons after it are hidden: the 404 page keeps its button.
+    .lead:has(+ .button-row) {
       margin-bottom: 0;
     }
   }
@@ -993,8 +1039,8 @@ html:has(.photos[open]) {
   }
 
   &__share {
-    margin: -0.375rem 0 -0.375rem 0.5rem;
-    padding: 0.375rem;
+    margin: -0.75rem 0 -0.75rem 0.5rem;
+    padding: 0.75rem 0.375rem;
     border: 0;
     background: none;
     color: $color-blue;
@@ -1094,7 +1140,7 @@ html:has(.photos[open]) {
     outline-color: $color-yellow;
   }
 
-  @media (min-width: 56rem) {
+  @media (min-width: 48rem) {
     grid-template-columns: 1fr auto;
     align-items: center;
   }
