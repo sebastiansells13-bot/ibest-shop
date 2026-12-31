@@ -262,6 +262,19 @@
       "sold": false
     },
     {
+      "title": "Nintendo Switch 2 Joy-Con pair, light purple and light green",
+      "category": "game-consoles",
+      "price": "75",
+      "image": "/img/arrivals/nintendo-switch-2-joy-con.jpg",
+      "alt": "A boxed pair of Nintendo Switch 2 Joy-Con controllers with light purple and light green accents",
+      "photos": [
+        "/img/arrivals/nintendo-switch-2-joy-con-2.jpg",
+        "/img/arrivals/nintendo-switch-2-joy-con-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1802384297544720/",
+      "sold": false
+    },
+    {
       "title": "Nintendo Switch Pro Controller",
       "category": "game-consoles",
       "price": "50",
@@ -710,20 +723,6 @@
       "sold": false
     },
     {
-      "title": "PS5 DualSense controllers, each",
-      "category": "game-consoles",
-      "price": "40",
-      "image": "/img/arrivals/ps5-controllers.jpg",
-      "alt": "Four PS5 controllers in camouflage, blue, pink and black",
-      "photos": [
-        "/img/arrivals/ps5-controllers-2.jpg",
-        "/img/arrivals/ps5-controllers-3.jpg",
-        "/img/arrivals/ps5-controllers-4.jpg"
-      ],
-      "listing": "https://www.facebook.com/marketplace/item/3601546900032505/",
-      "sold": false
-    },
-    {
       "title": "General Pipe Cleaners Cold-Shot pipe freeze kit",
       "category": "",
       "price": "400",
@@ -836,19 +835,6 @@
         "/img/arrivals/stihl-ms-261-16-inch-8.jpg"
       ],
       "listing": "https://www.facebook.com/marketplace/item/1909661813781687/",
-      "sold": false
-    },
-    {
-      "title": "Tapco Pro 14 siding brake, missing handle",
-      "category": "",
-      "price": "",
-      "image": "/img/arrivals/tapco-pro-14-siding-brake.jpg",
-      "alt": "A long aluminum Tapco siding brake lying on the store floor",
-      "photos": [
-        "/img/arrivals/tapco-pro-14-siding-brake-2.jpg",
-        "/img/arrivals/tapco-pro-14-siding-brake-3.jpg"
-      ],
-      "listing": "https://www.facebook.com/marketplace/item/1600933565392037/",
       "sold": false
     }
   ]
