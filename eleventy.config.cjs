@@ -32,10 +32,12 @@ function contentHash(filePath) {
 const assetFiles = {
   stylesheet: "src/_includes/css/index.css",
   script: "src/_includes/js/site.js",
+  imageScript: "src/_includes/js/vendor/share-bar-browser.js",
 };
 const assetPaths = {
   stylesheet: `/assets/css/index.${contentHash(assetFiles.stylesheet)}.css`,
   script: `/assets/js/site.${contentHash(assetFiles.script)}.js`,
+  imageScript: `/assets/js/share-image.${contentHash(assetFiles.imageScript)}.js`,
 };
 
 // GitHub Pages can't send headers, so production pages carry the policy as a
@@ -172,6 +174,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({
     [assetFiles.stylesheet]: assetPaths.stylesheet.slice(1),
     [assetFiles.script]: assetPaths.script.slice(1),
+    [assetFiles.imageScript]: assetPaths.imageScript.slice(1),
     "src/_includes/fonts": "assets/fonts",
   });
   eleventyConfig.addPassthroughCopy({ "src/_includes/favicons": "favicons" });

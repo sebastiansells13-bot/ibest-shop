@@ -21,7 +21,7 @@ template tier and populates the first-pass content:
 |---|---|
 | Static pages, maybe a contact form, client won't touch content | This repo as-is, CMS section left unused |
 | Client wants to self-edit content regularly | This repo + `.pages.yml` wired to their content types |
-| Contact or inquiry form that only needs to reach an inbox | Stay static: Formspree with a `_gotcha` honeypot and a plain HTML POST that works without JavaScript (see `zema-landing`) |
+| Contact or inquiry form that only needs to reach an inbox | Stay static: Formspree with a `_gotcha` honeypot and a plain HTML POST that works without JavaScript (see `src/contact.njk` in `client-site-starter`) |
 | Form that must store entries or send follow-up email (sign-ups, drawings, waitlists) | Static site + one small Cloudflare Worker with D1 and Resend (see `nob-hill-chile-drop`) |
 | Appointment booking | Link to or deploy a self-hosted booking page (see `scheduler`) rather than building one into the site |
 | Selling products/tickets/RSVPs (repeat/serious commerce) | Graduate to a Worker + Stripe/Resend stack shared via a platform submodule (see `store`) |

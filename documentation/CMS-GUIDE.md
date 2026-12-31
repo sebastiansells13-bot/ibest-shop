@@ -14,7 +14,8 @@ You can change the website without touching any code.
   is matched to the shop's Facebook Marketplace listings on Tuesdays, Thursdays and Saturdays. To
   add an item yourself, put it at the end of the list and choose its category; it shows first on
   the site. Clicking an item opens a pop-up with its photo, any you add under **More Photos**, and
-  buttons to call or text. Tick **Sold** when something sells between updates, and it leaves every
+  buttons to call or text. **Get image** in the pop-up makes a picture of the item with its name and
+  price, sized for a Story or a Post, to download and share. Tick **Sold** when something sells between updates, and it leaves every
   page.
 - **Hours & Contact Info**: main and second phone, the number for text messages, email, address, hours, holidays and social links.
 - **Home Page**: headline, intro, main photo, yellow posters, the "See all current inventory"

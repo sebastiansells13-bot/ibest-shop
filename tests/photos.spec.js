@@ -92,3 +92,35 @@ test("a shared link opens the item it was copied from", async ({ page }) => {
   await expect(page.locator(".arrivals button:focus")).toHaveText(items[0].title);
   await expect.poll(() => new URL(page.url()).hash).toBe("");
 });
+
+for (const [name, width] of [["phone", 390], ["desktop", 1440]]) {
+  test(`an item's Instagram image downloads on a ${name}`, async ({ page }) => {
+    test.skip(!items.length, "nothing is for sale");
+    const errors = [];
+    page.on("pageerror", (error) => errors.push(String(error)));
+    page.on("console", (message) => message.type() === "error" && errors.push(message.text()));
+    const scripts = [];
+    page.on("request", (request) => /share-image/.test(request.url()) && scripts.push(request.url()));
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto(`${PREFIX}shop/`);
+    await page.locator(".arrivals button").first().click();
+    expect(scripts).toEqual([]); // only visitors who tap the button download it
+
+    const button = page.locator("dialog.photos[open]").getByRole("button", { name: "Get image" });
+    await button.click();
+    const maker = page.locator("dialog.dw-share-art");
+    await expect(maker.locator("[data-save]")).toBeEnabled();
+    const { violations } = await new AxeBuilder({ page }).include("dialog.dw-share-art")
+      .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
+    expect(violations.map((v) => v.id)).toEqual([]);
+
+    const download = page.waitForEvent("download");
+    await maker.locator("[data-save]").click();
+    expect((await download).suggestedFilename()).toBe("story.jpg");
+    await page.keyboard.press("Escape");
+    await expect(maker).toHaveCount(0);
+    await expect(button).toBeFocused();
+    await expect(page.locator("dialog.photos[open]")).toBeVisible();
+    expect(errors).toEqual([]);
+  });
+}

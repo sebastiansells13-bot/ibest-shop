@@ -1158,3 +1158,14 @@ html:has(.photos[open]) {
     }
   }
 }
+
+// Instagram image maker, opened from an item's pop-up. The dialog's own styles
+// are vendored (_share-bar.scss) and read these properties.
+.photos [data-share-image-host] {
+  --share-surface: #{$color-bg};
+  --share-ink: #{$color-text};
+  --share-display: #{$font-body};
+  --share-weight: 750;
+  --share-action: #{$color-yellow};
+  --share-on-action: #{$color-navy};
+}

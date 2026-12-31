@@ -94,6 +94,13 @@
 (() => {
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
 
+  const loadScript = (src) => new Promise((resolve, reject) => {
+    if (window.DustWaveShareBar) return resolve();
+    const script = Object.assign(document.createElement("script"), { src, onload: resolve });
+    script.onerror = () => { script.remove(); reject(new Error(src)); };
+    document.head.append(script);
+  });
+
   document.querySelectorAll("dialog.photos").forEach((dialog) => {
     const strip = dialog.querySelector(".photos__strip");
     const count = dialog.querySelector("[data-photos-count]");
@@ -143,6 +150,35 @@
       } catch (error) {
         if (error.name !== "AbortError") prompt("Copy this link:", url);
       }
+    });
+
+    // Draws a Story or Post image of the item to post on Instagram. The script
+    // (js/vendor/) loads on the first tap, so visitors who don't use it never get it.
+    const image = dialog.querySelector("[data-share-image]");
+    image.addEventListener("click", async () => {
+      image.disabled = true;
+      try {
+        await loadScript(image.dataset.shareImage);
+      } catch {
+        image.textContent = "Couldn't load, try again";
+        return;
+      } finally {
+        image.disabled = false;
+      }
+      const price = image.closest("p").querySelector("span");
+      const title = [dialog.querySelector("h2").textContent, price?.textContent].filter(Boolean).join(", ");
+      const host = dialog.querySelector("[data-share-image-host]");
+      window.DustWaveShareBar.imageButton(host, { title, url: share.dataset.share }, {
+        brand: image.dataset.brand,
+        background: "#171a3c",
+        ink: "#ffffff",
+        accent: "#e6e837",
+        src: photos[0].currentSrc || photos[0].src,
+      }).click();
+      // Their visible words already say the same thing.
+      host.querySelectorAll(".dw-share-formats button").forEach((format) => format.removeAttribute("aria-label"));
+      // The image maker hands focus back to its own button, which isn't on the page.
+      host.querySelector("dialog").addEventListener("close", () => image.focus());
     });
 
     dialog.querySelector("[data-photos-close]").addEventListener("click", () => dialog.close());

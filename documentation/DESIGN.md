@@ -59,6 +59,8 @@ One variable font covers both: its width axis reaches the wide, heavy look of th
 - **Just In pop-up:** photos show whole, on navy, over a darkened page. Swiping, the arrows
   on the photo or the arrow keys move between them; Close, Escape or a click outside closes it. The call button is
   yellow; the text button shows only on phones and tablets.
+- **Instagram images:** navy with white type and a yellow line, like the roof sign. The colors are set
+  in `src/_includes/js/site.js`.
 - **Blue boxes:** the inventory banner, and "text a photo" on the Sell page. Yellow heading and button.
 - **"Don’t see it?" box:** light gray with a navy button, so it stands apart from the blue banner near it.
 - **Motion:** only smooth scrolling, off when the visitor prefers reduced motion.
