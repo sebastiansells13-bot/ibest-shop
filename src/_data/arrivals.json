@@ -30,6 +30,21 @@
       "sold": false
     },
     {
+      "title": "Samsung Galaxy Watch Ultra, 47 mm, LTE",
+      "category": "smartwatches",
+      "price": "400",
+      "image": "/img/arrivals/galaxy-watch-ultra.jpg",
+      "alt": "A Samsung Galaxy Watch Ultra with a white band, beside its charging cable",
+      "photos": [
+        "/img/arrivals/galaxy-watch-ultra-2.jpg",
+        "/img/arrivals/galaxy-watch-ultra-3.jpg",
+        "/img/arrivals/galaxy-watch-ultra-4.jpg",
+        "/img/arrivals/galaxy-watch-ultra-5.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2080741005851588/",
+      "sold": false
+    },
+    {
       "title": "Canon EOS Rebel T6 with charger",
       "category": "cameras",
       "price": "300",
@@ -44,21 +59,6 @@
         "/img/arrivals/canon-rebel-t6-7.jpg"
       ],
       "listing": "https://www.facebook.com/marketplace/item/1047583471488213/",
-      "sold": false
-    },
-    {
-      "title": "Samsung Galaxy Watch Ultra, 47 mm, LTE",
-      "category": "smartwatches",
-      "price": "400",
-      "image": "/img/arrivals/galaxy-watch-ultra.jpg",
-      "alt": "A Samsung Galaxy Watch Ultra with a white band, beside its charging cable",
-      "photos": [
-        "/img/arrivals/galaxy-watch-ultra-2.jpg",
-        "/img/arrivals/galaxy-watch-ultra-3.jpg",
-        "/img/arrivals/galaxy-watch-ultra-4.jpg",
-        "/img/arrivals/galaxy-watch-ultra-5.jpg"
-      ],
-      "listing": "https://www.facebook.com/marketplace/item/2080741005851588/",
       "sold": false
     },
     {
@@ -183,21 +183,6 @@
       "sold": false
     },
     {
-      "title": "OG80 mechanical keyboard",
-      "category": "laptops",
-      "price": "100",
-      "image": "/img/arrivals/og80-keyboard.jpg",
-      "alt": "A blue and cream OG80 mechanical keyboard in its open box",
-      "photos": [
-        "/img/arrivals/og80-keyboard-2.jpg",
-        "/img/arrivals/og80-keyboard-3.jpg",
-        "/img/arrivals/og80-keyboard-4.jpg",
-        "/img/arrivals/og80-keyboard-5.jpg"
-      ],
-      "listing": "https://www.facebook.com/marketplace/item/1692007902570910/",
-      "sold": false
-    },
-    {
       "title": "Samsung Galaxy Camera 2 with two batteries",
       "category": "cameras",
       "price": "249",
@@ -213,6 +198,21 @@
         "/img/arrivals/samsung-galaxy-camera-2-8.jpg"
       ],
       "listing": "https://www.facebook.com/marketplace/item/1755281032442544/",
+      "sold": false
+    },
+    {
+      "title": "OG80 mechanical keyboard",
+      "category": "laptops",
+      "price": "100",
+      "image": "/img/arrivals/og80-keyboard.jpg",
+      "alt": "A blue and cream OG80 mechanical keyboard in its open box",
+      "photos": [
+        "/img/arrivals/og80-keyboard-2.jpg",
+        "/img/arrivals/og80-keyboard-3.jpg",
+        "/img/arrivals/og80-keyboard-4.jpg",
+        "/img/arrivals/og80-keyboard-5.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1692007902570910/",
       "sold": false
     },
     {
@@ -259,6 +259,19 @@
         "/img/arrivals/garmin-lily-2-4.jpg"
       ],
       "listing": "https://www.facebook.com/marketplace/item/1163817272985853/",
+      "sold": false
+    },
+    {
+      "title": "Wireless controllers for Nintendo Switch 2",
+      "category": "game-consoles",
+      "price": "40",
+      "image": "/img/arrivals/switch-2-wireless-controllers.jpg",
+      "alt": "Four boxed wireless controllers for Nintendo Switch 2, including Super Mario and Zelda designs",
+      "photos": [
+        "/img/arrivals/switch-2-wireless-controllers-2.jpg",
+        "/img/arrivals/switch-2-wireless-controllers-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1151076047919434/",
       "sold": false
     },
     {
@@ -704,22 +717,6 @@
         "/img/arrivals/nintendo-switch-oled-zelda-4.jpg"
       ],
       "listing": "https://www.facebook.com/marketplace/item/1194370503381799/",
-      "sold": false
-    },
-    {
-      "title": "Retroid Pocket Flip 2 handheld, 128GB",
-      "category": "game-consoles",
-      "price": "175",
-      "image": "/img/arrivals/retroid-pocket-flip-2.jpg",
-      "alt": "A black Retroid Pocket Flip 2 handheld open in front of its box",
-      "photos": [
-        "/img/arrivals/retroid-pocket-flip-2-2.jpg",
-        "/img/arrivals/retroid-pocket-flip-2-3.jpg",
-        "/img/arrivals/retroid-pocket-flip-2-4.jpg",
-        "/img/arrivals/retroid-pocket-flip-2-5.jpg",
-        "/img/arrivals/retroid-pocket-flip-2-6.jpg"
-      ],
-      "listing": "https://www.facebook.com/marketplace/item/4774391396106041/",
       "sold": false
     },
     {
