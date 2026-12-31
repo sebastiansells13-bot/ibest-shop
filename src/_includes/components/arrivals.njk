@@ -27,7 +27,8 @@
     <div class="photos__head">
       <div>
         <h2 id="{{ item | itemId }}-title">{{ item.title }}</h2>
-        <p>{% if item.price %}<span>{{ item.price | price }}</span> {% endif %}<button class="photos__share" type="button" aria-live="polite" data-share="{{ siteUrl }}{{ item | itemPage(categoryPages) }}#{{ item | itemId }}">Share</button></p>
+        <p>{% if item.price %}<span>{{ item.price | price }}</span> {% endif %}<button class="photos__share" type="button" aria-live="polite" data-share="{{ siteUrl }}{{ item | itemPage(categoryPages) }}#{{ item | itemId }}">Share</button> <button class="photos__share" type="button" aria-haspopup="dialog" data-share-image="{{ assetPaths.imageScript | url }}" data-brand="{{ business.name }}">Get image</button></p>
+        <div data-share-image-host></div>
       </div>
       <button class="button button--navy" type="button" autofocus data-photos-close>Close</button>
     </div>

@@ -58,6 +58,9 @@ Everything else is still unconfirmed.
   category needs its slug in the item `category` options in `.pages.yml`.
 - **Shared item links** (`/shop/<slug>/#item-…`) use the main photo's file name, so don't rename
   an item's `image` while it's for sale.
+- **Get image button** (item pop-up): draws an Instagram Story or Post image in the browser with the item's
+  main photo, name and price. The code in `src/_includes/js/vendor/` and `css/_share-bar.scss` is
+  vendored unmodified (see `NOTICE.md` there) and loads on the first tap.
 - **Don't mention repairs.** They were taken off the site in December 2026, though the roof sign
   in the photos still lists them.
 - **Don't mention prepaid phone service.** It was also taken off in December 2026.
