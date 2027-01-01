@@ -28,7 +28,7 @@ published, which data file owns which copy, wording that must stay verbatim. -->
 listing, read December 2026.
 
 **Confirmed in December 2026:** the site may use the Facebook photos, sellers need ID, the shop
-takes trade-ins, Christmas 2026 hours are 3 PM to 10 PM, and New Year's Day has regular hours.
+takes trade-ins, the shop opens at 9 AM, and New Year's Day has regular hours.
 Everything else is still unconfirmed.
 
 - `src/_data/business.json` owns the name, contact details, weekly hours and holidays.

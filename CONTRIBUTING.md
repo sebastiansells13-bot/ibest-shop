@@ -50,8 +50,8 @@ produced. If it fails, the site is still serving the previous version.
 ## Adding a new client site from this template
 
 1. On GitHub, **Use this template → Create a new repository**, named for the client
-2. Update `package.json` name, the sitemap `hostname` in `eleventy.config.cjs`,
-   `src/_data/metadata.json`, and `CNAME` (the client's domain)
+2. Update `package.json` name, `src/_data/metadata.json` (the sitemap reads its address),
+   and `CNAME` (the client's domain)
 3. Fill in `src/_data/business.json` from the client's
    [intake worksheet](documentation/INTAKE-WORKSHEET.md)
 4. Fill in [DESIGN.md](documentation/DESIGN.md) from the worksheet, then theme
