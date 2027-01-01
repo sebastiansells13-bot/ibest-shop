@@ -155,16 +155,6 @@
       "sold": false
     },
     {
-      "title": "Lenovo Chromebook Plus 14-inch 2-in-1, open box",
-      "category": "laptops",
-      "price": "450",
-      "image": "/img/arrivals/lenovo-chromebook-plus-14.jpg",
-      "alt": "A Lenovo Chromebook Plus open in front of its box",
-      "photos": [],
-      "listing": "https://www.facebook.com/marketplace/item/2620765691768029/",
-      "sold": false
-    },
-    {
       "title": "iPhone Air, white, 256GB, AT&T",
       "category": "phones",
       "price": "700",
@@ -201,18 +191,15 @@
       "sold": false
     },
     {
-      "title": "OG80 mechanical keyboard",
-      "category": "laptops",
-      "price": "100",
-      "image": "/img/arrivals/og80-keyboard.jpg",
-      "alt": "A blue and cream OG80 mechanical keyboard in its open box",
+      "title": "GameSir G7 Pro controller for Xbox",
+      "category": "game-consoles",
+      "price": "50",
+      "image": "/img/arrivals/gamesir-g7-pro-controller.jpg",
+      "alt": "A white GameSir G7 Pro controller box on a glass display case",
       "photos": [
-        "/img/arrivals/og80-keyboard-2.jpg",
-        "/img/arrivals/og80-keyboard-3.jpg",
-        "/img/arrivals/og80-keyboard-4.jpg",
-        "/img/arrivals/og80-keyboard-5.jpg"
+        "/img/arrivals/gamesir-g7-pro-controller-2.jpg"
       ],
-      "listing": "https://www.facebook.com/marketplace/item/1692007902570910/",
+      "listing": "https://www.facebook.com/marketplace/item/1812775606706067/",
       "sold": false
     },
     {
@@ -285,19 +272,6 @@
         "/img/arrivals/nintendo-switch-2-joy-con-3.jpg"
       ],
       "listing": "https://www.facebook.com/marketplace/item/1802384297544720/",
-      "sold": false
-    },
-    {
-      "title": "Nintendo Switch Pro Controller",
-      "category": "game-consoles",
-      "price": "50",
-      "image": "/img/arrivals/nintendo-switch-pro-controller.jpg",
-      "alt": "Two boxed black Nintendo Switch Pro Controllers",
-      "photos": [
-        "/img/arrivals/nintendo-switch-pro-controller-2.jpg",
-        "/img/arrivals/nintendo-switch-pro-controller-3.jpg"
-      ],
-      "listing": "https://www.facebook.com/marketplace/item/1138721118765850/",
       "sold": false
     },
     {
@@ -720,55 +694,6 @@
       "sold": false
     },
     {
-      "title": "General Pipe Cleaners Cold-Shot pipe freeze kit",
-      "category": "",
-      "price": "400",
-      "image": "/img/arrivals/general-cold-shot-kit.jpg",
-      "alt": "A black Cold-Shot pipe freeze kit case on a glass display case",
-      "photos": [
-        "/img/arrivals/general-cold-shot-kit-2.jpg",
-        "/img/arrivals/general-cold-shot-kit-3.jpg",
-        "/img/arrivals/general-cold-shot-kit-4.jpg",
-        "/img/arrivals/general-cold-shot-kit-5.jpg",
-        "/img/arrivals/general-cold-shot-kit-6.jpg"
-      ],
-      "listing": "https://www.facebook.com/marketplace/item/1024816306906979/",
-      "sold": false
-    },
-    {
-      "title": "Ecobee Smart Thermostat Enhanced, sealed",
-      "category": "",
-      "price": "135",
-      "image": "/img/arrivals/ecobee-smart-thermostat.jpg",
-      "alt": "A sealed green box for an Ecobee Smart Thermostat Enhanced",
-      "photos": [
-        "/img/arrivals/ecobee-smart-thermostat-2.jpg",
-        "/img/arrivals/ecobee-smart-thermostat-3.jpg",
-        "/img/arrivals/ecobee-smart-thermostat-4.jpg",
-        "/img/arrivals/ecobee-smart-thermostat-5.jpg"
-      ],
-      "listing": "https://www.facebook.com/marketplace/item/2182204862421937/",
-      "sold": false
-    },
-    {
-      "title": "Ridgid 286 soil pipe cutter, 1-1/2 to 6 inch",
-      "category": "",
-      "price": "400",
-      "image": "/img/arrivals/ridgid-286-pipe-cutter.jpg",
-      "alt": "A Ridgid soil pipe cutter with long red handles and a cutting chain",
-      "photos": [
-        "/img/arrivals/ridgid-286-pipe-cutter-2.jpg",
-        "/img/arrivals/ridgid-286-pipe-cutter-3.jpg",
-        "/img/arrivals/ridgid-286-pipe-cutter-4.jpg",
-        "/img/arrivals/ridgid-286-pipe-cutter-5.jpg",
-        "/img/arrivals/ridgid-286-pipe-cutter-6.jpg",
-        "/img/arrivals/ridgid-286-pipe-cutter-7.jpg",
-        "/img/arrivals/ridgid-286-pipe-cutter-8.jpg"
-      ],
-      "listing": "https://www.facebook.com/marketplace/item/1196550982724349/",
-      "sold": false
-    },
-    {
       "title": "Milwaukee M12 AirSnake drain cleaning kit",
       "category": "power-tools",
       "price": "380",
@@ -800,38 +725,88 @@
       "sold": false
     },
     {
-      "title": "Stihl MS 201 TC chainsaw",
-      "category": "power-tools",
-      "price": "700",
-      "image": "/img/arrivals/stihl-ms-201-tc.jpg",
-      "alt": "An orange and white Stihl MS 201 TC top-handle chainsaw on a glass display case",
+      "title": "Ray-Ban Meta smart glasses, Gen 2",
+      "category": "",
+      "price": "230",
+      "image": "/img/arrivals/ray-ban-meta-gen-2.jpg",
+      "alt": "Black Ray-Ban Meta glasses in an open brown case",
       "photos": [
-        "/img/arrivals/stihl-ms-201-tc-2.jpg",
-        "/img/arrivals/stihl-ms-201-tc-3.jpg",
-        "/img/arrivals/stihl-ms-201-tc-4.jpg",
-        "/img/arrivals/stihl-ms-201-tc-5.jpg",
-        "/img/arrivals/stihl-ms-201-tc-6.jpg",
-        "/img/arrivals/stihl-ms-201-tc-7.jpg"
+        "/img/arrivals/ray-ban-meta-gen-2-2.jpg",
+        "/img/arrivals/ray-ban-meta-gen-2-3.jpg",
+        "/img/arrivals/ray-ban-meta-gen-2-4.jpg"
       ],
-      "listing": "https://www.facebook.com/marketplace/item/1205508758591895/",
+      "listing": "https://www.facebook.com/marketplace/item/1841853226870999/",
       "sold": false
     },
     {
-      "title": "Stihl MS 261 chainsaw, 16-inch bar",
+      "title": "DeWalt 20V folding string trimmer and blower kit",
       "category": "power-tools",
-      "price": "440",
-      "image": "/img/arrivals/stihl-ms-261-16-inch.jpg",
-      "alt": "An orange and white Stihl MS 261 chainsaw on a glass display case",
+      "price": "260",
+      "image": "/img/arrivals/dewalt-trimmer-blower-kit.jpg",
+      "alt": "A tall yellow DeWalt string trimmer and blower box on a glass display case",
       "photos": [
-        "/img/arrivals/stihl-ms-261-16-inch-2.jpg",
-        "/img/arrivals/stihl-ms-261-16-inch-3.jpg",
-        "/img/arrivals/stihl-ms-261-16-inch-4.jpg",
-        "/img/arrivals/stihl-ms-261-16-inch-5.jpg",
-        "/img/arrivals/stihl-ms-261-16-inch-6.jpg",
-        "/img/arrivals/stihl-ms-261-16-inch-7.jpg",
-        "/img/arrivals/stihl-ms-261-16-inch-8.jpg"
+        "/img/arrivals/dewalt-trimmer-blower-kit-2.jpg",
+        "/img/arrivals/dewalt-trimmer-blower-kit-3.jpg"
       ],
-      "listing": "https://www.facebook.com/marketplace/item/1909661813781687/",
+      "listing": "https://www.facebook.com/marketplace/item/2328079791097563/",
+      "sold": false
+    },
+    {
+      "title": "iPhone 16, black, 128GB, unlocked",
+      "category": "phones",
+      "price": "650",
+      "image": "/img/arrivals/iphone-16-black-128gb.jpg",
+      "alt": "The front of an iPhone 16 in a black case with its home screen on",
+      "photos": [
+        "/img/arrivals/iphone-16-black-128gb-2.jpg",
+        "/img/arrivals/iphone-16-black-128gb-3.jpg",
+        "/img/arrivals/iphone-16-black-128gb-4.jpg",
+        "/img/arrivals/iphone-16-black-128gb-5.jpg",
+        "/img/arrivals/iphone-16-black-128gb-6.jpg",
+        "/img/arrivals/iphone-16-black-128gb-7.jpg",
+        "/img/arrivals/iphone-16-black-128gb-8.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/2630691844111295/",
+      "sold": false
+    },
+    {
+      "title": "Milwaukee M12 Fuel 18-gauge brad nailer, tool only",
+      "category": "power-tools",
+      "price": "180",
+      "image": "/img/arrivals/milwaukee-m12-brad-nailer.jpg",
+      "alt": "A red Milwaukee M12 Fuel brad nailer box on a glass display case",
+      "photos": [
+        "/img/arrivals/milwaukee-m12-brad-nailer-2.jpg",
+        "/img/arrivals/milwaukee-m12-brad-nailer-3.jpg",
+        "/img/arrivals/milwaukee-m12-brad-nailer-4.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1953223215516964/",
+      "sold": false
+    },
+    {
+      "title": "AOC Gaming Q27G41ZE 27-inch QHD monitor",
+      "category": "laptops",
+      "price": "180",
+      "image": "/img/arrivals/aoc-q27g41ze-monitor.jpg",
+      "alt": "A brown and black AOC Gaming monitor box on a glass display case",
+      "photos": [
+        "/img/arrivals/aoc-q27g41ze-monitor-2.jpg",
+        "/img/arrivals/aoc-q27g41ze-monitor-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1523709523226102/",
+      "sold": false
+    },
+    {
+      "title": "LG UltraWide 34-inch curved monitor",
+      "category": "laptops",
+      "price": "280",
+      "image": "/img/arrivals/lg-ultrawide-34-curved-monitor.jpg",
+      "alt": "A brown LG UltraWide curved monitor box on a glass display case",
+      "photos": [
+        "/img/arrivals/lg-ultrawide-34-curved-monitor-2.jpg",
+        "/img/arrivals/lg-ultrawide-34-curved-monitor-3.jpg"
+      ],
+      "listing": "https://www.facebook.com/marketplace/item/1530371192311083/",
       "sold": false
     }
   ]
